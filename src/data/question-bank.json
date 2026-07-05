@@ -1,0 +1,3130 @@
+{
+  "java": [
+    {
+      "id": "fb-java-1",
+      "type": "mcq",
+      "question": "Which of the following is the correct way to declare a constant in Java?",
+      "options": [
+        "const int MAX = 100;",
+        "final int MAX = 100;",
+        "static int MAX = 100;",
+        "constant int MAX = 100;"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In Java, the 'final' keyword is used to declare constants. Unlike C/C++, Java does not use the 'const' keyword for constants (it is reserved but unused). 'final' ensures the variable cannot be reassigned."
+    },
+    {
+      "id": "fb-java-2",
+      "type": "mcq",
+      "question": "What is the output of System.out.println(\"Java\" + 1 + 2 + 3)?",
+      "options": [
+        "Java6",
+        "Java123",
+        "Java 6",
+        "Compilation error"
+      ],
+      "correctAnswer": 1,
+      "explanation": "String concatenation in Java is left-to-right. Since the first operand is a String, all subsequent + operators act as string concatenation, so each integer is converted to its string representation and appended. The result is 'Java123'."
+    },
+    {
+      "id": "fb-java-3",
+      "type": "mcq",
+      "question": "Which interface must a class implement to be used in a try-with-resources statement?",
+      "options": [
+        "Serializable",
+        "Comparable",
+        "AutoCloseable",
+        "Runnable"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The AutoCloseable interface (introduced in Java 7) allows a class to be used in try-with-resources. Its close() method is automatically invoked when the try block exits. Closeable extends AutoCloseable and is used for I/O streams."
+    },
+    {
+      "id": "fb-java-4",
+      "type": "mcq",
+      "question": "What does the 'transient' modifier mean in Java?",
+      "options": [
+        "The variable is thread-safe",
+        "The variable is not serialized",
+        "The variable is immutable",
+        "The variable is visible to all threads"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'transient' keyword in Java prevents a field from being serialized. When an object is serialized, transient fields are skipped and their values are not persisted. On deserialization, they revert to their default values."
+    },
+    {
+      "id": "fb-java-5",
+      "type": "mcq",
+      "question": "Which of the following is NOT a valid access modifier in Java?",
+      "options": [
+        "public",
+        "private",
+        "protected",
+        "internal"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Java has four access levels: public, protected, default (package-private), and private. 'internal' is not an access modifier in Java; it is used in C# for assembly-level access control."
+    },
+    {
+      "id": "fb-java-6",
+      "type": "mcq",
+      "question": "What is the primary purpose of the 'equals()' method in Java?",
+      "options": [
+        "Compare memory addresses",
+        "Compare object content for logical equality",
+        "Compare hash codes",
+        "Clone the object"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The equals() method compares object content for logical equality. By default, Object.equals() uses reference equality (==), but it is meant to be overridden to compare object state. It is used with hashCode() for hash-based collections."
+    },
+    {
+      "id": "fb-java-7",
+      "type": "mcq",
+      "question": "What is a lambda expression in Java?",
+      "options": [
+        "An anonymous class",
+        "A shorthand for an anonymous function that implements a functional interface",
+        "A method that returns a function",
+        "A new primitive data type"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lambda expressions (introduced in Java 8) provide a concise way to represent anonymous functions. They implement functional interfaces (interfaces with a single abstract method) using the syntax (parameters) -> expression."
+    },
+    {
+      "id": "fb-java-8",
+      "type": "mcq",
+      "question": "What does the 'static' keyword mean when applied to a method?",
+      "options": [
+        "The method cannot be overridden",
+        "The method belongs to the class, not instances",
+        "The method is synchronized",
+        "The method returns a constant value"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A static method belongs to the class itself rather than to any instance. It can be called without creating an object, using ClassName.methodName(). Static methods cannot access instance variables or use 'this'."
+    },
+    {
+      "id": "fb-java-9",
+      "type": "mcq",
+      "question": "What is the difference between abstract class and interface in Java?",
+      "options": [
+        "Abstract classes can have constructors, interfaces cannot",
+        "Interfaces can have constructors, abstract classes cannot",
+        "Both are identical",
+        "Abstract classes cannot have methods with bodies"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Abstract classes can have constructors, instance variables, and both abstract and concrete methods. Interfaces traditionally had only abstract methods, but Java 8 added default and static methods. A class can extend only one abstract class but implement multiple interfaces."
+    },
+    {
+      "id": "fb-java-10",
+      "type": "mcq",
+      "question": "What is the output of System.out.println(10 / 3)?",
+      "options": [
+        "3.3333",
+        "3",
+        "3.0",
+        "Compilation error"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When dividing two integers in Java, the result is integer division (truncation toward zero). 10 / 3 = 3 with a remainder of 1. To get a floating-point result, at least one operand must be a floating-point type (e.g., 10 / 3.0)."
+    },
+    {
+      "id": "fb-java-11",
+      "type": "mcq",
+      "question": "Which collection class guarantees insertion order?",
+      "options": [
+        "HashSet",
+        "TreeSet",
+        "LinkedHashSet",
+        "HashMap"
+      ],
+      "correctAnswer": 2,
+      "explanation": "LinkedHashSet maintains insertion order using a doubly-linked list internally. HashSet does not guarantee order, and TreeSet stores elements in sorted order. For Map interfaces, LinkedHashMap provides insertion order."
+    },
+    {
+      "id": "fb-java-12",
+      "type": "mcq",
+      "question": "What is a marker interface in Java?",
+      "options": [
+        "An interface with one method",
+        "An interface with no methods or fields",
+        "An interface marked with @Deprecated",
+        "An interface that extends another interface"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A marker interface (e.g., Serializable, Cloneable) is an interface with no methods or fields. It serves as a tag to signal to the JVM or compiler that the class has certain capabilities. This is considered a design pattern, though annotations are now preferred."
+    },
+    {
+      "id": "fb-java-13",
+      "type": "mcq",
+      "question": "What happens when garbage collection runs in Java?",
+      "options": [
+        "All objects are destroyed",
+        "Unreferenced objects are removed from heap memory",
+        "The JVM terminates",
+        "All static variables are reset"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Garbage collection automatically deletes objects that are no longer reachable from any live thread or static reference, freeing heap memory. It is non-deterministic - you cannot predict exactly when it will run."
+    },
+    {
+      "id": "fb-java-14",
+      "type": "mcq",
+      "question": "What is the purpose of the 'synchronized' keyword?",
+      "options": [
+        "To make a variable immutable",
+        "To allow only one thread to access a block or method at a time",
+        "To create a copy of an object",
+        "To optimize code execution"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'synchronized' keyword prevents multiple threads from executing a block or method concurrently. It acquires a lock on the object or class, ensuring mutual exclusion and visibility of changes between threads."
+    },
+    {
+      "id": "fb-java-15",
+      "type": "mcq",
+      "question": "Which of the following throws a checked exception?",
+      "options": [
+        "ArithmeticException",
+        "NullPointerException",
+        "IOException",
+        "ArrayIndexOutOfBoundsException"
+      ],
+      "correctAnswer": 2,
+      "explanation": "IOException is a checked exception, meaning the compiler requires it to be caught or declared in the method signature. ArithmeticException, NullPointerException, and ArrayIndexOutOfBoundsException are unchecked (RuntimeException subclasses)."
+    },
+    {
+      "id": "fb-java-16",
+      "type": "mcq",
+      "question": "What does the 'volatile' keyword guarantee in Java?",
+      "options": [
+        "Atomicity of operations",
+        "That changes to a variable are visible to all threads",
+        "That a variable is thread-safe for all operations",
+        "That the variable cannot be modified"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'volatile' keyword ensures visibility of changes across threads. When a volatile variable is written, the new value is immediately visible to all threads. It prevents caching of the variable in thread-local memory but does NOT guarantee atomicity."
+    },
+    {
+      "id": "fb-java-17",
+      "type": "mcq",
+      "question": "What is autoboxing in Java?",
+      "options": [
+        "Creating a new box for storage",
+        "Automatic conversion between primitive types and their wrapper classes",
+        "A type of garbage collection",
+        "Copying objects automatically"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Autoboxing automatically converts a primitive type (e.g., int) to its corresponding wrapper class object (e.g., Integer) when needed. Unboxing does the reverse. This was introduced in Java 5 to simplify code."
+    },
+    {
+      "id": "fb-java-18",
+      "type": "mcq",
+      "question": "Which method must be overridden when implementing the Comparable interface?",
+      "options": [
+        "equals()",
+        "compareTo()",
+        "compare()",
+        "hashCode()"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Comparable<T> requires implementing compareTo(T o), which returns a negative integer, zero, or a positive integer if the current object is less than, equal to, or greater than the specified object. The compare() method belongs to the Comparator interface."
+    },
+    {
+      "id": "fb-java-19",
+      "type": "mcq",
+      "question": "What is the purpose of the 'finally' block in exception handling?",
+      "options": [
+        "To handle exceptions",
+        "To execute code regardless of whether an exception occurs",
+        "To throw exceptions",
+        "To declare exceptions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'finally' block always executes, whether an exception occurs or not (except when System.exit() is called). It is typically used for cleanup operations like closing files, database connections, or releasing resources."
+    },
+    {
+      "id": "fb-java-20",
+      "type": "mcq",
+      "question": "What is a generic type parameter bounded by 'extends Number'?",
+      "options": [
+        "A type that must be exactly Number",
+        "A type that is Number or any subclass of Number",
+        "A type that is a superclass of Number",
+        "A type that implements Number"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In generics, 'T extends Number' means T can be Number or any subclass of Number (Integer, Double, Float, etc.). This provides an upper bound on the type parameter, allowing the code to use Number methods on T instances."
+    },
+    {
+      "id": "fb-java-21",
+      "type": "mcq",
+      "question": "Which Java keyword is used to inherit a class?",
+      "options": [
+        "implements",
+        "extends",
+        "inherits",
+        "super"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'extends' keyword is used for class inheritance in Java. 'implements' is used for interfaces. 'super' refers to the parent class instance. A class can extend only one class but implement multiple interfaces."
+    },
+    {
+      "id": "fb-java-22",
+      "type": "mcq",
+      "question": "What does the 'default' keyword in a Java interface allow?",
+      "options": [
+        "Declaring constants",
+        "Defining a method with a body in an interface",
+        "Making the interface package-private",
+        "Preventing interface inheritance"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'default' keyword (introduced in Java 8) allows interfaces to define methods with a body. Implementing classes can inherit these default methods or override them. This was added to enable interface evolution without breaking existing implementations."
+    },
+    {
+      "id": "fb-java-23",
+      "type": "mcq",
+      "question": "What is a string pool in Java?",
+      "options": [
+        "A pool of threads for string processing",
+        "A special memory area where String literals are stored for reuse",
+        "A pool of character arrays",
+        "A garbage collection algorithm for strings"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The string pool (intern pool) is a special area in the heap where Java stores String literals. When a new string literal is created, Java checks the pool first. If it exists, the reference is returned, saving memory through interning."
+    },
+    {
+      "id": "fb-java-24",
+      "type": "mcq",
+      "question": "What is the difference between 'throw' and 'throws'?",
+      "options": [
+        "They are synonyms",
+        "'throw' is used to declare an exception, 'throws' to throw one",
+        "'throw' throws an exception, 'throws' declares exceptions a method may throw",
+        "'throw' is for checked exceptions, 'throws' for unchecked"
+      ],
+      "correctAnswer": 2,
+      "explanation": "'throw' is used to explicitly throw an exception object (e.g., throw new IOException()). 'throws' is used in a method signature to declare that the method may throw certain checked exceptions, letting callers handle them."
+    },
+    {
+      "id": "fb-java-25",
+      "type": "mcq",
+      "question": "What is method overloading based on?",
+      "options": [
+        "Return type",
+        "Method name only",
+        "Parameter list (number, type, or order)",
+        "Access modifier"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Method overloading requires methods to have the same name but different parameter lists (different number, types, or order of parameters). Return type alone is not sufficient for overloading."
+    },
+    {
+      "id": "fb-java-26",
+      "type": "mcq",
+      "question": "Which package is automatically imported in every Java class?",
+      "options": [
+        "java.util",
+        "java.io",
+        "java.lang",
+        "java.sql"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The java.lang package is automatically imported in every Java class. It contains fundamental classes like String, Math, System, Object, Thread, and the wrapper classes. No explicit import statement is needed for these classes."
+    },
+    {
+      "id": "fb-java-27",
+      "type": "mcq",
+      "question": "What is a stream in Java 8?",
+      "options": [
+        "An I/O data channel",
+        "A sequence of elements supporting sequential and parallel aggregate operations",
+        "A type of collection",
+        "A database connection"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Java 8 streams are wrappers around data sources (collections, arrays, I/O) that enable functional-style operations like map, filter, reduce, and collect. They do not store data and can be processed in sequence or parallel."
+    },
+    {
+      "id": "fb-java-28",
+      "type": "mcq",
+      "question": "What does the 'super' keyword refer to?",
+      "options": [
+        "The current object",
+        "The parent class object",
+        "A static method",
+        "The superclass of the parent"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'super' refers to the immediate parent class object. It is used to call parent class constructors (super()), access parent class methods (super.method()), or access parent class fields (super.field) that are hidden by the subclass."
+    },
+    {
+      "id": "fb-java-29",
+      "type": "mcq",
+      "question": "Which of these classes is immutable?",
+      "options": [
+        "StringBuilder",
+        "String",
+        "StringBuffer",
+        "ArrayList"
+      ],
+      "correctAnswer": 1,
+      "explanation": "String is immutable in Java - once created, its value cannot be changed. Any operation that modifies a String creates a new String object. StringBuilder and StringBuffer are mutable, and ArrayList is a mutable collection."
+    },
+    {
+      "id": "fb-java-30",
+      "type": "mcq",
+      "question": "What is the Java memory model's 'happens-before' relationship?",
+      "options": [
+        "A compile-time ordering of statements",
+        "A guarantee that one action's results are visible to another action",
+        "A relationship between threads and processes",
+        "A garbage collection ordering"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The happens-before relationship is a guarantee that a write to a variable is visible to a subsequent read of the same variable across threads. It is established by synchronization, volatile variables, thread start/join, and other constructs."
+    },
+    {
+      "id": "fb-java-31",
+      "type": "mcq",
+      "question": "What is a functional interface in Java?",
+      "options": [
+        "An interface with multiple methods",
+        "An interface with exactly one abstract method",
+        "An interface that extends Runnable",
+        "An interface with only static methods"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A functional interface has exactly one abstract method (SAM - Single Abstract Method). It can have multiple default or static methods. Examples include Runnable, Callable, Comparator, and Predicate. Lambda expressions are used to implement them."
+    },
+    {
+      "id": "fb-java-32",
+      "type": "mcq",
+      "question": "What does the 'instanceof' operator do?",
+      "options": [
+        "Creates a new instance",
+        "Checks if an object is of a specific type",
+        "Compares two instances",
+        "Returns the class name"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'instanceof' is a binary operator that checks whether an object is an instance of a specific class, subclass, or interface. It returns true if the object can be cast to the specified type without causing a ClassCastException."
+    },
+    {
+      "id": "fb-java-33",
+      "type": "mcq",
+      "question": "What is the diamond problem in Java?",
+      "options": [
+        "A problem with variable naming",
+        "An ambiguity that arises when a class inherits from multiple classes with the same method",
+        "A memory allocation issue",
+        "A syntax error with angle brackets"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The diamond problem occurs in multiple inheritance when two parent classes have methods with the same signature. Java avoids this by not allowing multiple class inheritance. However, with default methods in interfaces, Java 8 introduced resolution rules to handle similar conflicts."
+    },
+    {
+      "id": "fb-java-34",
+      "type": "mcq",
+      "question": "How does 'fail-fast' behavior work in Java collections?",
+      "options": [
+        "Collections that execute faster",
+        "Iterators that throw ConcurrentModificationException if the collection is modified during iteration",
+        "Collections that fail at compile time",
+        "Optimized sorting algorithms"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fail-fast iterators detect structural modifications to the underlying collection after the iterator was created. They throw ConcurrentModificationException immediately. This is achieved by maintaining a modCount counter and checking it on each iteration step."
+    },
+    {
+      "id": "fb-java-35",
+      "type": "mcq",
+      "question": "What is the purpose of 'ThreadLocal' in Java?",
+      "options": [
+        "Making a thread run locally",
+        "Storing a separate variable value for each thread",
+        "Limiting thread execution to local methods",
+        "Creating local threads"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ThreadLocal provides variables that are local to each thread. Each thread has its own independently initialized copy of the variable. It is useful for storing per-thread state like user sessions or database connections in web applications."
+    },
+    {
+      "id": "fb-java-36",
+      "type": "mcq",
+      "question": "What is the difference between 'StringBuilder' and 'StringBuffer'?",
+      "options": [
+        "StringBuilder is faster but not thread-safe; StringBuffer is synchronized",
+        "StringBuilder is immutable; StringBuffer is mutable",
+        "StringBuilder is for single characters; StringBuffer for strings",
+        "There is no difference"
+      ],
+      "correctAnswer": 0,
+      "explanation": "StringBuilder (Java 5+) is unsynchronized and faster for single-threaded use. StringBuffer is synchronized (thread-safe) but slower. Both are mutable sequences of characters. StringBuilder should be preferred when thread safety is not needed."
+    },
+    {
+      "id": "fb-java-37",
+      "type": "mcq",
+      "question": "What is a blocking queue in Java?",
+      "options": [
+        "A queue that blocks network access",
+        "A queue that supports operations that wait for the queue to become non-empty or have space available",
+        "A queue that blocks all threads",
+        "A queue that cannot be modified"
+      ],
+      "correctAnswer": 1,
+      "explanation": "BlockingQueue (in java.util.concurrent) supports operations that wait for the queue to become non-empty when retrieving elements, and wait for space to become available when storing elements. It is widely used in producer-consumer patterns."
+    },
+    {
+      "id": "fb-java-38",
+      "type": "mcq",
+      "question": "What is a record in Java 14+?",
+      "options": [
+        "A database record",
+        "A compact syntax for declaring classes that are transparent holders for immutable data",
+        "A log entry class",
+        "A type of annotation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Records (preview in Java 14, stable in Java 16) provide a compact way to declare immutable data carrier classes. The compiler automatically generates constructors, accessors, equals(), hashCode(), and toString() based on the component list."
+    },
+    {
+      "id": "fb-java-39",
+      "type": "mcq",
+      "question": "What does the 'Optional' class help prevent?",
+      "options": [
+        "Memory leaks",
+        "NullPointerException",
+        "ClassCastException",
+        "StackOverflowError"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Optional (Java 8) is a container that may or may not hold a non-null value. It encourages developers to explicitly handle absent values, reducing the chance of NullPointerException. It provides methods like orElse(), orElseGet(), and ifPresent()."
+    },
+    {
+      "id": "fb-java-40",
+      "type": "mcq",
+      "question": "What is a spliterator in Java?",
+      "options": [
+        "A splitter for strings",
+        "An iterator that can partition elements for parallel traversal",
+        "A specialized stream",
+        "A type of collection"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Spliterator (Splittable Iterator) is introduced in Java 8 for traversing and partitioning elements. It supports parallel processing by splitting the source into multiple parts that can be processed independently. It is the foundation for parallel stream operations."
+    },
+    {
+      "id": "fb-java-41",
+      "type": "mcq",
+      "question": "Which statement about Java constructors is true?",
+      "options": [
+        "Constructors can be abstract",
+        "Constructors can return a value",
+        "Constructors can have any access modifier",
+        "Constructors are inherited by subclasses"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Constructors can have any access modifier (public, private, protected, or default). They cannot be abstract, static, or final. Constructors do not have a return type and are not inherited - subclasses must call super() explicitly or implicitly."
+    },
+    {
+      "id": "fb-java-42",
+      "type": "mcq",
+      "question": "What is a weak reference in Java?",
+      "options": [
+        "A reference that cannot be assigned",
+        "A reference that does not prevent the object from being garbage collected",
+        "A reference to a local variable",
+        "A reference with limited scope"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A WeakReference does not prevent the referenced object from being garbage collected. If only weak references point to an object, it becomes eligible for GC. This is useful for canonical mappings like WeakHashMap, where entries are removed when the key is no longer strongly reachable."
+    },
+    {
+      "id": "fb-java-43",
+      "type": "mcq",
+      "question": "What is the purpose of the 'assert' keyword in Java?",
+      "options": [
+        "To verify a condition during development, throwing AssertionError if false",
+        "To declare a variable as constant",
+        "To assert type safety at compile time",
+        "To handle exceptions"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 'assert' keyword is used for debugging and testing. It evaluates a boolean condition and throws AssertionError if the condition is false. Assertions are disabled by default at runtime and enabled with the -ea JVM flag."
+    },
+    {
+      "id": "fb-java-44",
+      "type": "mcq",
+      "question": "Which of the following correctly describes method hiding in Java?",
+      "options": [
+        "Overriding a method in a subclass",
+        "When a subclass defines a static method with the same signature as a static method in the parent class",
+        "Hiding method implementation from other classes",
+        "Using private constructors"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Method hiding occurs when a subclass declares a static method with the same signature as a static method in the parent class. Unlike overriding (for instance methods), the method called depends on the reference type, not the object type."
+    },
+    {
+      "id": "fb-java-45",
+      "type": "mcq",
+      "question": "What is a CompletionStage in Java?",
+      "options": [
+        "A stage in the build process",
+        "A promise or future that may produce a result or exception asynchronously",
+        "A step in a compilation",
+        "A lifecycle phase of a thread"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CompletionStage (Java 8) represents an asynchronous computation stage that may complete with a result or exception. CompletableFuture is its primary implementation, supporting chaining of dependent stages like thenApply(), thenAccept(), and exceptionally()."
+    },
+    {
+      "id": "fb-java-46",
+      "type": "mcq",
+      "question": "What does the 'strictfp' keyword do in Java?",
+      "options": [
+        "Strictly formats output strings",
+        "Ensures consistent floating-point behavior across platforms",
+        "Strict type checking",
+        "Enforces strict access control"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'strictfp' keyword ensures that floating-point calculations produce identical results on all platforms. It restricts the JVM from using intermediate higher-precision calculations for optimization, ensuring platform-independent floating-point arithmetic."
+    },
+    {
+      "id": "fb-java-47",
+      "type": "mcq",
+      "question": "What is a ServiceLoader in Java?",
+      "options": [
+        "A class for loading files",
+        "A facility for discovering and loading service implementations based on the Service Provider Interface (SPI)",
+        "A class for loading native libraries",
+        "A web service client"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ServiceLoader (Java 6) implements the Service Provider Interface (SPI) pattern. It loads service providers declared in META-INF/services/ files. The application uses the service interface while ServiceLoader discovers and loads available implementations."
+    },
+    {
+      "id": "fb-java-48",
+      "type": "mcq",
+      "question": "What is type erasure in Java generics?",
+      "options": [
+        "Deleting unused types",
+        "The compiler removes generic type information during compilation, replacing them with bounds or Object",
+        "Removing duplicate types",
+        "A runtime type checking mechanism"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Type erasure is the process where the Java compiler removes all generic type information after type-checking. Parameterized types are replaced with their leftmost bound (or Object if unbounded). This ensures backward compatibility with pre-generics code."
+    },
+    {
+      "id": "fb-java-49",
+      "type": "mcq",
+      "question": "What is the purpose of a Phaser in Java concurrency?",
+      "options": [
+        "Synchronizing threads in phases",
+        "Measuring execution time",
+        "Phase-shifting memory",
+        "Scheduling periodic tasks"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Phaser (Java 7) is a flexible synchronization barrier that supports threads registering and synchronizing in multiple phases. It is more versatile than CyclicBarrier and CountDownLatch, supporting dynamic party registration and phase-based coordination."
+    },
+    {
+      "id": "fb-java-50",
+      "type": "mcq",
+      "question": "Which of the following is NOT a valid Java annotation?",
+      "options": [
+        "@Override",
+        "@Deprecated",
+        "@SuppressWarnings",
+        "@define"
+      ],
+      "correctAnswer": 3,
+      "explanation": "@Override, @Deprecated, and @SuppressWarnings are built-in Java annotations. @define is not a valid annotation in Java. Annotations provide metadata about code and start with the @ symbol."
+    },
+    {
+      "id": "fb-java-51",
+      "type": "mcq",
+      "question": "What is the difference between '&' and '&&' in Java?",
+      "options": [
+        "They are identical",
+        "& is bitwise AND, && is logical short-circuit AND",
+        "& is logical AND, && is bitwise AND",
+        "& is for integers, && is for booleans"
+      ],
+      "correctAnswer": 1,
+      "explanation": "& is the bitwise AND operator that works on both integers and booleans. && is the logical AND operator that only works on booleans and short-circuits - if the left operand is false, the right operand is not evaluated at all."
+    },
+    {
+      "id": "fb-java-52",
+      "type": "mcq",
+      "question": "What is the purpose of the java.util.Objects class?",
+      "options": [
+        "Creating object instances",
+        "Utility methods for null-safe operations, equals, hashCode, and toString",
+        "Object serialization",
+        "Object cloning"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Objects utility class (Java 7) provides static helper methods for null-safe operations like equals(), hashCode(), toString(), compare(), and requireNonNull(). It helps avoid NullPointerException in common operations."
+    },
+    {
+      "id": "fb-java-53",
+      "type": "mcq",
+      "question": "What is a sealed class in Java 17+?",
+      "options": [
+        "A class that cannot be extended",
+        "A class that restricts which other classes may extend it",
+        "A class with encrypted fields",
+        "A class that cannot be instantiated"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sealed classes (Java 17) restrict which classes can extend or implement them. The 'sealed' keyword is used in the declaration, and the 'permits' clause lists the allowed subclasses. This provides more controlled inheritance than final or non-final classes."
+    },
+    {
+      "id": "fb-java-54",
+      "type": "mcq",
+      "question": "Which of these is a correct lambda expression?",
+      "options": [
+        "() => {}",
+        "(int a, int b) -> a + b",
+        "[int a] -> a * 2",
+        "{int a -> a * 2}"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The correct Java lambda syntax is (parameters) -> expression. '(int a, int b) -> a + b' is valid. The => arrow is used in C# and JavaScript, not Java. Java uses the -> token."
+    },
+    {
+      "id": "fb-java-55",
+      "type": "mcq",
+      "question": "What is a CompletableFuture?",
+      "options": [
+        "A future that blocks until complete",
+        "A Future that may be explicitly completed and supports dependent stages",
+        "A simple thread wrapper",
+        "A synchronization primitive"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CompletableFuture (Java 8) implements Future and CompletionStage. It can be explicitly completed with a value or exception and supports chaining asynchronous operations with methods like thenApply, thenCompose, and exceptionally. It is a cornerstone of asynchronous programming in Java."
+    },
+    {
+      "id": "fb-java-56",
+      "type": "mcq",
+      "question": "What is the function of the 'var' keyword in Java 10+?",
+      "options": [
+        "Declaring variable-length arguments",
+        "Local variable type inference - the compiler infers the type from the initializer",
+        "Declaring variant types",
+        "Declaring volatile variables"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'var' keyword (Java 10) enables local variable type inference. The compiler determines the variable's type from the initializer expression. 'var' can only be used for local variables with explicit initializers, not for fields, parameters, or return types."
+    },
+    {
+      "id": "fb-java-57",
+      "type": "mcq",
+      "question": "What does the 'yield' keyword do in Java?",
+      "options": [
+        "Yields processor time to other threads",
+        "Used in switch expressions to return a value from a case",
+        "Pauses a thread",
+        "Returns a value from a method"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In Java 14+, 'yield' is used in switch expressions (not switch statements) to return a value from a case block. It replaces 'break' in expression-oriented switch cases. Thread.yield() is a different concept that suggests the scheduler yield the CPU."
+    },
+    {
+      "id": "fb-java-58",
+      "type": "mcq",
+      "question": "What is a native method in Java?",
+      "options": [
+        "A method that is platform-independent",
+        "A method implemented in another language (usually C/C++) using JNI",
+        "A method that runs natively on the JVM",
+        "A method that cannot be overridden"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A native method is declared with the 'native' keyword and implemented in platform-dependent code (typically C/C++) through the Java Native Interface (JNI). It allows Java to call operating system APIs or existing native libraries."
+    },
+    {
+      "id": "fb-java-59",
+      "type": "mcq",
+      "question": "Which statement about Java garbage collection is correct?",
+      "options": [
+        "System.gc() always triggers immediate GC",
+        "Finalize() is guaranteed to be called",
+        "Objects can become unreachable without being garbage collected immediately",
+        "GC runs in the main thread"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An object becomes eligible for garbage collection when it is unreachable, but GC may not run immediately. System.gc() only suggests GC (not guaranteed). finalize() is not guaranteed to run. GC runs in separate GC threads, not the main thread."
+    },
+    {
+      "id": "fb-java-60",
+      "type": "mcq",
+      "question": "What is a Flow.Publisher in Java?",
+      "options": [
+        "A print stream",
+        "A reactive streams component that produces items to subscribers",
+        "A data flow analyzer",
+        "A network publisher"
+      ],
+      "correctAnswer": 1,
+      "explanation": "java.util.concurrent.Flow (Java 9) implements the Reactive Streams specification. Publisher is a functional interface that produces items to Subscribers. The reactive streams framework supports backpressure, where subscribers control data flow."
+    }
+  ],
+  "python": [
+    {
+      "id": "fb-python-1",
+      "type": "mcq",
+      "question": "What is the difference between a list and a tuple in Python?",
+      "options": [
+        "Lists are ordered, tuples are unordered",
+        "Lists are mutable, tuples are immutable",
+        "Lists can have duplicates, tuples cannot",
+        "Lists are faster than tuples"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lists are mutable (can be modified after creation) while tuples are immutable (cannot be changed). Both are ordered and can contain duplicates. Tuples are slightly faster and can be used as dictionary keys due to immutability."
+    },
+    {
+      "id": "fb-python-2",
+      "type": "mcq",
+      "question": "What does the 'with' statement do in Python?",
+      "options": [
+        "Imports modules",
+        "Context manager for resource management, ensuring cleanup even if exceptions occur",
+        "Creates a new thread",
+        "Defines a conditional block"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'with' statement simplifies exception handling by encapsulating common preparation and cleanup tasks. It is used with context managers that implement __enter__ and __exit__ methods, ensuring resources like files or locks are properly released."
+    },
+    {
+      "id": "fb-python-3",
+      "type": "mcq",
+      "question": "What is a decorator in Python?",
+      "options": [
+        "A design pattern for GUI elements",
+        "A function that takes another function and extends its behavior without modifying it",
+        "A class that decorates data",
+        "A type annotation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A decorator is a function that takes a function as input and returns a new function with extended behavior. Using the @decorator syntax, it provides a clean way to apply transformations like logging, timing, or access control to existing functions."
+    },
+    {
+      "id": "fb-python-4",
+      "type": "mcq",
+      "question": "What is the output of print(type([]) == type(()))?",
+      "options": [
+        "True",
+        "False",
+        "None",
+        "TypeError"
+      ],
+      "correctAnswer": 1,
+      "explanation": "type([]) returns <class 'list'> and type(()) returns <class 'tuple'>. These are different types, so the comparison returns False. Lists and tuples are both sequence types but distinct classes in Python."
+    },
+    {
+      "id": "fb-python-5",
+      "type": "mcq",
+      "question": "What does the 'pass' statement do in Python?",
+      "options": [
+        "Skips the current iteration",
+        "Terminates the program",
+        "Does nothing - it is a null operation",
+        "Raises an exception"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The 'pass' statement is a null operation; it does nothing when executed. It is used as a placeholder when syntax requires a statement but no action is desired, such as in empty function bodies or class definitions."
+    },
+    {
+      "id": "fb-python-6",
+      "type": "mcq",
+      "question": "What is the purpose of '__init__' method in Python classes?",
+      "options": [
+        "To initialize class variables only",
+        "The constructor - called when an object is instantiated",
+        "To initialize static methods",
+        "To delete an object"
+      ],
+      "correctAnswer": 1,
+      "explanation": "__init__ is the constructor method in Python classes. It is automatically called when a new instance is created. It initializes instance attributes and can accept arguments passed during instantiation. The first parameter is always 'self'."
+    },
+    {
+      "id": "fb-python-7",
+      "type": "mcq",
+      "question": "What is a generator in Python?",
+      "options": [
+        "A random number generator",
+        "A function that yields values lazily using 'yield', producing an iterator",
+        "A class that generates test data",
+        "A list comprehension variant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A generator is a function that uses 'yield' to return values one at a time, preserving state between calls. Generators produce items lazily and are memory-efficient for large sequences. They implement the iterator protocol."
+    },
+    {
+      "id": "fb-python-8",
+      "type": "mcq",
+      "question": "What is the difference between 'is' and '==' in Python?",
+      "options": [
+        "They are identical",
+        "'is' checks identity (same object), '==' checks equality (same value)",
+        "'is' checks equality, '==' checks identity",
+        "'is' is for numbers, '==' is for strings"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'is' compares object identity (whether two references point to the same memory location). '==' compares value equality (whether the objects have the same content). Two distinct objects can have equal values but different identities."
+    },
+    {
+      "id": "fb-python-9",
+      "type": "mcq",
+      "question": "What is a lambda function in Python?",
+      "options": [
+        "A named function defined with 'def'",
+        "An anonymous inline function defined with the 'lambda' keyword",
+        "A function that uses recursion",
+        "A function with default arguments"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A lambda function is a small anonymous function defined with the 'lambda' keyword. It can take any number of arguments but returns only one expression. Syntax: lambda args: expression. It is useful for short, throwaway functions in higher-order functions."
+    },
+    {
+      "id": "fb-python-10",
+      "type": "mcq",
+      "question": "What is the purpose of 'if __name__ ==  __main__ :' in Python?",
+      "options": [
+        "To define the main function",
+        "To check if the script is run directly vs imported as a module",
+        "To check if the OS is Windows",
+        "To define entry point for threads"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This idiom checks whether a Python file is being run directly (__name__ == '__main__') or imported as a module (__name__ is the module name). It allows a file to define reusable code when imported and also run tests when executed directly."
+    },
+    {
+      "id": "fb-python-11",
+      "type": "mcq",
+      "question": "What does the 'global' keyword do in Python?",
+      "options": [
+        "Declares a variable as accessible everywhere",
+        "Declares that a variable inside a function refers to the global scope variable",
+        "Creates a new global namespace",
+        "Makes a function globally available"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'global' keyword inside a function declares that a variable refers to the global scope (module-level) variable, not a local one. Without it, assignment to a variable inside a function creates a local variable."
+    },
+    {
+      "id": "fb-python-12",
+      "type": "mcq",
+      "question": "What is a list comprehension in Python?",
+      "options": [
+        "A way to create lists by iterating and filtering in a single line",
+        "A function that lists all comprehensions",
+        "A special type of list",
+        "A for loop"
+      ],
+      "correctAnswer": 0,
+      "explanation": "List comprehensions provide a concise syntax to create lists: [expression for item in iterable if condition]. They are more readable and faster than traditional for-loop list building. They can include nested loops and conditions."
+    },
+    {
+      "id": "fb-python-13",
+      "type": "mcq",
+      "question": "What is the difference between 'deep copy' and 'shallow copy'?",
+      "options": [
+        "They are the same",
+        "Shallow copy copies nested objects by reference; deep copy recursively copies all nested objects",
+        "Deep copy copies only the first level; shallow copy copies everything",
+        "Shallow copy is faster but less comprehensive"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A shallow copy creates a new object but inserts references to the original's nested objects. A deep copy recursively creates new copies of all nested objects. The copy module provides copy.copy() (shallow) and copy.deepcopy() (deep)."
+    },
+    {
+      "id": "fb-python-14",
+      "type": "mcq",
+      "question": "What does the 'zip()' function do in Python?",
+      "options": [
+        "Compresses data",
+        "Iterates over multiple iterables in parallel, yielding tuples of corresponding elements",
+        "Zips files into an archive",
+        "Concatenates strings"
+      ],
+      "correctAnswer": 1,
+      "explanation": "zip() takes multiple iterables and returns an iterator of tuples where the i-th tuple contains the i-th element from each iterable. It stops when the shortest iterable is exhausted. Use zip(*pairs) to unzip back."
+    },
+    {
+      "id": "fb-python-15",
+      "type": "mcq",
+      "question": "What is a Python module?",
+      "options": [
+        "A single class",
+        "A .py file containing Python definitions and statements",
+        "A library installed via pip",
+        "A package containing __init__.py"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A module is simply a .py file containing Python code - functions, classes, and variables. It allows logical organization of code. Modules are imported using the 'import' statement. A package is a directory of modules with __init__.py."
+    },
+    {
+      "id": "fb-python-16",
+      "type": "mcq",
+      "question": "What is the purpose of '__str__' method?",
+      "options": [
+        "To convert string to object",
+        "To return a string representation of the object, used by print() and str()",
+        "To compare strings",
+        "To encode strings"
+      ],
+      "correctAnswer": 1,
+      "explanation": "__str__ defines the 'informal' string representation of an object, called by str() and print(). __repr__ defines the 'official' representation, used by repr() and in debugging. If __str__ is missing, Python falls back to __repr__."
+    },
+    {
+      "id": "fb-python-17",
+      "type": "mcq",
+      "question": "What is a metaclass in Python?",
+      "options": [
+        "A class that inherits from another class",
+        "A class of a class - defines how a class behaves",
+        "A class with only static methods",
+        "A class that cannot be instantiated"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A metaclass is the class of a class. Just as instances are created from classes, classes are created from metaclasses. type is the default metaclass. Metaclasses control class creation, allowing modification of class attributes or methods before the class is defined."
+    },
+    {
+      "id": "fb-python-18",
+      "type": "mcq",
+      "question": "What does the 'nonlocal' keyword do in Python?",
+      "options": [
+        "Declares a variable as global",
+        "Works with variables in nested functions, referring to the enclosing function's scope (not global)",
+        "Creates a new namespace",
+        "Declares a local variable"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'nonlocal' (Python 3) allows assignment to variables in the nearest enclosing function scope (excluding global). It is used in nested functions to modify variables from the outer function's scope. It bridges the gap between local and global."
+    },
+    {
+      "id": "fb-python-19",
+      "type": "mcq",
+      "question": "What is the difference between 'classmethod' and 'staticmethod'?",
+      "options": [
+        "They are identical",
+        "classmethod receives the class as the first param (cls); staticmethod receives no special first param",
+        "staticmethod receives the class; classmethod receives nothing",
+        "classmethod can access instance, staticmethod cannot"
+      ],
+      "correctAnswer": 1,
+      "explanation": "@classmethod takes cls (the class) as the first parameter and can access class attributes. @staticmethod does not receive any automatic first parameter - it behaves like a plain function but belongs to the class namespace."
+    },
+    {
+      "id": "fb-python-20",
+      "type": "mcq",
+      "question": "What is the output of print(0.1 + 0.2 == 0.3)?",
+      "options": [
+        "True",
+        "False",
+        "Error",
+        "None"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Due to floating-point representation, 0.1 + 0.2 = 0.30000000000000004, not exactly 0.3. So the comparison returns False. This is a common issue in all languages using IEEE 754 floating-point arithmetic."
+    },
+    {
+      "id": "fb-python-21",
+      "type": "mcq",
+      "question": "What does the 'enumerate()' function do?",
+      "options": [
+        "Lists all enumerations",
+        "Adds a counter to an iterable, returning (index, value) pairs",
+        "Counts elements in an iterable",
+        "Creates enumeration constants"
+      ],
+      "correctAnswer": 1,
+      "explanation": "enumerate() adds a counter to an iterable, yielding tuples of (index, element). By default the index starts at 0. You can specify a starting index with enumerate(iterable, start=n). It is commonly used in for-loops."
+    },
+    {
+      "id": "fb-python-22",
+      "type": "mcq",
+      "question": "What is the Global Interpreter Lock (GIL) in CPython?",
+      "options": [
+        "A lock that prevents multiple threads from executing Python bytecode simultaneously",
+        "A security feature",
+        "A lock for file access",
+        "A database connection lock"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The GIL is a mutex in CPython that protects access to Python objects, preventing multiple native threads from executing Python bytecodes simultaneously. This simplifies memory management but limits true parallelism for CPU-bound Python threads."
+    },
+    {
+      "id": "fb-python-23",
+      "type": "mcq",
+      "question": "What is a set in Python?",
+      "options": [
+        "An ordered collection of elements with duplicates allowed",
+        "An unordered collection of unique elements",
+        "A mutable sequence type",
+        "A type of dictionary"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A set is an unordered collection of unique, immutable elements. Sets support mathematical operations like union, intersection, difference, and symmetric difference. They are mutable (add/remove elements) but cannot contain mutable elements like lists."
+    },
+    {
+      "id": "fb-python-24",
+      "type": "mcq",
+      "question": "What does the 'map()' function do?",
+      "options": [
+        "Creates a map data structure",
+        "Applies a function to every item in an iterable, returning an iterator",
+        "Maps keys to values",
+        "Creates a visual map"
+      ],
+      "correctAnswer": 1,
+      "explanation": "map(function, iterable) applies the given function to each element of the iterable and returns an iterator of results. It can take multiple iterables, passing elements from each as separate arguments to the function."
+    },
+    {
+      "id": "fb-python-25",
+      "type": "mcq",
+      "question": "What is a context manager in Python?",
+      "options": [
+        "A class that manages other classes",
+        "An object that defines __enter__ and __exit__ methods for use with 'with' statements",
+        "A manager for threads",
+        "A configuration file reader"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A context manager implements the __enter__ and __exit__ methods. It is used with the 'with' statement to wrap setup and teardown logic. Resources (files, locks, connections) are acquired in __enter__ and released in __exit__."
+    },
+    {
+      "id": "fb-python-26",
+      "type": "mcq",
+      "question": "What is the difference between 'append()' and 'extend()' for lists?",
+      "options": [
+        "They are the same",
+        "append() adds its argument as a single element; extend() adds each element of an iterable",
+        "extend() adds as single element; append() adds each element",
+        "append() only works for strings"
+      ],
+      "correctAnswer": 1,
+      "explanation": "append(x) adds x as a single element to the end of the list. extend(iterable) adds each element of the iterable individually. With append([1,2]), the list gains one element (the list [1,2]). With extend([1,2]), it gains two elements (1 and 2)."
+    },
+    {
+      "id": "fb-python-27",
+      "type": "mcq",
+      "question": "What is the purpose of 'sys.argv' in Python?",
+      "options": [
+        "System arguments for optimization",
+        "A list of command-line arguments passed to the script",
+        "System version info",
+        "Garbage collection arguments"
+      ],
+      "correctAnswer": 1,
+      "explanation": "sys.argv is a list containing command-line arguments passed to a Python script. sys.argv[0] is the script name, and sys.argv[1:] are the actual arguments. It is used for building command-line interfaces."
+    },
+    {
+      "id": "fb-python-28",
+      "type": "mcq",
+      "question": "What is a frozenset in Python?",
+      "options": [
+        "A frozen set is the same as a regular set",
+        "An immutable version of a set, hashable and usable as a dictionary key",
+        "A set that only contains frozen data",
+        "A set with frozen elements"
+      ],
+      "correctAnswer": 1,
+      "explanation": "frozenset is an immutable version of a regular set. It supports all set operations but cannot be modified after creation. Because it is immutable and hashable, a frozenset can be used as a dictionary key or element of another set."
+    },
+    {
+      "id": "fb-python-29",
+      "type": "mcq",
+      "question": "What does the 'else' clause in a 'for' loop do?",
+      "options": [
+        "It is not valid in loops",
+        "It executes when the loop completes without hitting a 'break' statement",
+        "It executes when the loop breaks",
+        "It executes on every iteration"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'else' clause in for/while loops executes when the loop terminates normally (not via 'break'). It is useful for search loops - if the item is found and the loop breaks, the else block is skipped. If not found, the else block runs."
+    },
+    {
+      "id": "fb-python-30",
+      "type": "mcq",
+      "question": "What is method resolution order (MRO) in Python?",
+      "options": [
+        "The order of methods in a module",
+        "The order in which base classes are searched when resolving a method in multiple inheritance",
+        "The order of arguments in a method",
+        "The order of execution in a script"
+      ],
+      "correctAnswer": 1,
+      "explanation": "MRO determines the order Python searches for methods in class hierarchies during multiple inheritance. Python uses the C3 linearization algorithm. You can view MRO with ClassName.__mro__ or help(ClassName)."
+    },
+    {
+      "id": "fb-python-31",
+      "type": "mcq",
+      "question": "What is a partial function in Python?",
+      "options": [
+        "A function that runs partially",
+        "A function created by fixing some arguments of another function using functools.partial",
+        "A function with missing parameters",
+        "A deprecated function"
+      ],
+      "correctAnswer": 1,
+      "explanation": "functools.partial allows creating a new function with some arguments of an existing function pre-filled (frozen). It is useful for reducing function arity or adapting function signatures for callback interfaces."
+    },
+    {
+      "id": "fb-python-32",
+      "type": "mcq",
+      "question": "What is the purpose of __slots__ in Python?",
+      "options": [
+        "To reserve memory for instance attributes and reduce memory usage by preventing __dict__ creation",
+        "To define slots for thread communication",
+        "To create placeholder variables",
+        "To schedule method execution"
+      ],
+      "correctAnswer": 0,
+      "explanation": "__slots__ declares a fixed set of allowed instance attributes, preventing dynamic attribute creation. This saves memory because Python does not create a per-instance __dict__. It also speeds up attribute access."
+    },
+    {
+      "id": "fb-python-33",
+      "type": "mcq",
+      "question": "What is a descriptor in Python?",
+      "options": [
+        "A class that implements __get__, __set__, or __delete__ protocol",
+        "A class that describes other classes",
+        "A string descriptor",
+        "A file descriptor"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A descriptor is an object that implements the descriptor protocol methods: __get__(self, obj, type), __set__(self, obj, value), and __delete__(self, obj). Properties, methods, and classmethods use descriptors under the hood."
+    },
+    {
+      "id": "fb-python-34",
+      "type": "mcq",
+      "question": "What does the 'collections.defaultdict' do?",
+      "options": [
+        "A dictionary with default values set at creation",
+        "A dictionary that returns a default value when a missing key is accessed",
+        "A dictionary that cannot be modified",
+        "A dictionary sorted by default"
+      ],
+      "correctAnswer": 1,
+      "explanation": "defaultdict is a dict subclass that calls a factory function to supply missing values when a key is first accessed. Instead of raising KeyError, it invokes the factory (e.g., int, list, set) for the new key. This simplifies accumulation logic."
+    },
+    {
+      "id": "fb-python-35",
+      "type": "mcq",
+      "question": "What is the purpose of the 'typing' module?",
+      "options": [
+        "To define types at runtime",
+        "To provide type hints for static type checking (PEP 484)",
+        "To convert types",
+        "To enforce type safety in Python"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The typing module (Python 3.5+) provides type hints for static type checkers like mypy. It includes generic types (List, Dict, Optional, Union), callable signatures, and custom types. Type hints are not enforced at runtime."
+    },
+    {
+      "id": "fb-python-36",
+      "type": "mcq",
+      "question": "What is an async function in Python?",
+      "options": [
+        "A function that runs in parallel",
+        "A coroutine defined with 'async def' that can use 'await' for asynchronous operations",
+        "A function that runs automatically",
+        "A function without a return value"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An async function (coroutine) is defined with 'async def' and can use 'await' to pause execution while waiting for I/O operations. It runs in an event loop and enables concurrent, non-blocking code without threads."
+    },
+    {
+      "id": "fb-python-37",
+      "type": "mcq",
+      "question": "What does the '*' operator do in function definitions?",
+      "options": [
+        "Multiplication",
+        "Defines variable-length positional arguments (*args)",
+        "Creates a pointer",
+        "Defines keyword-only arguments separator"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In function definitions, *args captures variable number of positional arguments as a tuple. When used alone (def f(a, *, b)), it forces all arguments after it to be keyword-only arguments, preventing positional passing."
+    },
+    {
+      "id": "fb-python-38",
+      "type": "mcq",
+      "question": "What is a dataclass in Python?",
+      "options": [
+        "A class with data only",
+        "A class automatically generated with __init__, __repr__, __eq__, and other methods using @dataclass decorator",
+        "A class for database operations",
+        "A static class"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dataclasses (Python 3.7+ via @dataclass) automatically generate special methods based on type-annotated fields. They simplify creating data containers by auto-generating __init__, __repr__, __eq__, __hash__, and ordering methods."
+    },
+    {
+      "id": "fb-python-39",
+      "type": "mcq",
+      "question": "What is the difference between 'raise' and 'assert'?",
+      "options": [
+        "They are equivalent",
+        "raise explicitly throws an exception; assert checks a condition and raises AssertionError if false (can be disabled with -O)",
+        "assert throws any exception; raise only AssertionError",
+        "raise is for error handling; assert is for logging"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'raise' explicitly throws any exception class. 'assert condition, message' checks a condition and raises AssertionError if false. Assertions are for debugging and can be disabled with the -O (optimize) flag."
+    },
+    {
+      "id": "fb-python-40",
+      "type": "mcq",
+      "question": "What does 'pathlib.Path' provide in Python 3?",
+      "options": [
+        "File path manipulation using object-oriented approach instead of string paths",
+        "A path for network connections",
+        "A path for environment variables",
+        "A mathematical path calculation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "pathlib (Python 3.4+) provides an object-oriented interface for filesystem paths. Path objects have methods for joining, reading, writing, and testing files. It replaces traditional os.path string manipulation with cleaner, cross-platform code."
+    },
+    {
+      "id": "fb-python-41",
+      "type": "mcq",
+      "question": "What is the purpose of 'itertools.chain'?",
+      "options": [
+        "To chain exceptions together",
+        "To combine multiple iterables into a single iterator",
+        "To create method chains",
+        "To chain data in a linked list"
+      ],
+      "correctAnswer": 1,
+      "explanation": "itertools.chain(*iterables) creates an iterator that returns elements from the first iterable until exhausted, then proceeds to the next. It efficiently combines multiple sequences without creating a new combined list."
+    },
+    {
+      "id": "fb-python-42",
+      "type": "mcq",
+      "question": "What is a coroutine in Python?",
+      "options": [
+        "A subroutine that returns multiple values",
+        "A function that can suspend and resume execution (async def with await)",
+        "A function that runs concurrently with threads",
+        "A generator that yields functions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A coroutine is a function defined with 'async def' that can suspend its execution using 'await', yielding control back to the event loop. It can later resume from where it left off. Coroutines enable cooperative multitasking."
+    },
+    {
+      "id": "fb-python-43",
+      "type": "mcq",
+      "question": "What does 'from module import *' do?",
+      "options": [
+        "Imports all names from module into current namespace",
+        "Imports the module with all its submodules",
+        "Creates a copy of the module",
+        "Imports only the module's classes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "This imports all public names (those without leading underscore) from a module into the current namespace. It is discouraged in production code because it pollutes the namespace and can cause naming conflicts."
+    },
+    {
+      "id": "fb-python-44",
+      "type": "mcq",
+      "question": "What is the Walrus Operator introduced in Python 3.8?",
+      "options": [
+        "The ':=' operator for assignment expressions within expressions",
+        "The '->' operator",
+        "The '=>' operator",
+        "The '<<=' operator"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The walrus operator (:=) allows assignment within an expression. For example, 'if (n := len(x)) > 10:' assigns len(x) to n and then checks the condition. It reduces code duplication."
+    },
+    {
+      "id": "fb-python-45",
+      "type": "mcq",
+      "question": "What is the purpose of the 'bisect' module?",
+      "options": [
+        "To bisect lists into halves",
+        "To maintain sorted lists with binary search operations",
+        "To separate strings",
+        "To divide numbers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The bisect module provides binary search and insertion functions for sorted lists. bisect_left() and bisect_right() find insertion points, while insort() inserts elements while maintaining sort order. It operates in O(log n) time."
+    },
+    {
+      "id": "fb-python-46",
+      "type": "mcq",
+      "question": "What does 'sys.getrecursionlimit()' return?",
+      "options": [
+        "The maximum number of recursive calls allowed in the interpreter",
+        "The memory limit for recursive functions",
+        "The stack frame count",
+        "The recursion speed"
+      ],
+      "correctAnswer": 0,
+      "explanation": "sys.getrecursionlimit() returns the current recursion depth limit (default typically 1000). When this limit is exceeded, Python raises RecursionError. It can be increased with sys.setrecursionlimit()."
+    },
+    {
+      "id": "fb-python-47",
+      "type": "mcq",
+      "question": "What is the purpose of 'str.format()' and f-strings?",
+      "options": [
+        "String formatting with placeholders and variable interpolation",
+        "Converting strings to formatted files",
+        "String concatenation",
+        "Formatting code style"
+      ],
+      "correctAnswer": 0,
+      "explanation": "str.format() uses curly braces as placeholders: 'Hello, {}'.format(name). f-strings (Python 3.6+) are prefixed with 'f' and allow inline expressions: f'Hello, {name}'. Both enable readable string formatting."
+    },
+    {
+      "id": "fb-python-48",
+      "type": "mcq",
+      "question": "What is a Python egg?",
+      "options": [
+        "A Python executable",
+        "A packaging format (legacy) for distributing Python projects",
+        "A data structure",
+        "A testing framework"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Python egg (.egg) is a legacy distribution format for Python packages, superseded by the wheel (.whl) format. Eggs contained metadata and source/bytecode."
+    },
+    {
+      "id": "fb-python-49",
+      "type": "mcq",
+      "question": "What does the 'pprint' module do?",
+      "options": [
+        "Pretty-prints complex data structures with proper formatting",
+        "Prints code to printers",
+        "Prints performance metrics",
+        "Parallel printing"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The pprint module (pretty-print) displays Python data structures in a readable, well-formatted way. It handles nested structures with proper indentation and line breaks."
+    },
+    {
+      "id": "fb-python-50",
+      "type": "mcq",
+      "question": "What is a namedtuple in Python?",
+      "options": [
+        "A tuple with a name",
+        "A lightweight, immutable data type with named fields from collections.namedtuple",
+        "A tuple of names",
+        "A dictionary-like tuple"
+      ],
+      "correctAnswer": 1,
+      "explanation": "namedtuple from the collections module creates tuple subclasses with named fields. They are immutable, memory-efficient, and provide both index-based and named attribute access."
+    },
+    {
+      "id": "fb-python-51",
+      "type": "mcq",
+      "question": "What is the purpose of 'atexit.register()'?",
+      "options": [
+        "To register a function to be called at program exit",
+        "To register exit codes",
+        "To handle keyboard interrupts",
+        "To register cleanup for threads"
+      ],
+      "correctAnswer": 0,
+      "explanation": "atexit.register() registers callable functions to be executed when the program exits normally. Multiple functions can be registered and are called in reverse order of registration."
+    },
+    {
+      "id": "fb-python-52",
+      "type": "mcq",
+      "question": "What is the difference between 'class A(B):' and 'class A(object):' in Python 3?",
+      "options": [
+        "There is no difference - all classes inherit from object implicitly in Python 3",
+        "class A(B) inherits from B; class A(object) does not inherit from object",
+        "class A(object) is new-style; class A(B) is old-style",
+        "class A(B) creates a nested class"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In Python 3, all classes implicitly inherit from object, so 'class A:' and 'class A(object):' are identical."
+    },
+    {
+      "id": "fb-python-53",
+      "type": "mcq",
+      "question": "What is the 'pickle' module used for?",
+      "options": [
+        "Pickling vegetables",
+        "Serializing and deserializing Python object structures to byte streams",
+        "Picking items from lists",
+        "Data compression"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The pickle module implements binary serialization of Python objects. It converts complex object hierarchies into byte streams (pickling) and can reconstruct them (unpickling)."
+    },
+    {
+      "id": "fb-python-54",
+      "type": "mcq",
+      "question": "What does 'os.path.join' do?",
+      "options": [
+        "Joins multiple path components using the correct OS separator",
+        "Joins two files into one",
+        "Joins multiple strings",
+        "Creates a new directory"
+      ],
+      "correctAnswer": 0,
+      "explanation": "os.path.join intelligently concatenates path components using the platform-appropriate separator (/ on Unix, \\ on Windows). It handles edge cases like leading slashes."
+    },
+    {
+      "id": "fb-python-55",
+      "type": "mcq",
+      "question": "What is the purpose of 'weakref.ref' in Python?",
+      "options": [
+        "A strong reference that prevents garbage collection",
+        "A weak reference that does not prevent the object from being garbage collected",
+        "A reference to weak methods",
+        "A reference counting tool"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A weak reference (weakref.ref) does not increase the reference count and does not prevent the referenced object from being garbage collected."
+    },
+    {
+      "id": "fb-python-56",
+      "type": "mcq",
+      "question": "What is the 'heapq' module used for?",
+      "options": [
+        "Heap memory management",
+        "Heap queue algorithm (priority queue) implementation",
+        "Heap sorting",
+        "Stack memory management"
+      ],
+      "correctAnswer": 1,
+      "explanation": "heapq provides heap queue (priority queue) algorithms. It maintains a list as a binary heap where the smallest element is always at position 0."
+    },
+    {
+      "id": "fb-python-57",
+      "type": "mcq",
+      "question": "What does 'functools.lru_cache' do?",
+      "options": [
+        "Caches function results based on arguments to improve performance",
+        "Caches files on the local disk",
+        "Caches network requests",
+        "Caches database queries"
+      ],
+      "correctAnswer": 0,
+      "explanation": "lru_cache (Least Recently Used cache) is a decorator that caches function return values. When the same arguments are passed again, the cached result is returned."
+    },
+    {
+      "id": "fb-python-58",
+      "type": "mcq",
+      "question": "What is the difference between 'isinstance()' and 'type()'?",
+      "options": [
+        "They are the same",
+        "type() returns the exact type; isinstance() returns True for subclasses and interfaces",
+        "isinstance() returns the type; type() checks subclasses",
+        "type() is for primitives; isinstance() is for objects"
+      ],
+      "correctAnswer": 1,
+      "explanation": "type(obj) returns the exact class of obj. isinstance(obj, cls) returns True if obj is an instance of cls or any subclass of cls."
+    },
+    {
+      "id": "fb-python-59",
+      "type": "mcq",
+      "question": "What is a Python protocol (structural subtyping)?",
+      "options": [
+        "A network protocol implemented in Python",
+        "A way to define structural typing using typing.Protocol",
+        "A set of rules for Python development",
+        "A communication standard"
+      ],
+      "correctAnswer": 1,
+      "explanation": "typing.Protocol (PEP 544, Python 3.8+) enables structural subtyping. A class satisfies a protocol if it implements the required methods, without explicit inheritance."
+    },
+    {
+      "id": "fb-python-60",
+      "type": "mcq",
+      "question": "What does the 'multiprocessing' module provide?",
+      "options": [
+        "A way to run multiple threads",
+        "Process-based parallelism, bypassing the GIL by using separate processes",
+        "Async I/O operations",
+        "A single-process optimization technique"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The multiprocessing module allows spawning processes (rather than threads), circumventing the GIL. Each process has its own Python interpreter and memory space."
+    }
+  ],
+  "html": [
+    {
+      "id": "fb-html-1",
+      "type": "mcq",
+      "question": "What does the HTML <!DOCTYPE> declaration do?",
+      "options": [
+        "Defines the document type and version for the browser",
+        "Creates a new document",
+        "Declares a doctype variable",
+        "Starts the HTML document"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The <!DOCTYPE> declaration informs the browser about the HTML version being used. For HTML5, it is simply <!DOCTYPE html>. It must be the first line in an HTML document."
+    },
+    {
+      "id": "fb-html-2",
+      "type": "mcq",
+      "question": "Which HTML element is used for navigation links?",
+      "options": [
+        "<navigation>",
+        "<nav>",
+        "<navigator>",
+        "<menu>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The <nav> element represents a section of a page with navigation links. It is a semantic HTML5 element."
+    },
+    {
+      "id": "fb-html-3",
+      "type": "mcq",
+      "question": "What is the purpose of the 'alt' attribute in an <img> tag?",
+      "options": [
+        "Alternative image source",
+        "Alternative text for accessibility and when the image cannot be displayed",
+        "Alignment of the image",
+        "Alternate image size"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'alt' attribute provides a text description of the image. It is crucial for accessibility (screen readers), displays when the image fails to load, and improves SEO."
+    },
+    {
+      "id": "fb-html-4",
+      "type": "mcq",
+      "question": "Which HTML5 element represents self-contained content that could be distributed independently?",
+      "options": [
+        "<section>",
+        "<article>",
+        "<div>",
+        "<content>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The <article> element represents a self-contained composition that can be independently distributed or reused (e.g., blog post, news article, forum post)."
+    },
+    {
+      "id": "fb-html-5",
+      "type": "mcq",
+      "question": "What does the 'target=\"_blank\"' attribute do in an anchor tag?",
+      "options": [
+        "Opens the link in the same tab",
+        "Opens the link in a new tab or window",
+        "Opens the link in a frame",
+        "Opens the link in the parent frame"
+      ],
+      "correctAnswer": 1,
+      "explanation": "target='_blank' instructs the browser to open the linked page in a new tab or window. Consider adding rel='noopener' for security."
+    },
+    {
+      "id": "fb-html-6",
+      "type": "mcq",
+      "question": "What is the difference between <b> and <strong> elements?",
+      "options": [
+        "They are identical",
+        "<b> is visual bold; <strong> indicates strong importance (semantic)",
+        "<strong> is bold; <b> is italic",
+        "<b> is deprecated in HTML5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b> is purely presentational (bold styling) without adding importance. <strong> is a semantic element that indicates strong importance."
+    },
+    {
+      "id": "fb-html-7",
+      "type": "mcq",
+      "question": "Which input type creates a color picker in HTML5?",
+      "options": [
+        "<input type=\"picker\">",
+        "<input type=\"color\">",
+        "<input type=\"palette\">",
+        "<input type=\"choose\">"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<input type='color'> creates a color picker control that allows users to select a color. It returns a hex color value."
+    },
+    {
+      "id": "fb-html-8",
+      "type": "mcq",
+      "question": "What is the purpose of the <meta charset=\"UTF-8\"> tag?",
+      "options": [
+        "Sets the character encoding of the HTML document to UTF-8",
+        "Sets the charset of external resources",
+        "Defines a charset variable",
+        "Encodes the page content"
+      ],
+      "correctAnswer": 0,
+      "explanation": "This <meta> tag sets the character encoding to UTF-8, which supports virtually all characters. It should be placed in the <head> section."
+    },
+    {
+      "id": "fb-html-9",
+      "type": "mcq",
+      "question": "Which element is used for a caption or legend in a <figure>?",
+      "options": [
+        "<caption>",
+        "<legend>",
+        "<figcaption>",
+        "<figurecaption>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<figcaption> is used to add a caption or legend to a <figure> element. It can be placed as the first or last child of <figure>."
+    },
+    {
+      "id": "fb-html-10",
+      "type": "mcq",
+      "question": "What does the HTML <aside> element represent?",
+      "options": [
+        "A sidebar containing content tangentially related to the main content",
+        "A side menu",
+        "An advertisement area",
+        "A footer section"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<aside> represents content that is tangentially related to the surrounding content, such as sidebars or pull quotes."
+    },
+    {
+      "id": "fb-html-11",
+      "type": "mcq",
+      "question": "How do you create a dropdown list in HTML?",
+      "options": [
+        "<list>",
+        "<select> with <option> elements",
+        "<dropdown>",
+        "<input type=\"dropdown\">"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A dropdown list is created using the <select> element with nested <option> elements. <optgroup> can group related options."
+    },
+    {
+      "id": "fb-html-12",
+      "type": "mcq",
+      "question": "What is the difference between <div> and <span>?",
+      "options": [
+        "<div> is inline; <span> is block",
+        "<div> is block-level; <span> is inline",
+        "They are identical",
+        "<div> is for text; <span> is for layout"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<div> is a block-level element (takes full width, starts on a new line). <span> is an inline element (takes only needed width, flows with text)."
+    },
+    {
+      "id": "fb-html-13",
+      "type": "mcq",
+      "question": "What does the 'required' attribute do for form inputs?",
+      "options": [
+        "Makes the input field mandatory before form submission",
+        "Makes the input read-only",
+        "Requires a specific value format",
+        "Requires the user to click the field"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 'required' attribute (HTML5) specifies that an input field must be filled out before submitting the form."
+    },
+    {
+      "id": "fb-html-14",
+      "type": "mcq",
+      "question": "Which tag is used to embed JavaScript in an HTML page?",
+      "options": [
+        "<javascript>",
+        "<script>",
+        "<js>",
+        "<code>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The <script> element is used to embed or reference JavaScript code. It can contain inline code or link to external scripts via the src attribute."
+    },
+    {
+      "id": "fb-html-15",
+      "type": "mcq",
+      "question": "What is the purpose of the 'rel=\"noopener\"' attribute on links?",
+      "options": [
+        "Prevents the new page from accessing the original page via window.opener",
+        "Opens a link without tracking",
+        "Disables the link",
+        "Optimizes link loading"
+      ],
+      "correctAnswer": 0,
+      "explanation": "rel='noopener' prevents the opened page from accessing window.opener, which is a security measure against tab-napping attacks."
+    },
+    {
+      "id": "fb-html-16",
+      "type": "mcq",
+      "question": "What does the <details> element do in HTML5?",
+      "options": [
+        "Displays detailed information",
+        "Creates a disclosure widget that can be toggled open/closed",
+        "Shows code details",
+        "Formats text in detail"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<details> creates a disclosure widget that users can toggle to show/hide additional content. It is often used with <summary>."
+    },
+    {
+      "id": "fb-html-17",
+      "type": "mcq",
+      "question": "What is the correct way to add a video to HTML5?",
+      "options": [
+        "<video src=\"video.mp4\" controls></video>",
+        "<media type=\"video\" src=\"video.mp4\">",
+        "<movie src=\"video.mp4\">",
+        "<embed src=\"video.mp4\">"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The <video> element is the standard HTML5 way to embed video. Multiple <source> elements can provide different formats for browser compatibility."
+    },
+    {
+      "id": "fb-html-18",
+      "type": "mcq",
+      "question": "What does the <main> element represent?",
+      "options": [
+        "The main navigation",
+        "The dominant content of the document, unique to the page",
+        "The main heading",
+        "The main section of the sidebar"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<main> represents the dominant content of the <body>, unique to the page. There should be only one <main> element per page."
+    },
+    {
+      "id": "fb-html-19",
+      "type": "mcq",
+      "question": "How do you specify the character set for an external script in HTML5?",
+      "options": [
+        "<script charset=\"UTF-8\" src=\"script.js\">",
+        "The charset is determined by the server; the charset attribute is not needed in HTML5",
+        "<script encoding=\"UTF-8\" src=\"script.js\">",
+        "<script src=\"script.js\" lang=\"UTF-8\">"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In HTML5, the 'charset' attribute on <script> is not needed because external scripts inherit the character encoding from the document."
+    },
+    {
+      "id": "fb-html-20",
+      "type": "mcq",
+      "question": "What is the purpose of the <fieldset> element?",
+      "options": [
+        "A set of related fields in a form, often grouped visually with a border",
+        "A set of fields in a database",
+        "A configuration set",
+        "A set of variables"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<fieldset> groups related form controls and labels, drawing a box around them. The <legend> element provides a caption for the group."
+    },
+    {
+      "id": "fb-html-21",
+      "type": "mcq",
+      "question": "What does the <wbr> element suggest?",
+      "options": [
+        "A line break opportunity within a word",
+        "A forced line break",
+        "A word boundary",
+        "A new paragraph"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<wbr> (Word Break Opportunity) suggests where the browser may optionally break a line within a long word if needed."
+    },
+    {
+      "id": "fb-html-22",
+      "type": "mcq",
+      "question": "Which attribute is used to make a table cell span multiple columns?",
+      "options": [
+        "rowspan",
+        "colspan",
+        "merge",
+        "extend"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'colspan' attribute on <td> or <th> makes the cell span across multiple columns. 'rowspan' spans across multiple rows."
+    },
+    {
+      "id": "fb-html-23",
+      "type": "mcq",
+      "question": "What is the purpose of the <progress> element?",
+      "options": [
+        "Shows the progression through a multi-step process",
+        "Displays a progress bar indicating completion status of a task",
+        "Shows loading time",
+        "Indicates page loading progress"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<progress> displays a progress bar showing the completion status of a task. Use the 'value' and 'max' attributes."
+    },
+    {
+      "id": "fb-html-24",
+      "type": "mcq",
+      "question": "What does the <output> element represent in HTML5?",
+      "options": [
+        "The output of a calculation or user action",
+        "A printed output",
+        "Standard output",
+        "A textarea for output"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<output> represents the result of a calculation or user action. It is commonly used with JavaScript to display computed results."
+    },
+    {
+      "id": "fb-html-25",
+      "type": "mcq",
+      "question": "What is the correct way to define a keyboard input in HTML?",
+      "options": [
+        "<key>Ctrl</key>",
+        "<kbd>Ctrl</kbd>",
+        "<input type=\"key\">",
+        "<keyboard>Ctrl</keyboard>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<kbd> represents keyboard input or user input. It is a semantic element typically rendered in monospace font."
+    },
+    {
+      "id": "fb-html-26",
+      "type": "mcq",
+      "question": "What does the HTML <template> element do?",
+      "options": [
+        "Creates a template for email formatting",
+        "Holds client-side content that is not rendered until cloned with JavaScript",
+        "A template for CSS",
+        "A page template system"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<template> declares fragments of HTML that are not rendered when the page loads but can be instantiated later using JavaScript."
+    },
+    {
+      "id": "fb-html-27",
+      "type": "mcq",
+      "question": "Which element is used to define a section of the page that contains tangential content like a sidebar?",
+      "options": [
+        "<sidebar>",
+        "<aside>",
+        "<nav>",
+        "<secondary>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<aside> is the semantic HTML5 element for content tangentially related to the main content, such as sidebars."
+    },
+    {
+      "id": "fb-html-28",
+      "type": "mcq",
+      "question": "What is the purpose of the 'autocomplete' attribute in forms?",
+      "options": [
+        "Automatically completes the form submission",
+        "Controls whether the browser can automatically fill in form fields based on previous entries",
+        "Auto-completes code",
+        "Automatically corrects input errors"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'autocomplete' attribute controls browser autofill behavior. Set it to 'on' (default) to allow autocomplete, or 'off' to disable it."
+    },
+    {
+      "id": "fb-html-29",
+      "type": "mcq",
+      "question": "What does the <mark> element represent in HTML5?",
+      "options": [
+        "Text that should be highlighted or marked due to relevance",
+        "A bookmark for navigation",
+        "A market listing",
+        "A marker for JavaScript"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<mark> represents text that is highlighted or marked for reference purposes, such as search result matches."
+    },
+    {
+      "id": "fb-html-30",
+      "type": "mcq",
+      "question": "How do you embed a PDF in an HTML page?",
+      "options": [
+        "<pdf src=\"file.pdf\">",
+        "<embed src=\"file.pdf\" type=\"application/pdf\"> or <iframe>",
+        "<document src=\"file.pdf\">",
+        "<object data=\"file.pdf\"> only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "PDFs can be embedded using <embed> or <iframe> with the PDF file as the src. The <object> tag can also be used."
+    },
+    {
+      "id": "fb-html-31",
+      "type": "mcq",
+      "question": "What is the difference between 'id' and 'class' attributes?",
+      "options": [
+        "They are the same",
+        "id must be unique per page; class can be reused on multiple elements",
+        "class must be unique; id can be reused",
+        "id is for CSS only; class is for JavaScript only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'id' attribute must be unique within a page. The 'class' attribute can be reused on multiple elements. IDs have higher CSS specificity."
+    },
+    {
+      "id": "fb-html-32",
+      "type": "mcq",
+      "question": "Which attribute defines a unique identifier for an HTML element?",
+      "options": [
+        "class",
+        "name",
+        "id",
+        "key"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The 'id' attribute defines a unique identifier for an HTML element within the document, used for CSS, JavaScript, and anchor links."
+    },
+    {
+      "id": "fb-html-33",
+      "type": "mcq",
+      "question": "What does the <optgroup> element do in a select dropdown?",
+      "options": [
+        "Groups related <option> elements with a label",
+        "Optimizes the dropdown performance",
+        "Makes options optional",
+        "Creates grouped checkboxes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<optgroup> groups related <option> elements within a <select> dropdown. The 'label' attribute provides a non-selectable heading."
+    },
+    {
+      "id": "fb-html-34",
+      "type": "mcq",
+      "question": "What is the purpose of the <address> element in HTML5?",
+      "options": [
+        "Any postal or physical address",
+        "Contact information for the author or owner of the document or article",
+        "Email addresses only",
+        "A web address"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<address> provides contact information for the author or owner of the document or <article>."
+    },
+    {
+      "id": "fb-html-35",
+      "type": "mcq",
+      "question": "What is the correct HTML for creating a hyperlink that opens an email client?",
+      "options": [
+        "<a href=\"email:user@example.com\">",
+        "<a href=\"mailto:user@example.com\">",
+        "<a href=\"sendto:user@example.com\">",
+        "<a href=\"contact:user@example.com\">"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The 'mailto:' URI scheme opens the default email client with a new message addressed to the specified recipient."
+    },
+    {
+      "id": "fb-html-36",
+      "type": "mcq",
+      "question": "What does the <blockquote> element represent?",
+      "options": [
+        "A section quoted from another source, with indentation",
+        "A block of code",
+        "A decorative block",
+        "A block of CSS"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<blockquote> is used for long quotations from another source. The 'cite' attribute can specify the source URL."
+    },
+    {
+      "id": "fb-html-37",
+      "type": "mcq",
+      "question": "What is the difference between 'GET' and 'POST' methods in a form?",
+      "options": [
+        "GET appends data to the URL; POST sends data in the request body",
+        "GET is secure; POST is not",
+        "GET is for images; POST is for text",
+        "There is no difference"
+      ],
+      "correctAnswer": 0,
+      "explanation": "GET appends form data to the URL as query parameters. POST sends data in the request body, suitable for large or sensitive data."
+    },
+    {
+      "id": "fb-html-38",
+      "type": "mcq",
+      "question": "What does the 'download' attribute do on an anchor tag?",
+      "options": [
+        "Downloads the linked file instead of navigating to it",
+        "Starts a download manager",
+        "Downloads the page content",
+        "Downloads images only"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 'download' attribute on an <a> tag tells the browser to download the linked resource instead of navigating to it."
+    },
+    {
+      "id": "fb-html-39",
+      "type": "mcq",
+      "question": "Which HTML element is used to define the header of a document or section?",
+      "options": [
+        "<top>",
+        "<head>",
+        "<header>",
+        "<heading>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<header> is a semantic HTML5 element representing introductory content or navigational aids. Note: <head> contains document metadata."
+    },
+    {
+      "id": "fb-html-40",
+      "type": "mcq",
+      "question": "What is the purpose of the 'aria-*' attributes in HTML?",
+      "options": [
+        "For animation effects",
+        "Accessible Rich Internet Applications - improve accessibility for assistive technologies",
+        "For styling purposes",
+        "For data storage"
+      ],
+      "correctAnswer": 1,
+      "explanation": "ARIA attributes enhance HTML accessibility for people using assistive technologies by providing semantic information about roles and states."
+    },
+    {
+      "id": "fb-html-41",
+      "type": "mcq",
+      "question": "What does the <s> element represent in HTML5?",
+      "options": [
+        "Strikethrough text that is no longer accurate or relevant",
+        "Strong emphasis",
+        "Small text",
+        "Structured text"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<s> renders text with a strikethrough and represents content that is no longer accurate or relevant."
+    },
+    {
+      "id": "fb-html-42",
+      "type": "mcq",
+      "question": "What is the <picture> element used for?",
+      "options": [
+        "Displaying an image gallery",
+        "Providing multiple image sources for responsive images based on media queries or formats",
+        "Drawing graphics with JavaScript",
+        "Creating image maps"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<picture> allows multiple <source> elements with different images for different screen sizes, resolutions, or formats."
+    },
+    {
+      "id": "fb-html-43",
+      "type": "mcq",
+      "question": "Which element is used to define a table caption?",
+      "options": [
+        "<caption>",
+        "<legend>",
+        "<figcaption>",
+        "<summary>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<caption> defines a title or caption for a <table>. It must be the first child of the <table> element."
+    },
+    {
+      "id": "fb-html-44",
+      "type": "mcq",
+      "question": "What is the purpose of the <colgroup> element?",
+      "options": [
+        "Groups columns together for styling and formatting",
+        "Collects data from columns",
+        "Creates column charts",
+        "Defines a column group in a grid"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<colgroup> specifies a group of one or more columns in a table for formatting, working with <col> elements."
+    },
+    {
+      "id": "fb-html-45",
+      "type": "mcq",
+      "question": "What does the 'crossorigin' attribute control on a <link> or <script> tag?",
+      "options": [
+        "Cross-origin resource sharing (CORS) settings for fetching the resource",
+        "Cross-browser compatibility",
+        "Creating cross-origin requests",
+        "Cross-platform rendering"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The crossorigin attribute configures CORS for external resources. Values: 'anonymous' or 'use-credentials'."
+    },
+    {
+      "id": "fb-html-46",
+      "type": "mcq",
+      "question": "What does the <time> element represent?",
+      "options": [
+        "A specific period in time or a duration",
+        "The current time on the client",
+        "A timer for JavaScript",
+        "A loading time indicator"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<time> represents a specific time, date, or duration. The 'datetime' attribute provides a machine-readable format (ISO 8601)."
+    },
+    {
+      "id": "fb-html-47",
+      "type": "mcq",
+      "question": "What is the purpose of the 'spellcheck' attribute?",
+      "options": [
+        "Defines whether an element may be checked for spelling errors",
+        "Checks code syntax",
+        "Validates form data",
+        "Checks for broken links"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 'spellcheck' attribute specifies whether an element's content should have its spelling and grammar checked by the browser."
+    },
+    {
+      "id": "fb-html-48",
+      "type": "mcq",
+      "question": "Which element is used to define the footer of a document or section?",
+      "options": [
+        "<bottom>",
+        "<footer>",
+        "<end>",
+        "<base>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<footer> is a semantic HTML5 element that represents the footer of a document, article, or section."
+    },
+    {
+      "id": "fb-html-49",
+      "type": "mcq",
+      "question": "What does the 'contenteditable' attribute do?",
+      "options": [
+        "Makes an element editable by the user in the browser",
+        "Edits the page source code",
+        "Enables content editing in a CMS",
+        "Allows the user to delete content"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The 'contenteditable' attribute makes any HTML element user-editable directly in the browser."
+    },
+    {
+      "id": "fb-html-50",
+      "type": "mcq",
+      "question": "What is the purpose of the <datalist> element?",
+      "options": [
+        "A list of data for a chart",
+        "Provides a set of predefined options for an <input> element as a suggestion list",
+        "A database list",
+        "A list of downloadable files"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<datalist> provides autocomplete suggestions for <input> elements. Unlike <select>, users can still enter custom values."
+    },
+    {
+      "id": "fb-html-51",
+      "type": "mcq",
+      "question": "What does the <del> element represent in HTML5?",
+      "options": [
+        "Deleted text, rendered as strikethrough",
+        "Delayed content",
+        "Delivery address",
+        "Delete functionality"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<del> represents text that has been deleted from a document. It is typically rendered as strikethrough."
+    },
+    {
+      "id": "fb-html-52",
+      "type": "mcq",
+      "question": "Which HTML element is used to define a term/name in a description list?",
+      "options": [
+        "<dt>",
+        "<dd>",
+        "<term>",
+        "<li>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In a description list (<dl>), <dt> defines a term/name and <dd> defines the corresponding description/details."
+    },
+    {
+      "id": "fb-html-53",
+      "type": "mcq",
+      "question": "What is the purpose of the 'loading=\"lazy\"' attribute on images?",
+      "options": [
+        "Defers loading the image until it is near the viewport, improving performance",
+        "Loads the image slowly for effect",
+        "Loads the image with low quality first",
+        "Prevents the image from loading"
+      ],
+      "correctAnswer": 0,
+      "explanation": "loading='lazy' enables native lazy loading - the browser defers loading off-screen images until the user scrolls near them."
+    },
+    {
+      "id": "fb-html-54",
+      "type": "mcq",
+      "question": "What does the <abbr> element represent?",
+      "options": [
+        "An abbreviation or acronym, with the full expansion in the 'title' attribute",
+        "An abbreviated version of a page",
+        "A shortened URL",
+        "An absolute reference"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<abbr> represents an abbreviation or acronym. The 'title' attribute provides the full expansion."
+    },
+    {
+      "id": "fb-html-55",
+      "type": "mcq",
+      "question": "What is the correct HTML for a radio button group?",
+      "options": [
+        "<input type=\"radio\" name=\"group1\"> with the same name attribute",
+        "<input type=\"radio\" group=\"group1\">",
+        "<radio name=\"group1\">",
+        "<input type=\"radio\" class=\"group1\">"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Radio buttons are grouped by sharing the same 'name' attribute. Only one button in a group can be selected at a time."
+    },
+    {
+      "id": "fb-html-56",
+      "type": "mcq",
+      "question": "What is the purpose of the <source> element within <video> or <audio>?",
+      "options": [
+        "Specifies multiple media resources with different formats for fallback",
+        "The origin of the media stream",
+        "A source code listing",
+        "The video source file only"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<source> allows specifying multiple media files in different formats. The browser picks the first supported format."
+    },
+    {
+      "id": "fb-html-57",
+      "type": "mcq",
+      "question": "What does the <bdi> element do in HTML5?",
+      "options": [
+        "Isolates a span of text that might be formatted in a different direction from surrounding text",
+        "Creates a bidirectional link",
+        "Defines a bidirectional text flow",
+        "Formats text as bold and italic"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<bdi> (Bidirectional Isolation) isolates a span of text that may have a different text direction from surrounding text."
+    },
+    {
+      "id": "fb-html-58",
+      "type": "mcq",
+      "question": "What is the purpose of the <noscript> element?",
+      "options": [
+        "Defines fallback content for users who have JavaScript disabled",
+        "Shows a notification about JavaScript errors",
+        "Prevents JavaScript execution",
+        "Disables script loading"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<noscript> provides alternative content for browsers that do not support JavaScript or have scripting disabled."
+    },
+    {
+      "id": "fb-html-59",
+      "type": "mcq",
+      "question": "What does the 'data-*' attribute provide?",
+      "options": [
+        "Custom data attributes for storing private data in HTML elements",
+        "Database connection strings",
+        "Data visualization attributes",
+        "Data validation rules"
+      ],
+      "correctAnswer": 0,
+      "explanation": "data-* attributes allow storing custom data in HTML elements. They are accessible via JavaScript's dataset property."
+    },
+    {
+      "id": "fb-html-60",
+      "type": "mcq",
+      "question": "What is the difference between <figure> and <img>?",
+      "options": [
+        "They are identical",
+        "<figure> is a semantic container for content like images with optional caption; <img> embeds an image directly",
+        "<figure> is for charts only; <img> is for photos",
+        "<figure> is deprecated"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<figure> is a semantic wrapper for self-contained content that can have an optional <figcaption>. <img> directly embeds an image."
+    }
+  ],
+  "it_industry": [
+    {
+      "id": "fb-it-1",
+      "type": "mcq",
+      "question": "What is the primary purpose of a Version Control System (VCS) like Git?",
+      "options": [
+        "Code deployment",
+        "Tracking changes, collaborating, and managing code history",
+        "Monitoring system performance",
+        "Managing databases"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A VCS tracks changes to files over time, allowing developers to revert to previous versions, create branches for parallel development, and collaborate effectively."
+    },
+    {
+      "id": "fb-it-2",
+      "type": "mcq",
+      "question": "What does 'CI/CD' stand for in software development?",
+      "options": [
+        "Code Integration / Code Deployment",
+        "Continuous Integration / Continuous Deployment or Delivery",
+        "Computer Integration / Computer Development",
+        "Code Inspection / Code Debugging"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CI/CD is a DevOps practice. Continuous Integration automatically builds and tests code changes frequently. Continuous Deployment automatically deploys validated changes to production."
+    },
+    {
+      "id": "fb-it-3",
+      "type": "mcq",
+      "question": "What is a microservices architecture?",
+      "options": [
+        "A single large application with all features",
+        "An architecture where applications are built as a collection of small, independent, deployable services",
+        "A network architecture for microchips",
+        "A database architecture"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Microservices architecture structures an application as a collection of loosely coupled, independently deployable services. Each service owns its own data and communicates via APIs."
+    },
+    {
+      "id": "fb-it-4",
+      "type": "mcq",
+      "question": "What is the main purpose of a REST API?",
+      "options": [
+        "Real-time communication between servers",
+        "Providing a standardized way for systems to communicate over HTTP using CRUD operations",
+        "File transfer between systems",
+        "Database management"
+      ],
+      "correctAnswer": 1,
+      "explanation": "REST APIs use HTTP methods (GET, POST, PUT, DELETE) to perform CRUD operations on resources. They are stateless and use JSON/XML for data exchange."
+    },
+    {
+      "id": "fb-it-5",
+      "type": "mcq",
+      "question": "What is a 'container' in the context of Docker?",
+      "options": [
+        "A physical shipping container for servers",
+        "A lightweight, standalone executable package that includes everything needed to run software",
+        "A database container",
+        "A network storage unit"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A Docker container is a lightweight, standalone executable package containing code, runtime, system tools, and libraries. Containers isolate software and ensure consistent behavior across environments."
+    },
+    {
+      "id": "fb-it-6",
+      "type": "mcq",
+      "question": "What is the Agile methodology primarily focused on?",
+      "options": [
+        "Detailed documentation and strict planning",
+        "Iterative development, collaboration, and responding to change",
+        "Following a rigid sequential process",
+        "Minimizing communication between teams"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Agile is an iterative approach emphasizing flexibility, collaboration, customer feedback, and rapid delivery over rigid processes."
+    },
+    {
+      "id": "fb-it-7",
+      "type": "mcq",
+      "question": "What is 'technical debt' in software development?",
+      "options": [
+        "Money owed for software licenses",
+        "The implied cost of additional rework caused by choosing an easy solution now instead of a better approach",
+        "Hardware debt for servers",
+        "Unpaid developer salaries"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Technical debt refers to the future cost incurred by taking shortcuts in development to meet immediate deadlines. It accumulates 'interest' through increased maintenance costs."
+    },
+    {
+      "id": "fb-it-8",
+      "type": "mcq",
+      "question": "What is the role of a Product Owner in Scrum?",
+      "options": [
+        "Writing all the code",
+        "Maximizing product value by managing the Product Backlog and prioritizing work",
+        "Managing the development team",
+        "Testing the product"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Product Owner maximizes product value by managing the Product Backlog, clearly expressing backlog items, and prioritizing them."
+    },
+    {
+      "id": "fb-it-9",
+      "type": "mcq",
+      "question": "What is a 'single point of failure' in system design?",
+      "options": [
+        "A bug that only occurs once",
+        "A component whose failure would cause the entire system to fail",
+        "A failed deployment",
+        "A single test case failure"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A single point of failure is a component whose failure would disrupt the entire system. Redundancy and failover mechanisms are used to eliminate such points."
+    },
+    {
+      "id": "fb-it-10",
+      "type": "mcq",
+      "question": "What is a 'staging environment' used for?",
+      "options": [
+        "Storing source code",
+        "A pre-production environment that mirrors production for final testing before release",
+        "Training new developers",
+        "Staging files for deployment"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A staging environment is a copy of production used for final testing before deployment, allowing validation without affecting live users."
+    },
+    {
+      "id": "fb-it-11",
+      "type": "mcq",
+      "question": "What does 'DRY' stand for in software engineering?",
+      "options": [
+        "Don't Repeat Yourself",
+        "Do Run Yourself",
+        "Digital Resource Yielding",
+        "Don't Reuse YAML"
+      ],
+      "correctAnswer": 0,
+      "explanation": "DRY (Don't Repeat Yourself) is a principle aimed at reducing repetition in code by abstracting common functionality into reusable components."
+    },
+    {
+      "id": "fb-it-12",
+      "type": "mcq",
+      "question": "What is the purpose of a load balancer?",
+      "options": [
+        "Balancing the load of database queries",
+        "Distributing network traffic across multiple servers to ensure no single server is overwhelmed",
+        "Balancing the code workload among developers",
+        "Loading balance in financial systems"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A load balancer distributes incoming network traffic across multiple backend servers, improving responsiveness and availability."
+    },
+    {
+      "id": "fb-it-13",
+      "type": "mcq",
+      "question": "What is a 'polyglot programmer'?",
+      "options": [
+        "A programmer who speaks multiple human languages",
+        "A programmer proficient in multiple programming languages",
+        "A programmer who writes code for polyglot systems",
+        "A programmer who only uses one language"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A polyglot programmer is skilled in multiple programming languages and paradigms, allowing them to choose the best language for each task."
+    },
+    {
+      "id": "fb-it-14",
+      "type": "mcq",
+      "question": "What is the 'CAP theorem' in distributed systems?",
+      "options": [
+        "A theorem about capacity planning",
+        "States that a distributed system cannot simultaneously guarantee Consistency, Availability, and Partition tolerance",
+        "A theorem about cloud computing costs",
+        "A theorem about code architecture patterns"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The CAP theorem states that in a distributed data store, you can achieve at most two of three guarantees: Consistency, Availability, and Partition tolerance."
+    },
+    {
+      "id": "fb-it-15",
+      "type": "mcq",
+      "question": "What is 'infrastructure as code' (IaC)?",
+      "options": [
+        "Writing code that runs on infrastructure",
+        "Managing and provisioning infrastructure through machine-readable definition files rather than manual processes",
+        "Coding the infrastructure layer of an application",
+        "Documenting infrastructure in code comments"
+      ],
+      "correctAnswer": 1,
+      "explanation": "IaC treats infrastructure configuration as software - managed through version control, tested, and deployed automatically using tools like Terraform and Ansible."
+    },
+    {
+      "id": "fb-it-16",
+      "type": "mcq",
+      "question": "What is a 'sidecar pattern' in cloud-native development?",
+      "options": [
+        "A sidecar motorcycle for deliveries",
+        "A pattern where a helper service is deployed alongside a primary service, sharing the same lifecycle",
+        "A pattern for side-by-side development",
+        "A pattern for parallel testing"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sidecar pattern deploys auxiliary components (logging, monitoring, proxy) as separate containers alongside the main application container."
+    },
+    {
+      "id": "fb-it-17",
+      "type": "mcq",
+      "question": "What is the purpose of unit testing?",
+      "options": [
+        "Testing the entire application as a whole",
+        "Testing individual components or functions in isolation to verify correctness",
+        "Testing user interfaces",
+        "Testing performance under load"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Unit testing validates that individual units of source code work correctly in isolation, catching bugs early and providing a safety net for refactoring."
+    },
+    {
+      "id": "fb-it-18",
+      "type": "mcq",
+      "question": "What is a 'Service Level Agreement' (SLA)?",
+      "options": [
+        "An agreement between developers about code style",
+        "A commitment between a service provider and a customer defining expected service levels",
+        "A service launch agreement",
+        "A software licensing agreement"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An SLA defines the level of service expected from a provider, including metrics like uptime percentage and response times."
+    },
+    {
+      "id": "fb-it-19",
+      "type": "mcq",
+      "question": "What is 'eventual consistency' in distributed databases?",
+      "options": [
+        "Data that will eventually be deleted",
+        "A consistency model where updates propagate to all nodes eventually, but not immediately",
+        "Data that never becomes consistent",
+        "Data that is consistent only at specific times"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Eventual consistency guarantees that if no new updates are made, all replicas will eventually converge to the same value."
+    },
+    {
+      "id": "fb-it-20",
+      "type": "mcq",
+      "question": "What is a 'monorepo' vs 'polyrepo' development approach?",
+      "options": [
+        "Monorepo uses one repository for all projects; polyrepo uses separate repos per project",
+        "Monorepo is for single developers; polyrepo is for teams",
+        "Monorepo stores only one file; polyrepo stores multiple",
+        "Monorepo is for mobile; polyrepo is for web"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A monorepo stores all code for an organization in a single repository. A polyrepo uses separate repositories per project."
+    },
+    {
+      "id": "fb-it-21",
+      "type": "mcq",
+      "question": "What is 'two-factor authentication' (2FA)?",
+      "options": [
+        "Using two passwords",
+        "A security mechanism requiring two different authentication factors (something you know, have, or are)",
+        "Logging in twice",
+        "Two-step verification for emails"
+      ],
+      "correctAnswer": 1,
+      "explanation": "2FA requires two of three factor types: knowledge (password), possession (phone/token), or inherence (fingerprint/face)."
+    },
+    {
+      "id": "fb-it-22",
+      "type": "mcq",
+      "question": "What is the purpose of a 'firewall' in network security?",
+      "options": [
+        "Prevents physical fires in server rooms",
+        "Monitors and controls incoming and outgoing network traffic based on security rules",
+        "Protects against malware only",
+        "Encrypts all network traffic"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A firewall monitors and controls network traffic based on predetermined security rules, establishing a barrier between trusted and untrusted networks."
+    },
+    {
+      "id": "fb-it-23",
+      "type": "mcq",
+      "question": "What is 'refactoring' in software development?",
+      "options": [
+        "Rewriting the entire application",
+        "Restructuring existing code without changing its external behavior to improve quality",
+        "Adding new features",
+        "Deleting unused code"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Refactoring restructures code to improve its internal structure without altering its observable behavior, reducing technical debt."
+    },
+    {
+      "id": "fb-it-24",
+      "type": "mcq",
+      "question": "What is a 'DDoS' attack?",
+      "options": [
+        "A data deletion attack",
+        "Distributed Denial of Service - overwhelming a target with traffic from multiple sources to make it unavailable",
+        "Direct database overload attack",
+        "Domain name system attack"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A DDoS attack floods a target with overwhelming traffic from multiple compromised systems (botnet), making it inaccessible to legitimate users."
+    },
+    {
+      "id": "fb-it-25",
+      "type": "mcq",
+      "question": "What is 'serverless computing'?",
+      "options": [
+        "Computing without any servers",
+        "A cloud execution model where the provider dynamically manages server allocation and you pay only for actual usage",
+        "Computing on client machines only",
+        "A model where servers are hidden in a different location"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Serverless computing allows developers to run code without provisioning servers. The cloud provider handles scaling and billing is based on actual execution time."
+    },
+    {
+      "id": "fb-it-26",
+      "type": "mcq",
+      "question": "What is a 'blue/green deployment' strategy?",
+      "options": [
+        "Deploying on blue or green servers only",
+        "Maintaining two identical environments; traffic is switched to the new version, keeping the old version for rollback",
+        "Deploying code in blue and green colors",
+        "A strategy for mobile apps only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Blue/green deployment maintains two production environments. The new version (green) is verified before traffic is switched from the old version (blue), enabling instant rollback."
+    },
+    {
+      "id": "fb-it-27",
+      "type": "mcq",
+      "question": "What is 'OAuth' used for?",
+      "options": [
+        "Password hashing",
+        "An open standard for token-based authentication and authorization without sharing credentials",
+        "Database optimization",
+        "Code obfuscation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "OAuth is an open standard for access delegation, allowing users to grant third-party applications limited access without exposing credentials."
+    },
+    {
+      "id": "fb-it-28",
+      "type": "mcq",
+      "question": "What is a 'SQL injection' attack?",
+      "options": [
+        "Injecting SQL code into a database for optimization",
+        "A security vulnerability where malicious SQL statements are inserted into input fields to manipulate the database",
+        "A method to speed up SQL queries",
+        "A way to inject new databases"
+      ],
+      "correctAnswer": 1,
+      "explanation": "SQL injection occurs when user input is improperly sanitized and concatenated into SQL queries. Parameterized queries prevent this vulnerability."
+    },
+    {
+      "id": "fb-it-29",
+      "type": "mcq",
+      "question": "What is 'Scrum' in the context of Agile?",
+      "options": [
+        "A programming language",
+        "A framework for managing complex projects with iterative sprints, daily standups, and defined roles",
+        "A code review tool",
+        "A deployment strategy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Scrum is a lightweight Agile framework using fixed-length iterations (sprints), daily standups, sprint planning, reviews, and retrospectives."
+    },
+    {
+      "id": "fb-it-30",
+      "type": "mcq",
+      "question": "What is 'shadow IT'?",
+      "options": [
+        "IT systems running in the dark",
+        "IT systems built and used inside an organization without explicit organizational approval",
+        "A security system for shadows",
+        "A dark theme for IT dashboards"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Shadow IT refers to technology systems used within an organization without IT department approval, posing security and compliance risks."
+    },
+    {
+      "id": "fb-it-31",
+      "type": "mcq",
+      "question": "What is a 'canary release'?",
+      "options": [
+        "A release containing bird-related features",
+        "A deployment strategy that rolls out changes to a small subset of users before full deployment",
+        "A release with known bugs",
+        "A release that is cancelled"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A canary release incrementally rolls out a new version to a small percentage of users first, minimizing the blast radius of potential problems."
+    },
+    {
+      "id": "fb-it-32",
+      "type": "mcq",
+      "question": "What does the 'L' in SOLID principles stand for?",
+      "options": [
+        "Large classes are bad",
+        "Liskov Substitution Principle - derived classes must be substitutable for their base classes",
+        "Lazy loading principle",
+        "Low coupling principle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Liskov Substitution Principle states that objects of a superclass should be replaceable with objects of its subclasses without affecting program correctness."
+    },
+    {
+      "id": "fb-it-33",
+      "type": "mcq",
+      "question": "What is 'vertical scaling' vs 'horizontal scaling'?",
+      "options": [
+        "Vertical adds power to a single server; horizontal adds more servers",
+        "Vertical is for databases; horizontal is for web servers",
+        "Vertical is cheaper; horizontal is more expensive",
+        "They are the same"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Vertical scaling (scale up) adds resources to a single node. Horizontal scaling (scale out) adds more nodes, offering better fault tolerance."
+    },
+    {
+      "id": "fb-it-34",
+      "type": "mcq",
+      "question": "What is 'pair programming' in extreme programming?",
+      "options": [
+        "Two programmers working on different tasks together",
+        "Two programmers at one workstation - one writes code (driver), the other reviews (navigator)",
+        "A pair of programmers reviewing code",
+        "Two teams working in parallel"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pair programming involves two developers working together at one computer. The driver writes code while the navigator reviews each line."
+    },
+    {
+      "id": "fb-it-35",
+      "type": "mcq",
+      "question": "What is 'HTTPS' and how does it differ from HTTP?",
+      "options": [
+        "HTTPS is HTTP with SSL/TLS encryption, ensuring secure communication",
+        "HTTPS is a faster version of HTTP",
+        "HTTPS uses UDP instead of TCP",
+        "HTTPS is for secure file transfer only"
+      ],
+      "correctAnswer": 0,
+      "explanation": "HTTPS encrypts HTTP communication using SSL/TLS, ensuring confidentiality, integrity, and authentication."
+    },
+    {
+      "id": "fb-it-36",
+      "type": "mcq",
+      "question": "What is 'Test-Driven Development' (TDD)?",
+      "options": [
+        "Writing tests after implementing features",
+        "A process where you write a failing test first, implement minimal code to pass it, then refactor",
+        "Testing by a dedicated QA team",
+        "Writing tests only for critical features"
+      ],
+      "correctAnswer": 1,
+      "explanation": "TDD follows: Red (write failing test), Green (write code to pass), Refactor (improve). This ensures comprehensive test coverage."
+    },
+    {
+      "id": "fb-it-37",
+      "type": "mcq",
+      "question": "What is 'container orchestration'?",
+      "options": [
+        "Arranging containers in a warehouse",
+        "Automated deployment, scaling, and management of containerized applications (e.g., Kubernetes)",
+        "Orchestrating music with containers",
+        "Installing Docker on servers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Container orchestration automates the lifecycle of containers: deployment, scaling, networking, and health monitoring. Kubernetes is the leading platform."
+    },
+    {
+      "id": "fb-it-38",
+      "type": "mcq",
+      "question": "What is 'data mining'?",
+      "options": [
+        "Mining for physical data storage",
+        "The process of discovering patterns and insights from large datasets using statistical and ML techniques",
+        "Extracting data from databases",
+        "Deleting old data"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Data mining discovers patterns in large data sets using methods from statistics, machine learning, and database systems."
+    },
+    {
+      "id": "fb-it-39",
+      "type": "mcq",
+      "question": "What is a 'stored procedure' in databases?",
+      "options": [
+        "A procedure stored in cache memory",
+        "A set of precompiled SQL statements stored on the database server that can be executed as a single unit",
+        "A procedure for backing up data",
+        "A procedure for indexing"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A stored procedure is a set of SQL statements with procedural logic stored in the database, reducing network traffic and improving performance."
+    },
+    {
+      "id": "fb-it-40",
+      "type": "mcq",
+      "question": "What is 'phishing' in cybersecurity?",
+      "options": [
+        "A technique for catching fish",
+        "A social engineering attack where attackers impersonate legitimate entities to steal sensitive information",
+        "A network scanning technique",
+        "A password cracking method"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Phishing uses deceptive emails or websites that appear legitimate to trick victims into revealing passwords or other sensitive data."
+    },
+    {
+      "id": "fb-it-41",
+      "type": "mcq",
+      "question": "What is the purpose of a 'CDN' (Content Delivery Network)?",
+      "options": [
+        "A network for delivering CDs",
+        "A geographically distributed network of servers that deliver content from the nearest server",
+        "A network for code delivery",
+        "A database content network"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A CDN distributes content across geographically dispersed servers, reducing latency and improving load times by serving from the nearest location."
+    },
+    {
+      "id": "fb-it-42",
+      "type": "mcq",
+      "question": "What is 'technical documentation' in software projects?",
+      "options": [
+        "Only user manuals",
+        "Written information about the software system including architecture, APIs, setup guides, and usage",
+        "Code comments only",
+        "Marketing materials"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Technical documentation encompasses all written artifacts: requirements, architecture, API docs, installation guides, and user manuals."
+    },
+    {
+      "id": "fb-it-43",
+      "type": "mcq",
+      "question": "What is 'NoSQL' database?",
+      "options": [
+        "A database with no SQL support",
+        "A non-relational database designed for specific data models like document, key-value, or graph",
+        "An SQL database without tables",
+        "A database that only runs on NoSQL servers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "NoSQL databases are non-relational and designed for specific data models: document (MongoDB), key-value (Redis), column-family (Cassandra), or graph (Neo4j)."
+    },
+    {
+      "id": "fb-it-44",
+      "type": "mcq",
+      "question": "What is 'Tech Stack' (technology stack)?",
+      "options": [
+        "A stack of computer hardware",
+        "The combination of languages, frameworks, databases, and tools used to build an application",
+        "A stack of technical books",
+        "A stack trace in code"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A technology stack is the set of technologies used to build and run an application, e.g., LAMP or MERN."
+    },
+    {
+      "id": "fb-it-45",
+      "type": "mcq",
+      "question": "What is 'UX design'?",
+      "options": [
+        "User Experience design - creating meaningful and usable interactions between users and products",
+        "Unix Experience design",
+        "Universal XML design",
+        "Only visual interface design"
+      ],
+      "correctAnswer": 0,
+      "explanation": "UX design encompasses all aspects of user interaction with a product: usability, accessibility, efficiency, and satisfaction."
+    },
+    {
+      "id": "fb-it-46",
+      "type": "mcq",
+      "question": "What is a 'sprint retrospective' in Scrum?",
+      "options": [
+        "A meeting to review product features",
+        "A meeting where the team reflects on the sprint and identifies improvements for the next sprint",
+        "A planning meeting",
+        "A meeting with stakeholders"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sprint retrospective is held after the sprint review. The team discusses what went well and what to improve in the next sprint."
+    },
+    {
+      "id": "fb-it-47",
+      "type": "mcq",
+      "question": "What is 'API versioning'?",
+      "options": [
+        "Updating the API to a new language version",
+        "Managing changes to an API over time while maintaining backward compatibility",
+        "Versioning code files",
+        "Creating different API versions for different users"
+      ],
+      "correctAnswer": 1,
+      "explanation": "API versioning allows evolving an API without breaking existing clients, using strategies like URI versioning or header versioning."
+    },
+    {
+      "id": "fb-it-48",
+      "type": "mcq",
+      "question": "What is 'data governance'?",
+      "options": [
+        "Government regulation of data",
+        "A set of processes and policies ensuring effective data management, quality, security, and compliance",
+        "A software for data management",
+        "Database administration"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Data governance encompasses the overall management of data availability, usability, integrity, and security."
+    },
+    {
+      "id": "fb-it-49",
+      "type": "mcq",
+      "question": "What is 'edge computing'?",
+      "options": [
+        "Computing at the edge of a desk",
+        "A distributed paradigm that brings computation and data storage closer to the data source",
+        "The edge of the network where data is least important",
+        "A type of cloud computing"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Edge computing processes data near the source (IoT devices, sensors) rather than in a centralized cloud, reducing latency."
+    },
+    {
+      "id": "fb-it-50",
+      "type": "mcq",
+      "question": "What is 'Kubernetes'?",
+      "options": [
+        "A programming language",
+        "An open-source container orchestration platform for automating deployment, scaling, and management",
+        "A database system",
+        "A monitoring tool"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Kubernetes (K8s) is an open-source platform for automating container deployment, scaling, and management across clusters of hosts."
+    },
+    {
+      "id": "fb-it-51",
+      "type": "mcq",
+      "question": "What is 'DevOps'?",
+      "options": [
+        "A combination of development and operations teams only",
+        "A cultural and technical movement focusing on collaboration, automation, and monitoring throughout the software lifecycle",
+        "A specific job title",
+        "A programming methodology"
+      ],
+      "correctAnswer": 1,
+      "explanation": "DevOps combines development and operations practices emphasizing automation, CI/CD, infrastructure as code, and monitoring."
+    },
+    {
+      "id": "fb-it-52",
+      "type": "mcq",
+      "question": "What is a 'distributed denial of service' attack?",
+      "options": [
+        "An attack from a single source",
+        "An attack that overwhelms a service by sending traffic from many sources simultaneously",
+        "An attack on distributed databases",
+        "A type of malware"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A distributed denial of service (DDoS) attack uses multiple compromised systems to flood a target with traffic."
+    },
+    {
+      "id": "fb-it-53",
+      "type": "mcq",
+      "question": "What does 'Open Source' software mean?",
+      "options": [
+        "Software that is free of cost",
+        "Software with source code that anyone can inspect, modify, and distribute",
+        "Open access to databases",
+        "Software that runs on open platforms"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Open source software has its source code available for anyone to view, modify, and distribute under license terms."
+    },
+    {
+      "id": "fb-it-54",
+      "type": "mcq",
+      "question": "What is a 'Waterfall' model in software development?",
+      "options": [
+        "An iterative development model",
+        "A sequential, linear development process where each phase must be completed before the next begins",
+        "A model where requirements can change at any time",
+        "A testing methodology"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Waterfall model follows a sequential flow: requirements, design, implementation, testing, deployment, and maintenance."
+    },
+    {
+      "id": "fb-it-55",
+      "type": "mcq",
+      "question": "What is the purpose of 'Terraform'?",
+      "options": [
+        "A container runtime",
+        "An infrastructure as code tool for building, changing, and versioning infrastructure safely and efficiently",
+        "A configuration management tool",
+        "A CI/CD server"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Terraform is an IaC tool that allows defining and provisioning infrastructure using declarative configuration files."
+    },
+    {
+      "id": "fb-it-56",
+      "type": "mcq",
+      "question": "What is 'multi-factor authentication'?",
+      "options": [
+        "Using multiple passwords",
+        "An authentication method requiring two or more verification factors",
+        "Multiple login attempts",
+        "Multiple user accounts"
+      ],
+      "correctAnswer": 1,
+      "explanation": "MFA requires multiple verification factors from different categories: knowledge, possession, and inherence."
+    },
+    {
+      "id": "fb-it-57",
+      "type": "mcq",
+      "question": "What is the purpose of a 'reverse proxy'?",
+      "options": [
+        "Proxying requests from clients to the internet",
+        "Sitting in front of web servers and forwarding client requests to those servers",
+        "A proxy for database connections",
+        "A proxy that reverses IP addresses"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A reverse proxy accepts client requests, forwards them to backend servers, and returns the responses, providing load balancing and security."
+    },
+    {
+      "id": "fb-it-58",
+      "type": "mcq",
+      "question": "What is 'GDPR' in the context of data privacy?",
+      "options": [
+        "A programming standard",
+        "General Data Protection Regulation - a European Union regulation on data protection and privacy",
+        "A database protocol",
+        "A network security protocol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "GDPR is an EU regulation that gives individuals control over their personal data and imposes strict rules on data handling."
+    },
+    {
+      "id": "fb-it-59",
+      "type": "mcq",
+      "question": "What is a 'WebSocket' used for?",
+      "options": [
+        "A new HTML tag",
+        "A protocol providing full-duplex communication channels over a single TCP connection",
+        "A web security protocol",
+        "A database connection protocol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "WebSocket enables real-time, bidirectional communication between client and server over a persistent connection."
+    },
+    {
+      "id": "fb-it-60",
+      "type": "mcq",
+      "question": "What is the purpose of a 'message queue' (e.g., RabbitMQ, Kafka)?",
+      "options": [
+        "Storing messages in a database",
+        "Decoupling application components by allowing asynchronous communication through a queue",
+        "A queue of users waiting for service",
+        "An email queue"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Message queues enable asynchronous communication between distributed system components, improving scalability and reliability."
+    }
+  ]
+}

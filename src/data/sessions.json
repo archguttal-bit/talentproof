@@ -1,0 +1,4680 @@
+{
+  "sessions": [
+    {
+      "id": "session-1",
+      "code": "482917",
+      "sessionName": "Java Fundamentals Screening",
+      "customQuestions": [
+        "Explain polymorphism with an example",
+        "What is the difference between abstract class and interface?"
+      ],
+      "passingMarks": 6,
+      "subject": "Java",
+      "createdAt": "2025-06-15T10:00:00.000Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "jane@example.com",
+          "name": "Jane Doe",
+          "score": 8,
+          "passed": true,
+          "completedAt": "2025-06-16T14:00:00.000Z"
+        },
+        {
+          "email": "mike@example.com",
+          "name": "Mike Ross",
+          "score": 5,
+          "passed": false,
+          "completedAt": "2025-06-17T10:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "session-2",
+      "code": "735104",
+      "sessionName": "Python Developer Test",
+      "customQuestions": [
+        "Write a function to reverse a linked list",
+        "Explain list comprehension with examples"
+      ],
+      "passingMarks": 7,
+      "subject": "Python",
+      "createdAt": "2025-06-18T09:00:00.000Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "lisa@example.com",
+          "name": "Lisa Park",
+          "score": 9,
+          "passed": true,
+          "completedAt": "2025-06-19T11:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "1782471029643-5c67dm6",
+      "code": "734192",
+      "sessionName": "Test",
+      "customQuestions": [
+        "Explain Loop"
+      ],
+      "aiQuestions": [],
+      "passingMarks": 3,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T10:50:29.643Z",
+      "createdBy": "user-2",
+      "participants": []
+    },
+    {
+      "id": "1782471888315-1j2vg4n",
+      "code": "625930",
+      "sessionName": "Test",
+      "customQuestions": [
+        "What Is Loop?"
+      ],
+      "aiQuestions": [],
+      "passingMarks": 2,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T11:04:48.316Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 10,
+          "passed": true,
+          "completedAt": "2026-06-26T11:08:51.788Z"
+        }
+      ]
+    },
+    {
+      "id": "1782472883408-9rgnytb",
+      "code": "829219",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [],
+      "passingMarks": 3,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T11:21:23.411Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782473528975-t9kwzjm",
+      "code": "916571",
+      "sessionName": "Test",
+      "customQuestions": [
+        "What Is Loop?"
+      ],
+      "aiQuestions": [],
+      "passingMarks": 3,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T11:32:09.017Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782477689550-296sif1",
+      "code": "659993",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [],
+      "passingMarks": 2,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T12:41:29.551Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782481387294-32x0zzz",
+      "code": "992022",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What does the HTML tag <nav> represent?",
+          "options": [
+            "Main content of the page",
+            "Navigation section of the page",
+            "Header section of the page",
+            "Footer section of the page"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <nav> tag defines a set of navigation links, which can be used to navigate to other pages or to different sections within the current page."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding for the HTML document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "language"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The charset attribute specifies the character encoding for the HTML document, and it is typically set to 'UTF-8' to support a wide range of characters."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML <section> tag?",
+          "options": [
+            "To define a header section",
+            "To define a footer section",
+            "To define a self-contained piece of content",
+            "To define a navigation section"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The <section> tag defines a self-contained piece of content, such as a chapter, an article, or a section of a document."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "<tr>",
+            "<td>",
+            "<th>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <tr> tag defines a table row, which contains one or more table cells defined by the <td> or <th> tags."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What does the HTML attribute 'alt' specify for an image?",
+          "options": [
+            "The image source",
+            "The image width and height",
+            "The image description",
+            "The image border style"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The alt attribute specifies the text that is displayed if the image cannot be loaded, and it also provides a description of the image for accessibility purposes."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header cell?",
+          "options": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <th> tag defines a table header cell, which is typically used to display column or row headings in a table."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML <article> tag?",
+          "options": [
+            "To define a header section",
+            "To define a footer section",
+            "To define a self-contained piece of content",
+            "To define a navigation section"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The <article> tag defines a self-contained piece of content, such as a blog post, a news article, or a forum post."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the language of the HTML document?",
+          "options": [
+            "lang",
+            "language",
+            "type",
+            "charset"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The lang attribute specifies the language of the HTML document, which can be used to determine the language and character encoding of the document."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What does the HTML tag <aside> represent?",
+          "options": [
+            "Main content of the page",
+            "Navigation section of the page",
+            "Header section of the page",
+            "Secondary or tangential content"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The <aside> tag defines secondary or tangential content, such as a sidebar, a footnote, or a pull quote, which is related to the main content of the page."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph of text?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<br>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <p> tag defines a paragraph of text, which is typically used to display a block of text in a document."
+        }
+      ],
+      "passingMarks": 3,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T13:43:07.295Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 5,
+          "passed": true,
+          "completedAt": "2026-06-26T13:44:40.456Z"
+        }
+      ]
+    },
+    {
+      "id": "1782481609413-hdsmejw",
+      "code": "792890",
+      "sessionName": "Python",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'self' parameter in a Python class method?",
+          "options": [
+            "To access static variables",
+            "To access class variables",
+            "To access instance variables",
+            "To access local variables"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'self' parameter is used to access instance variables in a Python class method."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "What is the difference between 'is' and '==' operators in Python?",
+          "options": [
+            "'is' checks for identity, '==' checks for equality",
+            "'is' checks for equality, '==' checks for identity",
+            "'is' checks for type, '==' checks for value",
+            "'is' checks for value, '==' checks for type"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'is' operator checks if both variables point to the same object in memory, while the '==' operator checks if the values of both variables are equal."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the purpose of the 'try-except' block in Python?",
+          "options": [
+            "To handle runtime errors",
+            "To handle syntax errors",
+            "To handle logical errors",
+            "To handle all types of errors"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'try-except' block is used to handle runtime errors, also known as exceptions, in Python."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "What is the use of the 'join()' function in Python?",
+          "options": [
+            "To concatenate strings",
+            "To split strings",
+            "To search strings",
+            "To replace strings"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'join()' function is used to concatenate strings in Python."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'lambda' function in Python?",
+          "options": [
+            "To define a normal function",
+            "To define an anonymous function",
+            "To define a class",
+            "To define a module"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'lambda' function is used to define small, anonymous functions in Python."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "What is the use of the 'map()' function in Python?",
+          "options": [
+            "To apply a function to each item in a list",
+            "To filter items in a list",
+            "To sort items in a list",
+            "To reverse items in a list"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'map()' function is used to apply a function to each item in a list in Python."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'finally' block in Python?",
+          "options": [
+            "To handle runtime errors",
+            "To handle syntax errors",
+            "To execute code regardless of exceptions",
+            "To skip code in case of exceptions"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'finally' block is used to execute code regardless of whether an exception was thrown or not in Python."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "What is the use of the 'zip()' function in Python?",
+          "options": [
+            "To concatenate lists",
+            "To split lists",
+            "To iterate over two lists in parallel",
+            "To reverse lists"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'zip()' function is used to iterate over two lists in parallel in Python."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'break' statement in Python?",
+          "options": [
+            "To exit a loop",
+            "To skip a loop iteration",
+            "To restart a loop",
+            "To continue a loop"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'break' statement is used to exit a loop in Python."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "What is the use of the 'enumerate()' function in Python?",
+          "options": [
+            "To get the index and value of each item in a list",
+            "To get the index of each item in a list",
+            "To get the value of each item in a list",
+            "To get the length of a list"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'enumerate()' function is used to get the index and value of each item in a list in Python."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "Python",
+      "createdAt": "2026-06-26T13:46:49.413Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 4,
+          "passed": false,
+          "completedAt": "2026-06-26T13:47:37.830Z"
+        }
+      ]
+    },
+    {
+      "id": "1782483442303-q45k7xq",
+      "code": "243412",
+      "sessionName": "Test",
+      "customQuestions": [
+        "Explain SSO?"
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML doctype declaration?",
+          "options": [
+            "To declare the character encoding of the document",
+            "To specify the version of HTML being used",
+            "To link to an external stylesheet",
+            "To define a variable"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The HTML doctype declaration is used to specify the version of HTML being used, which helps browsers to render the page correctly."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a self-contained piece of content?",
+          "options": [
+            "article",
+            "section",
+            "div",
+            "span"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The article element is used to represent a self-contained piece of content, such as a blog post or a news article."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the HTML elements 'b' and 'strong'?",
+          "options": [
+            "The 'b' element is used for bold text, while the 'strong' element is used for italic text",
+            "The 'b' element is used for italic text, while the 'strong' element is used for bold text",
+            "The 'b' element is used for bold text, while the 'strong' element is used for strongly emphasized text",
+            "The 'b' element is used for strongly emphasized text, while the 'strong' element is used for bold text"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'b' element is used to represent bold text, while the 'strong' element is used to represent strongly emphasized text, which is typically rendered in bold."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the source of an image?",
+          "options": [
+            "src",
+            "alt",
+            "title",
+            "href"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The src attribute is used to specify the source of an image, which is the URL of the image file."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML 'nav' element?",
+          "options": [
+            "To define a navigation menu",
+            "To define a footer section",
+            "To define a header section",
+            "To define a main content section"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The nav element is used to define a navigation menu, which contains links to other pages or sections of the website."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a table data cell?",
+          "options": [
+            "td",
+            "th",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The td element is used to represent a table data cell, which contains the actual data in a table."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between the HTML elements 'ol' and 'ul'?",
+          "options": [
+            "The 'ol' element is used for unordered lists, while the 'ul' element is used for ordered lists",
+            "The 'ol' element is used for ordered lists, while the 'ul' element is used for unordered lists",
+            "The 'ol' element is used for definition lists, while the 'ul' element is used for unordered lists",
+            "The 'ol' element is used for unordered lists, while the 'ul' element is used for definition lists"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'ol' element is used to represent an ordered list, which is a list of items in a specific order, while the 'ul' element is used to represent an unordered list, which is a list of items without a specific order."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the language of a document?",
+          "options": [
+            "lang",
+            "href",
+            "src",
+            "title"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The lang attribute is used to specify the language of a document, which helps search engines and screen readers to understand the content of the page."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML 'header' element?",
+          "options": [
+            "To define a navigation menu",
+            "To define a footer section",
+            "To define a header section",
+            "To define a main content section"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The header element is used to define a header section, which typically contains the title and logo of a website, as well as navigation links."
+        }
+      ],
+      "passingMarks": 2,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T14:17:22.303Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782483553966-an948gx",
+      "code": "629989",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the alt attribute in the img tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To add a border to the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The alt attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded or is accessed by a screen reader."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The tr tag is used to define a table row, while the td tag is used to define a table cell and the th tag is used to define a table header cell."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the span and div tags?",
+          "options": [
+            "The span tag is a block-level element and the div tag is an inline element",
+            "The span tag is an inline element and the div tag is a block-level element",
+            "The span tag is used for tables and the div tag is used for forms",
+            "The span tag is used for forms and the div tag is used for tables"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The span tag is an inline element, which means it does not start a new line, while the div tag is a block-level element, which means it starts a new line."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "How do you create a link to a specific part of an HTML document?",
+          "options": [
+            "Using the a tag with the href attribute set to the id of the element",
+            "Using the link tag with the href attribute set to the id of the element",
+            "Using the anchor tag with the name attribute set to the id of the element",
+            "Using the id attribute with the href attribute set to the id of the element"
+          ],
+          "correctAnswer": 0,
+          "explanation": "To create a link to a specific part of an HTML document, you use the a tag with the href attribute set to the id of the element, preceded by a hash symbol (#)."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the meta tag in HTML?",
+          "options": [
+            "To add a script to the HTML document",
+            "To add a style to the HTML document",
+            "To provide metadata about the HTML document",
+            "To add a link to the HTML document"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The meta tag is used to provide metadata about the HTML document, such as the character encoding, author, and keywords."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of an HTML document?",
+          "options": [
+            "charset",
+            "encoding",
+            "character-set",
+            "codepage"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The charset attribute is used to specify the character encoding of an HTML document, such as UTF-8 or ISO-8859-1."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "How do you create a dropdown list in HTML?",
+          "options": [
+            "Using the select tag with the option tag",
+            "Using the dropdown tag with the option tag",
+            "Using the list tag with the option tag",
+            "Using the menu tag with the option tag"
+          ],
+          "correctAnswer": 0,
+          "explanation": "To create a dropdown list in HTML, you use the select tag with the option tag, where each option tag represents an item in the list."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "What is the purpose of the label tag in HTML?",
+          "options": [
+            "To add a caption to a table",
+            "To add a title to a webpage",
+            "To associate a text description with a form element",
+            "To add a border to a form element"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The label tag is used to associate a text description with a form element, such as a checkbox or radio button, to provide a text description of the element."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header cell?",
+          "options": [
+            "td",
+            "th",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The th tag is used to define a table header cell, which is typically used to display column or row headings in a table."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "How do you create a horizontal line in HTML?",
+          "options": [
+            "Using the hr tag",
+            "Using the br tag",
+            "Using the p tag",
+            "Using the div tag"
+          ],
+          "correctAnswer": 0,
+          "explanation": "To create a horizontal line in HTML, you use the hr tag, which is a self-closing tag that inserts a horizontal line into the document."
+        }
+      ],
+      "passingMarks": 2,
+      "subject": "HTML",
+      "createdAt": "2026-06-26T14:19:13.966Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 1,
+          "passed": false,
+          "completedAt": "2026-06-26T14:20:13.732Z",
+          "forcedSubmission": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782547884785-qfmfwq3",
+      "code": "105634",
+      "sessionName": "Certificate",
+      "customQuestions": [
+        "Explain"
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML doctype declaration?",
+          "options": [
+            "To declare the character encoding of the document",
+            "To specify the version of HTML being used",
+            "To link to an external stylesheet",
+            "To define the document type"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The HTML doctype declaration is used to define the document type and version of HTML being used, which helps the browser to render the page correctly."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a self-contained piece of content, such as a blog post or a news article?",
+          "options": [
+            "section",
+            "article",
+            "aside",
+            "nav"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The article element is used to represent a self-contained piece of content, such as a blog post or a news article, that can be independently distributed or reused."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the HTML elements 'b' and 'strong'?",
+          "options": [
+            "The 'b' element is used for bold text, while the 'strong' element is used for italic text",
+            "The 'b' element is used for italic text, while the 'strong' element is used for bold text",
+            "The 'b' element is used for bold text, while the 'strong' element is used for emphasis",
+            "The 'b' element is used for emphasis, while the 'strong' element is used for bold text"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'b' element is used to represent bold text, while the 'strong' element is used to represent emphasis, which is typically rendered as bold text."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "lang"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The charset attribute is used to specify the character encoding of a document, such as UTF-8 or ISO-8859-1."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML 'label' element?",
+          "options": [
+            "To provide a caption for a table",
+            "To provide a title for a webpage",
+            "To associate a text description with a form element",
+            "To create a hyperlink"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The label element is used to associate a text description with a form element, such as a checkbox or radio button, to provide a clear and accessible description of the element."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a table?",
+          "options": [
+            "table",
+            "grid",
+            "list",
+            "frame"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The table element is used to represent a table, which is a structured set of data consisting of rows and columns."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML 'meta' element?",
+          "options": [
+            "To provide metadata about a document",
+            "To specify the character encoding of a document",
+            "To link to an external stylesheet",
+            "To create a hyperlink"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The meta element is used to provide metadata about a document, such as the author, keywords, or description, which can be used by search engines or other tools to understand the content of the page."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the source of an image?",
+          "options": [
+            "src",
+            "href",
+            "url",
+            "link"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The src attribute is used to specify the source of an image, which is typically a URL or a file path."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML 'footer' element?",
+          "options": [
+            "To provide a header for a webpage",
+            "To provide a navigation menu for a webpage",
+            "To provide information about the author of a webpage",
+            "To provide copyright information or other secondary content"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The footer element is used to provide copyright information, contact information, or other secondary content that is typically found at the bottom of a webpage."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-27T08:11:24.785Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 5,
+          "passed": true,
+          "completedAt": "2026-06-27T08:45:44.749Z",
+          "forcedSubmission": false,
+          "violationCount": 2
+        }
+      ]
+    },
+    {
+      "id": "1782552640199-e1au1rh",
+      "code": "609644",
+      "sessionName": "Test",
+      "customQuestions": [
+        "Explain"
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a tooltip for the image",
+            "To specify the alternative text for the image",
+            "To link the image to another webpage"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to specify the alternative text for an image, which is displayed when the image cannot be loaded or is accessed by a screen reader."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'tr' tag is used to define a table row in HTML."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'strong' and 'b' tags in HTML?",
+          "options": [
+            "The 'strong' tag is used for italic text, while the 'b' tag is used for bold text",
+            "The 'strong' tag is used for bold text, while the 'b' tag is used for italic text",
+            "The 'strong' tag is used to indicate strong importance, while the 'b' tag is used to apply bold styling",
+            "The 'strong' tag is used to apply italic styling, while the 'b' tag is used to indicate strong importance"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'strong' tag is used to indicate strong importance, while the 'b' tag is used to apply bold styling."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "language"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'charset' attribute is used to specify the character encoding of a document in HTML."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'label' tag in HTML?",
+          "options": [
+            "To define a table",
+            "To define a list",
+            "To define a form field",
+            "To define a text label for a form field"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The 'label' tag is used to define a text label for a form field in HTML."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph of text?",
+          "options": [
+            "p",
+            "span",
+            "div",
+            "h1"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'p' tag is used to define a paragraph of text in HTML."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the link URL",
+            "To specify the link text",
+            "To specify a tooltip for the link",
+            "To specify the link target"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'title' attribute is used to specify a tooltip for a link in HTML."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the width and height of an image?",
+          "options": [
+            "size",
+            "width",
+            "height",
+            "style"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'width' and 'height' attributes are used to specify the width and height of an image in HTML."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'fieldset' tag in HTML?",
+          "options": [
+            "To define a table",
+            "To define a list",
+            "To group related form fields",
+            "To define a paragraph of text"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'fieldset' tag is used to group related form fields in HTML."
+        }
+      ],
+      "passingMarks": 5,
+      "subject": "HTML",
+      "createdAt": "2026-06-27T09:30:40.199Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 7,
+          "passed": true,
+          "completedAt": "2026-06-27T09:32:14.743Z",
+          "forcedSubmission": false,
+          "violationCount": 0
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 5,
+          "passed": true,
+          "completedAt": "2026-06-27T09:33:25.059Z",
+          "forcedSubmission": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782552884989-9asicyk",
+      "code": "175394",
+      "sessionName": "A",
+      "customQuestions": [
+        "A"
+      ],
+      "aiQuestions": [
+        {
+          "id": "fb-it-4",
+          "type": "mcq",
+          "question": "What is the main purpose of a REST API?",
+          "options": [
+            "Real-time communication between servers",
+            "Providing a standardized way for systems to communicate over HTTP using CRUD operations",
+            "File transfer between systems",
+            "Database management"
+          ],
+          "correctAnswer": 1,
+          "explanation": "REST APIs use HTTP methods (GET, POST, PUT, DELETE) to perform CRUD operations on resources. They are stateless and use JSON/XML for data exchange."
+        },
+        {
+          "id": "fb-it-31",
+          "type": "mcq",
+          "question": "What is a 'canary release'?",
+          "options": [
+            "A release containing bird-related features",
+            "A deployment strategy that rolls out changes to a small subset of users before full deployment",
+            "A release with known bugs",
+            "A release that is cancelled"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A canary release incrementally rolls out a new version to a small percentage of users first, minimizing the blast radius of potential problems."
+        },
+        {
+          "id": "fb-it-36",
+          "type": "mcq",
+          "question": "What is 'Test-Driven Development' (TDD)?",
+          "options": [
+            "Writing tests after implementing features",
+            "A process where you write a failing test first, implement minimal code to pass it, then refactor",
+            "Testing by a dedicated QA team",
+            "Writing tests only for critical features"
+          ],
+          "correctAnswer": 1,
+          "explanation": "TDD follows: Red (write failing test), Green (write code to pass), Refactor (improve). This ensures comprehensive test coverage."
+        },
+        {
+          "id": "fb-it-16",
+          "type": "mcq",
+          "question": "What is a 'sidecar pattern' in cloud-native development?",
+          "options": [
+            "A sidecar motorcycle for deliveries",
+            "A pattern where a helper service is deployed alongside a primary service, sharing the same lifecycle",
+            "A pattern for side-by-side development",
+            "A pattern for parallel testing"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The sidecar pattern deploys auxiliary components (logging, monitoring, proxy) as separate containers alongside the main application container."
+        },
+        {
+          "id": "fb-it-29",
+          "type": "mcq",
+          "question": "What is 'Scrum' in the context of Agile?",
+          "options": [
+            "A programming language",
+            "A framework for managing complex projects with iterative sprints, daily standups, and defined roles",
+            "A code review tool",
+            "A deployment strategy"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Scrum is a lightweight Agile framework using fixed-length iterations (sprints), daily standups, sprint planning, reviews, and retrospectives."
+        },
+        {
+          "id": "fb-it-24",
+          "type": "mcq",
+          "question": "What is a 'DDoS' attack?",
+          "options": [
+            "A data deletion attack",
+            "Distributed Denial of Service - overwhelming a target with traffic from multiple sources to make it unavailable",
+            "Direct database overload attack",
+            "Domain name system attack"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A DDoS attack floods a target with overwhelming traffic from multiple compromised systems (botnet), making it inaccessible to legitimate users."
+        },
+        {
+          "id": "fb-it-55",
+          "type": "mcq",
+          "question": "What is the purpose of 'Terraform'?",
+          "options": [
+            "A container runtime",
+            "An infrastructure as code tool for building, changing, and versioning infrastructure safely and efficiently",
+            "A configuration management tool",
+            "A CI/CD server"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Terraform is an IaC tool that allows defining and provisioning infrastructure using declarative configuration files."
+        },
+        {
+          "id": "fb-it-3",
+          "type": "mcq",
+          "question": "What is a microservices architecture?",
+          "options": [
+            "A single large application with all features",
+            "An architecture where applications are built as a collection of small, independent, deployable services",
+            "A network architecture for microchips",
+            "A database architecture"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Microservices architecture structures an application as a collection of loosely coupled, independently deployable services. Each service owns its own data and communicates via APIs."
+        },
+        {
+          "id": "fb-it-9",
+          "type": "mcq",
+          "question": "What is a 'single point of failure' in system design?",
+          "options": [
+            "A bug that only occurs once",
+            "A component whose failure would cause the entire system to fail",
+            "A failed deployment",
+            "A single test case failure"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A single point of failure is a component whose failure would disrupt the entire system. Redundancy and failover mechanisms are used to eliminate such points."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "IT Industry",
+      "createdAt": "2026-06-27T09:34:44.989Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782555501519-cxa82rf",
+      "code": "193744",
+      "sessionName": "Test",
+      "customQuestions": [
+        "Explain SSO"
+      ],
+      "aiQuestions": [
+        {
+          "id": "fb-it-7",
+          "type": "mcq",
+          "question": "What is 'technical debt' in software development?",
+          "options": [
+            "Money owed for software licenses",
+            "The implied cost of additional rework caused by choosing an easy solution now instead of a better approach",
+            "Hardware debt for servers",
+            "Unpaid developer salaries"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Technical debt refers to the future cost incurred by taking shortcuts in development to meet immediate deadlines. It accumulates 'interest' through increased maintenance costs."
+        },
+        {
+          "id": "fb-it-56",
+          "type": "mcq",
+          "question": "What is 'multi-factor authentication'?",
+          "options": [
+            "Using multiple passwords",
+            "An authentication method requiring two or more verification factors",
+            "Multiple login attempts",
+            "Multiple user accounts"
+          ],
+          "correctAnswer": 1,
+          "explanation": "MFA requires multiple verification factors from different categories: knowledge, possession, and inherence."
+        },
+        {
+          "id": "fb-it-2",
+          "type": "mcq",
+          "question": "What does 'CI/CD' stand for in software development?",
+          "options": [
+            "Code Integration / Code Deployment",
+            "Continuous Integration / Continuous Deployment or Delivery",
+            "Computer Integration / Computer Development",
+            "Code Inspection / Code Debugging"
+          ],
+          "correctAnswer": 1,
+          "explanation": "CI/CD is a DevOps practice. Continuous Integration automatically builds and tests code changes frequently. Continuous Deployment automatically deploys validated changes to production."
+        },
+        {
+          "id": "fb-it-42",
+          "type": "mcq",
+          "question": "What is 'technical documentation' in software projects?",
+          "options": [
+            "Only user manuals",
+            "Written information about the software system including architecture, APIs, setup guides, and usage",
+            "Code comments only",
+            "Marketing materials"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Technical documentation encompasses all written artifacts: requirements, architecture, API docs, installation guides, and user manuals."
+        },
+        {
+          "id": "fb-it-50",
+          "type": "mcq",
+          "question": "What is 'Kubernetes'?",
+          "options": [
+            "A programming language",
+            "An open-source container orchestration platform for automating deployment, scaling, and management",
+            "A database system",
+            "A monitoring tool"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Kubernetes (K8s) is an open-source platform for automating container deployment, scaling, and management across clusters of hosts."
+        },
+        {
+          "id": "fb-it-20",
+          "type": "mcq",
+          "question": "What is a 'monorepo' vs 'polyrepo' development approach?",
+          "options": [
+            "Monorepo uses one repository for all projects; polyrepo uses separate repos per project",
+            "Monorepo is for single developers; polyrepo is for teams",
+            "Monorepo stores only one file; polyrepo stores multiple",
+            "Monorepo is for mobile; polyrepo is for web"
+          ],
+          "correctAnswer": 0,
+          "explanation": "A monorepo stores all code for an organization in a single repository. A polyrepo uses separate repositories per project."
+        },
+        {
+          "id": "fb-it-10",
+          "type": "mcq",
+          "question": "What is a 'staging environment' used for?",
+          "options": [
+            "Storing source code",
+            "A pre-production environment that mirrors production for final testing before release",
+            "Training new developers",
+            "Staging files for deployment"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A staging environment is a copy of production used for final testing before deployment, allowing validation without affecting live users."
+        },
+        {
+          "id": "fb-it-48",
+          "type": "mcq",
+          "question": "What is 'data governance'?",
+          "options": [
+            "Government regulation of data",
+            "A set of processes and policies ensuring effective data management, quality, security, and compliance",
+            "A software for data management",
+            "Database administration"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Data governance encompasses the overall management of data availability, usability, integrity, and security."
+        },
+        {
+          "id": "fb-it-19",
+          "type": "mcq",
+          "question": "What is 'eventual consistency' in distributed databases?",
+          "options": [
+            "Data that will eventually be deleted",
+            "A consistency model where updates propagate to all nodes eventually, but not immediately",
+            "Data that never becomes consistent",
+            "Data that is consistent only at specific times"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Eventual consistency guarantees that if no new updates are made, all replicas will eventually converge to the same value."
+        }
+      ],
+      "passingMarks": 2,
+      "subject": "IT Industry",
+      "createdAt": "2026-06-27T10:18:21.519Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 5,
+          "passed": true,
+          "completedAt": "2026-06-27T10:19:36.096Z",
+          "forcedSubmission": false,
+          "violationCount": 1
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 1,
+          "passed": false,
+          "completedAt": "2026-06-27T10:38:56.475Z",
+          "forcedSubmission": true,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:34.842Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:36.430Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:37.197Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:37.863Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:38.380Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:38.811Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:39.164Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:40.693Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:41.664Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": true,
+          "completedAt": "2026-06-27T10:39:42.411Z",
+          "forcedSubmission": false,
+          "violationCount": 3
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 3,
+          "passed": true,
+          "completedAt": "2026-06-27T10:52:33.609Z",
+          "forcedSubmission": true,
+          "failedDueToCheating": false,
+          "violationCount": 2
+        }
+      ]
+    },
+    {
+      "id": "1782558653379-436v1fw",
+      "code": "606203",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "fb-it-26",
+          "type": "mcq",
+          "question": "What is a 'blue/green deployment' strategy?",
+          "options": [
+            "Deploying on blue or green servers only",
+            "Maintaining two identical environments; traffic is switched to the new version, keeping the old version for rollback",
+            "Deploying code in blue and green colors",
+            "A strategy for mobile apps only"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Blue/green deployment maintains two production environments. The new version (green) is verified before traffic is switched from the old version (blue), enabling instant rollback."
+        },
+        {
+          "id": "fb-it-25",
+          "type": "mcq",
+          "question": "What is 'serverless computing'?",
+          "options": [
+            "Computing without any servers",
+            "A cloud execution model where the provider dynamically manages server allocation and you pay only for actual usage",
+            "Computing on client machines only",
+            "A model where servers are hidden in a different location"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Serverless computing allows developers to run code without provisioning servers. The cloud provider handles scaling and billing is based on actual execution time."
+        },
+        {
+          "id": "fb-it-46",
+          "type": "mcq",
+          "question": "What is a 'sprint retrospective' in Scrum?",
+          "options": [
+            "A meeting to review product features",
+            "A meeting where the team reflects on the sprint and identifies improvements for the next sprint",
+            "A planning meeting",
+            "A meeting with stakeholders"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The sprint retrospective is held after the sprint review. The team discusses what went well and what to improve in the next sprint."
+        },
+        {
+          "id": "fb-it-18",
+          "type": "mcq",
+          "question": "What is a 'Service Level Agreement' (SLA)?",
+          "options": [
+            "An agreement between developers about code style",
+            "A commitment between a service provider and a customer defining expected service levels",
+            "A service launch agreement",
+            "A software licensing agreement"
+          ],
+          "correctAnswer": 1,
+          "explanation": "An SLA defines the level of service expected from a provider, including metrics like uptime percentage and response times."
+        },
+        {
+          "id": "fb-it-39",
+          "type": "mcq",
+          "question": "What is a 'stored procedure' in databases?",
+          "options": [
+            "A procedure stored in cache memory",
+            "A set of precompiled SQL statements stored on the database server that can be executed as a single unit",
+            "A procedure for backing up data",
+            "A procedure for indexing"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A stored procedure is a set of SQL statements with procedural logic stored in the database, reducing network traffic and improving performance."
+        },
+        {
+          "id": "fb-it-51",
+          "type": "mcq",
+          "question": "What is 'DevOps'?",
+          "options": [
+            "A combination of development and operations teams only",
+            "A cultural and technical movement focusing on collaboration, automation, and monitoring throughout the software lifecycle",
+            "A specific job title",
+            "A programming methodology"
+          ],
+          "correctAnswer": 1,
+          "explanation": "DevOps combines development and operations practices emphasizing automation, CI/CD, infrastructure as code, and monitoring."
+        },
+        {
+          "id": "fb-it-5",
+          "type": "mcq",
+          "question": "What is a 'container' in the context of Docker?",
+          "options": [
+            "A physical shipping container for servers",
+            "A lightweight, standalone executable package that includes everything needed to run software",
+            "A database container",
+            "A network storage unit"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A Docker container is a lightweight, standalone executable package containing code, runtime, system tools, and libraries. Containers isolate software and ensure consistent behavior across environments."
+        },
+        {
+          "id": "fb-it-32",
+          "type": "mcq",
+          "question": "What does the 'L' in SOLID principles stand for?",
+          "options": [
+            "Large classes are bad",
+            "Liskov Substitution Principle - derived classes must be substitutable for their base classes",
+            "Lazy loading principle",
+            "Low coupling principle"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Liskov Substitution Principle states that objects of a superclass should be replaceable with objects of its subclasses without affecting program correctness."
+        },
+        {
+          "id": "fb-it-24",
+          "type": "mcq",
+          "question": "What is a 'DDoS' attack?",
+          "options": [
+            "A data deletion attack",
+            "Distributed Denial of Service - overwhelming a target with traffic from multiple sources to make it unavailable",
+            "Direct database overload attack",
+            "Domain name system attack"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A DDoS attack floods a target with overwhelming traffic from multiple compromised systems (botnet), making it inaccessible to legitimate users."
+        },
+        {
+          "id": "fb-it-22",
+          "type": "mcq",
+          "question": "What is the purpose of a 'firewall' in network security?",
+          "options": [
+            "Prevents physical fires in server rooms",
+            "Monitors and controls incoming and outgoing network traffic based on security rules",
+            "Protects against malware only",
+            "Encrypts all network traffic"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A firewall monitors and controls network traffic based on predetermined security rules, establishing a barrier between trusted and untrusted networks."
+        }
+      ],
+      "passingMarks": 9,
+      "subject": "IT Industry",
+      "createdAt": "2026-06-27T11:10:53.379Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": false,
+          "completedAt": "2026-06-27T11:11:32.874Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        },
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 2,
+          "passed": false,
+          "completedAt": "2026-06-27T11:11:54.467Z",
+          "forcedSubmission": true,
+          "failedDueToCheating": false,
+          "violationCount": 2
+        }
+      ]
+    },
+    {
+      "id": "1782558757857-xjrz859",
+      "code": "776114",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a tooltip for the image",
+            "To specify the alternative text for the image",
+            "To link the image to another webpage"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to specify the alternative text for an image, which is displayed if the image cannot be loaded."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The '<tr>' tag is used to define a table row in HTML."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in an HTML tag?",
+          "options": [
+            "To specify the text color",
+            "To specify the font size",
+            "To specify the tooltip text",
+            "To specify the background color"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'title' attribute is used to specify the tooltip text for an HTML element."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<h1>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<p>' tag is used to define a paragraph in HTML."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'href' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the link text",
+            "To specify the link target",
+            "To specify the link URL",
+            "To specify the link color"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'href' attribute is used to specify the link URL in an HTML 'a' tag."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header cell?",
+          "options": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<th>' tag is used to define a table header cell in HTML."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'id' attribute in an HTML tag?",
+          "options": [
+            "To specify the element's class",
+            "To specify the element's style",
+            "To specify the element's unique identifier",
+            "To specify the element's text content"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'id' attribute is used to specify the unique identifier for an HTML element."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a list item?",
+          "options": [
+            "<li>",
+            "<ul>",
+            "<ol>",
+            "<dl>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<li>' tag is used to define a list item in HTML."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'style' attribute in an HTML tag?",
+          "options": [
+            "To specify the element's layout",
+            "To specify the element's behavior",
+            "To specify the element's visual style",
+            "To specify the element's structure"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'style' attribute is used to specify the visual style for an HTML element."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a hyperlink?",
+          "options": [
+            "<a>",
+            "<link>",
+            "<nav>",
+            "<button>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<a>' tag is used to define a hyperlink in HTML."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-27T11:12:37.857Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 5,
+          "passed": true,
+          "completedAt": "2026-06-27T11:13:27.335Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782560849978-7roe424",
+      "code": "208073",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "fb-it-7",
+          "type": "mcq",
+          "question": "What is 'technical debt' in software development?",
+          "options": [
+            "Money owed for software licenses",
+            "The implied cost of additional rework caused by choosing an easy solution now instead of a better approach",
+            "Hardware debt for servers",
+            "Unpaid developer salaries"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Technical debt refers to the future cost incurred by taking shortcuts in development to meet immediate deadlines. It accumulates 'interest' through increased maintenance costs."
+        },
+        {
+          "id": "fb-it-6",
+          "type": "mcq",
+          "question": "What is the Agile methodology primarily focused on?",
+          "options": [
+            "Detailed documentation and strict planning",
+            "Iterative development, collaboration, and responding to change",
+            "Following a rigid sequential process",
+            "Minimizing communication between teams"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Agile is an iterative approach emphasizing flexibility, collaboration, customer feedback, and rapid delivery over rigid processes."
+        },
+        {
+          "id": "fb-it-60",
+          "type": "mcq",
+          "question": "What is the purpose of a 'message queue' (e.g., RabbitMQ, Kafka)?",
+          "options": [
+            "Storing messages in a database",
+            "Decoupling application components by allowing asynchronous communication through a queue",
+            "A queue of users waiting for service",
+            "An email queue"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Message queues enable asynchronous communication between distributed system components, improving scalability and reliability."
+        },
+        {
+          "id": "fb-it-47",
+          "type": "mcq",
+          "question": "What is 'API versioning'?",
+          "options": [
+            "Updating the API to a new language version",
+            "Managing changes to an API over time while maintaining backward compatibility",
+            "Versioning code files",
+            "Creating different API versions for different users"
+          ],
+          "correctAnswer": 1,
+          "explanation": "API versioning allows evolving an API without breaking existing clients, using strategies like URI versioning or header versioning."
+        },
+        {
+          "id": "fb-it-23",
+          "type": "mcq",
+          "question": "What is 'refactoring' in software development?",
+          "options": [
+            "Rewriting the entire application",
+            "Restructuring existing code without changing its external behavior to improve quality",
+            "Adding new features",
+            "Deleting unused code"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Refactoring restructures code to improve its internal structure without altering its observable behavior, reducing technical debt."
+        },
+        {
+          "id": "fb-it-4",
+          "type": "mcq",
+          "question": "What is the main purpose of a REST API?",
+          "options": [
+            "Real-time communication between servers",
+            "Providing a standardized way for systems to communicate over HTTP using CRUD operations",
+            "File transfer between systems",
+            "Database management"
+          ],
+          "correctAnswer": 1,
+          "explanation": "REST APIs use HTTP methods (GET, POST, PUT, DELETE) to perform CRUD operations on resources. They are stateless and use JSON/XML for data exchange."
+        },
+        {
+          "id": "fb-it-34",
+          "type": "mcq",
+          "question": "What is 'pair programming' in extreme programming?",
+          "options": [
+            "Two programmers working on different tasks together",
+            "Two programmers at one workstation - one writes code (driver), the other reviews (navigator)",
+            "A pair of programmers reviewing code",
+            "Two teams working in parallel"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Pair programming involves two developers working together at one computer. The driver writes code while the navigator reviews each line."
+        },
+        {
+          "id": "fb-it-52",
+          "type": "mcq",
+          "question": "What is a 'distributed denial of service' attack?",
+          "options": [
+            "An attack from a single source",
+            "An attack that overwhelms a service by sending traffic from many sources simultaneously",
+            "An attack on distributed databases",
+            "A type of malware"
+          ],
+          "correctAnswer": 1,
+          "explanation": "A distributed denial of service (DDoS) attack uses multiple compromised systems to flood a target with traffic."
+        },
+        {
+          "id": "fb-it-26",
+          "type": "mcq",
+          "question": "What is a 'blue/green deployment' strategy?",
+          "options": [
+            "Deploying on blue or green servers only",
+            "Maintaining two identical environments; traffic is switched to the new version, keeping the old version for rollback",
+            "Deploying code in blue and green colors",
+            "A strategy for mobile apps only"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Blue/green deployment maintains two production environments. The new version (green) is verified before traffic is switched from the old version (blue), enabling instant rollback."
+        },
+        {
+          "id": "fb-it-33",
+          "type": "mcq",
+          "question": "What is 'vertical scaling' vs 'horizontal scaling'?",
+          "options": [
+            "Vertical adds power to a single server; horizontal adds more servers",
+            "Vertical is for databases; horizontal is for web servers",
+            "Vertical is cheaper; horizontal is more expensive",
+            "They are the same"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Vertical scaling (scale up) adds resources to a single node. Horizontal scaling (scale out) adds more nodes, offering better fault tolerance."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "IT Industry",
+      "createdAt": "2026-06-27T11:47:29.978Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782579371340-22j6899",
+      "code": "525333",
+      "sessionName": "Test",
+      "customQuestions": [
+        "Explain SSO"
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML doctype declaration?",
+          "options": [
+            "To declare the character encoding of the document",
+            "To specify the version of HTML being used",
+            "To link to an external stylesheet",
+            "To define the document's structure"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The HTML doctype declaration is used to specify the version of HTML being used, which helps the browser to render the page correctly."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a paragraph of text?",
+          "options": [
+            "<div>",
+            "<p>",
+            "<span>",
+            "<h1>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <p> element is used to define a paragraph of text in HTML."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the HTML <strong> and <b> elements?",
+          "options": [
+            "<strong> is used for emphasis, while <b> is used for bold text",
+            "<strong> is used for bold text, while <b> is used for emphasis",
+            "<strong> is used for italics, while <b> is used for bold text",
+            "<strong> is used for underlined text, while <b> is used for bold text"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <strong> element is used to indicate strong emphasis, while the <b> element is used to indicate bold text, although <strong> is often rendered as bold text by default."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the source of an image?",
+          "options": [
+            "src",
+            "href",
+            "alt",
+            "title"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The src attribute is used to specify the source of an image in HTML."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML <nav> element?",
+          "options": [
+            "To define a section of related content",
+            "To define a navigation menu",
+            "To define a header section",
+            "To define a footer section"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <nav> element is used to define a navigation menu in HTML."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table row?",
+          "options": [
+            "<table>",
+            "<tr>",
+            "<td>",
+            "<th>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <tr> element is used to define a table row in HTML."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between the HTML <section> and <div> elements?",
+          "options": [
+            "<section> is used for generic containers, while <div> is used for sections of related content",
+            "<section> is used for sections of related content, while <div> is used for generic containers",
+            "<section> is used for headers, while <div> is used for footers",
+            "<section> is used for footers, while <div> is used for headers"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <section> element is used to define a section of related content, while the <div> element is used as a generic container."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "language"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The charset attribute is used to specify the character encoding of a document in HTML."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML <header> element?",
+          "options": [
+            "To define a section of related content",
+            "To define a navigation menu",
+            "To define a header section",
+            "To define a footer section"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The <header> element is used to define a header section in HTML."
+        }
+      ],
+      "passingMarks": 2,
+      "subject": "HTML",
+      "createdAt": "2026-06-27T16:56:11.340Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782579530155-0tffomk",
+      "code": "703788",
+      "sessionName": "Test",
+      "customQuestions": [
+        "Explain SSO"
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the alt attribute in the img tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To add a border to the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The alt attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded or for accessibility purposes."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The tr tag is used to define a table row, while td is used for table data and th is used for table headers."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the span and div tags?",
+          "options": [
+            "Span is a block-level element, while div is an inline element",
+            "Span is an inline element, while div is a block-level element",
+            "Span is used for links, while div is used for images",
+            "Span is used for tables, while div is used for lists"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The span tag is an inline element, which means it does not start a new line and only takes up the space needed for its content, while the div tag is a block-level element, which means it starts a new line and takes up the full width available."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "How do you create a link to a specific part of an HTML document?",
+          "options": [
+            "Using the a tag with the href attribute set to the id of the element",
+            "Using the link tag with the href attribute set to the id of the element",
+            "Using the anchor tag with the name attribute set to the id of the element",
+            "Using the id attribute with the href attribute set to the link"
+          ],
+          "correctAnswer": 0,
+          "explanation": "To create a link to a specific part of an HTML document, you use the a tag with the href attribute set to the id of the element, preceded by a hash symbol (#)."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the title attribute in HTML?",
+          "options": [
+            "To specify the title of a webpage",
+            "To provide a tooltip for an element",
+            "To add a border to an element",
+            "To change the font color of an element"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The title attribute is used to provide a tooltip for an element, which is displayed when the user hovers over the element."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header?",
+          "options": [
+            "th",
+            "td",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The th tag is used to define a table header, which is typically displayed in bold font and is used to describe the content of the table columns."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "How do you create a dropdown list in HTML?",
+          "options": [
+            "Using the select tag with the option tag",
+            "Using the input tag with the type attribute set to dropdown",
+            "Using the textarea tag with the type attribute set to dropdown",
+            "Using the button tag with the type attribute set to dropdown"
+          ],
+          "correctAnswer": 0,
+          "explanation": "To create a dropdown list in HTML, you use the select tag with the option tag, where each option represents an item in the dropdown list."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "What is the purpose of the semantic HTML tags?",
+          "options": [
+            "To add styling to a webpage",
+            "To improve the accessibility of a webpage",
+            "To add interactivity to a webpage",
+            "To reduce the file size of a webpage"
+          ],
+          "correctAnswer": 1,
+          "explanation": "Semantic HTML tags, such as header, footer, nav, and section, are used to provide meaning to the structure of a webpage, which improves the accessibility of the webpage for users with disabilities and for search engines."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph of text?",
+          "options": [
+            "p",
+            "span",
+            "div",
+            "h1"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The p tag is used to define a paragraph of text, which is typically displayed as a block of text with a line break before and after it."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-27T16:58:50.156Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 6,
+          "passed": true,
+          "completedAt": "2026-06-27T17:00:41.299Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782580296582-431s17e",
+      "code": "390918",
+      "sessionName": "Java Test",
+      "customQuestions": [
+        "Explain SSE"
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'finally' block in a Java try-catch statement?",
+          "options": [
+            "To catch exceptions",
+            "To handle errors",
+            "To execute code regardless of exceptions",
+            "To skip exceptions"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'finally' block is used to execute code regardless of whether an exception was thrown or caught, it is typically used for cleanup code such as closing files or releasing system resources."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which Java collection interface is used to store unique elements?",
+          "options": [
+            "List",
+            "Set",
+            "Map",
+            "Queue"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Set interface is used to store unique elements, it does not allow duplicate values."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between 'break' and 'continue' statements in Java?",
+          "options": [
+            "Break stops the loop, continue skips the current iteration",
+            "Break skips the current iteration, continue stops the loop",
+            "Break restarts the loop, continue stops the loop",
+            "Break stops the loop, continue restarts the loop"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'break' statement stops the loop entirely, whereas the 'continue' statement skips the current iteration and moves on to the next one."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "What is the purpose of the 'synchronized' keyword in Java?",
+          "options": [
+            "To improve performance",
+            "To reduce memory usage",
+            "To ensure thread safety",
+            "To increase code complexity"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'synchronized' keyword is used to ensure thread safety by preventing multiple threads from accessing the same resource simultaneously."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "Which Java keyword is used to inherit the properties of a parent class?",
+          "options": [
+            "extends",
+            "implements",
+            "imports",
+            "throws"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'extends' keyword is used to inherit the properties of a parent class, it allows a subclass to inherit the fields and methods of the parent class."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "What is the purpose of the 'hashCode()' method in Java?",
+          "options": [
+            "To generate a random number",
+            "To get the memory address of an object",
+            "To get a unique identifier for an object",
+            "To compare two objects"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'hashCode()' method is used to get a unique identifier for an object, it returns a hash code value for the object."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "Which Java interface is used to store key-value pairs?",
+          "options": [
+            "List",
+            "Set",
+            "Map",
+            "Queue"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The Map interface is used to store key-value pairs, it allows you to store and retrieve values using a unique key."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "What is the difference between '=='' and '.equals()' methods in Java?",
+          "options": [
+            "== checks for reference equality, .equals() checks for value equality",
+            "== checks for value equality, .equals() checks for reference equality",
+            "== checks for reference equality, .equals() checks for reference equality",
+            "== checks for value equality, .equals() checks for value equality"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '==' operator checks for reference equality, whereas the '.equals()' method checks for value equality."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "Which Java class is used to read input from the console?",
+          "options": [
+            "Scanner",
+            "BufferedReader",
+            "FileReader",
+            "InputStream"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The Scanner class is used to read input from the console, it provides methods to read different types of input such as integers, strings, and doubles."
+        }
+      ],
+      "passingMarks": 2,
+      "subject": "Java",
+      "createdAt": "2026-06-27T17:11:36.582Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 3,
+          "passed": true,
+          "completedAt": "2026-06-27T17:12:30.884Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782585482036-dxcla0j",
+      "code": "264505",
+      "sessionName": "HTML Test",
+      "customQuestions": [
+        "Explain Tag"
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a tooltip for the image",
+            "To specify an alternative text for the image",
+            "To link the image to another webpage"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to specify an alternative text for the image, which is displayed when the image cannot be loaded or when a screen reader is used to read the webpage."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'tr' element is used to define a table row in HTML."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the purpose of the 'href' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the link text",
+            "To specify the link target",
+            "To specify the link URL",
+            "To specify the link title"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'href' attribute is used to specify the URL of the linked document in an HTML 'a' tag."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table header cell?",
+          "options": [
+            "td",
+            "th",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'th' element is used to define a table header cell in HTML."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in an HTML 'head' tag?",
+          "options": [
+            "To specify the webpage title",
+            "To specify the webpage description",
+            "To specify the webpage keywords",
+            "To specify the webpage author"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'title' attribute is used to specify the title of the webpage, which is displayed in the browser title bar and in search engine results."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a paragraph of text?",
+          "options": [
+            "p",
+            "span",
+            "div",
+            "h1"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'p' element is used to define a paragraph of text in HTML."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'id' attribute in an HTML element?",
+          "options": [
+            "To specify the element class",
+            "To specify the element style",
+            "To specify the element identifier",
+            "To specify the element title"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'id' attribute is used to specify a unique identifier for an HTML element, which can be used to apply styles or scripts to the element."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a list item?",
+          "options": [
+            "ul",
+            "ol",
+            "li",
+            "dl"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'li' element is used to define a list item in HTML."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'target' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the link URL",
+            "To specify the link title",
+            "To specify the link target",
+            "To specify the link text"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'target' attribute is used to specify the target frame or window where the linked document will be opened in an HTML 'a' tag."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-27T18:38:02.036Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 8,
+          "passed": true,
+          "completedAt": "2026-06-27T18:39:12.231Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782642006840-8eh14qc",
+      "code": "380657",
+      "sessionName": "AI Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To add a border to the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'alt' attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded or for accessibility purposes."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "<table>",
+            "<tr>",
+            "<td>",
+            "<th>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The '<tr>' tag is used to define a table row in HTML."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'id' and 'class' attributes in HTML?",
+          "options": [
+            "'id' is used for styling, 'class' is used for scripting",
+            "'id' is used for scripting, 'class' is used for styling",
+            "'id' is used to identify a single element, 'class' is used to identify multiple elements",
+            "'id' and 'class' are interchangeable"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'id' attribute is used to identify a single element in an HTML document, while the 'class' attribute is used to identify multiple elements."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header cell?",
+          "options": [
+            "<td>",
+            "<th>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The '<th>' tag is used to define a table header cell in HTML."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in an HTML tag?",
+          "options": [
+            "To specify the text to be displayed when the mouse is moved over the element",
+            "To specify the background color of the element",
+            "To specify the font size of the element",
+            "To specify the border style of the element"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'title' attribute is used to specify the text to be displayed when the mouse is moved over the element, also known as a tooltip."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph of text?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<h1>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<p>' tag is used to define a paragraph of text in HTML."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'href' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the target of the link",
+            "To specify the text to be displayed for the link",
+            "To specify the title of the link",
+            "To specify the style of the link"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'href' attribute is used to specify the target of the link, which is the URL of the webpage or resource that the link points to."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a division or section of an HTML document?",
+          "options": [
+            "<div>",
+            "<span>",
+            "<p>",
+            "<h1>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<div>' tag is used to define a division or section of an HTML document, which is a generic container for other elements."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'target' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the target of the link",
+            "To specify the text to be displayed for the link",
+            "To specify the title of the link",
+            "To specify where the linked document should be opened"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The 'target' attribute is used to specify where the linked document should be opened, such as in a new window or in the current frame."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a list item?",
+          "options": [
+            "<ul>",
+            "<ol>",
+            "<li>",
+            "<dl>"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The '<li>' tag is used to define a list item in HTML, which is typically used within an unordered list ('<ul>') or ordered list ('<ol>')."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T10:20:06.841Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782642831343-xth7ku3",
+      "code": "231546",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To add a border to the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'alt' attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded or for accessibility purposes."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table row?",
+          "options": [
+            "td",
+            "th",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'tr' element is used to define a table row, while 'td' is used for table data and 'th' is used for table headers."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'strong' and 'b' tags in HTML?",
+          "options": [
+            "The 'strong' tag is used for emphasis, while the 'b' tag is used for bold text",
+            "The 'strong' tag is used for bold text, while the 'b' tag is used for emphasis",
+            "The 'strong' tag is used for italics, while the 'b' tag is used for bold text",
+            "The 'strong' tag is used for underlined text, while the 'b' tag is used for bold text"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'strong' tag is used to indicate strong importance or emphasis, while the 'b' tag is used to make text bold, but it does not provide any semantic meaning."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "language"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'charset' attribute is used to specify the character encoding of a document, such as UTF-8 or ISO-8859-1."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'nofollow' attribute in an HTML 'a' tag?",
+          "options": [
+            "To prevent the link from being followed by search engines",
+            "To open the link in a new window",
+            "To add a tooltip to the link",
+            "To change the link color"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'nofollow' attribute is used to instruct search engines not to follow the link, which can help prevent spam or unwanted links."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a paragraph of text?",
+          "options": [
+            "p",
+            "span",
+            "div",
+            "h1"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'p' element is used to define a paragraph of text, while 'span' is used for inline elements, 'div' is used for block-level elements, and 'h1' is used for headings."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between the 'header' and 'head' elements in HTML?",
+          "options": [
+            "The 'header' element is used for the document head, while the 'head' element is used for the page header",
+            "The 'header' element is used for the page header, while the 'head' element is used for the document head",
+            "The 'header' element is used for the page footer, while the 'head' element is used for the document head",
+            "The 'header' element is used for the page navigation, while the 'head' element is used for the document head"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'header' element is used to define the header section of a page or article, while the 'head' element is used to define the document head, which contains metadata about the document."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the language of a document?",
+          "options": [
+            "lang",
+            "language",
+            "locale",
+            "culture"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'lang' attribute is used to specify the language of a document, which can help with accessibility and search engine optimization."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'label' element in an HTML form?",
+          "options": [
+            "To define a form field",
+            "To define a form button",
+            "To define a form label",
+            "To define a form table"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'label' element is used to define a label for a form field, which can help with accessibility and usability."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a list item?",
+          "options": [
+            "li",
+            "ul",
+            "ol",
+            "dl"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'li' element is used to define a list item, while 'ul' is used for unordered lists, 'ol' is used for ordered lists, and 'dl' is used for definition lists."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T10:33:51.343Z",
+      "createdBy": "user-1",
+      "participants": []
+    },
+    {
+      "id": "1782643869388-g44jqo7",
+      "code": "493102",
+      "sessionName": "AI Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the DOCTYPE declaration in HTML?",
+          "options": [
+            "To declare the document type and version",
+            "To link to an external stylesheet",
+            "To specify the character encoding",
+            "To define a new HTML element"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The DOCTYPE declaration is used to inform the browser about the document type and version, which helps the browser to render the page correctly."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table row?",
+          "options": [
+            "<table>",
+            "<tr>",
+            "<td>",
+            "<th>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <tr> element is used to define a table row, while <table> defines the table itself, <td> defines a table cell, and <th> defines a table header cell."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'id' and 'class' attributes in HTML?",
+          "options": [
+            "'id' is used for styling, while 'class' is used for scripting",
+            "'id' is used for scripting, while 'class' is used for styling",
+            "'id' is used to uniquely identify an element, while 'class' is used to group elements",
+            "'id' is used to group elements, while 'class' is used to uniquely identify an element"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'id' attribute is used to uniquely identify an element, while the 'class' attribute is used to group elements that share the same styles or behaviors."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML element is used to create a hyperlink?",
+          "options": [
+            "<a>",
+            "<link>",
+            "<nav>",
+            "<button>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <a> element is used to create a hyperlink, while <link> is used to link to an external stylesheet or other resources, <nav> is used to define a navigation section, and <button> is used to create a clickable button."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in the <img> element?",
+          "options": [
+            "To specify the image source",
+            "To specify the image width and height",
+            "To provide a text description of the image",
+            "To specify the image border style"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to provide a text description of the image, which is displayed when the image cannot be loaded or is used by screen readers for accessibility purposes."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a paragraph of text?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<h1>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <p> element is used to define a paragraph of text, while <div> is a generic container element, <span> is an inline container element, and <h1> is a heading element."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between the 'src' and 'href' attributes in HTML?",
+          "options": [
+            "'src' is used for external stylesheets, while 'href' is used for external scripts",
+            "'src' is used for external scripts, while 'href' is used for external stylesheets",
+            "'src' is used to specify the source of an image or script, while 'href' is used to specify the location of a linked resource",
+            "'src' is used to specify the location of a linked resource, while 'href' is used to specify the source of an image or script"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'src' attribute is used to specify the source of an image, script, or other resource, while the 'href' attribute is used to specify the location of a linked resource, such as a stylesheet or another webpage."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a list item?",
+          "options": [
+            "<ul>",
+            "<ol>",
+            "<li>",
+            "<dl>"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The <li> element is used to define a list item, while <ul> defines an unordered list, <ol> defines an ordered list, and <dl> defines a definition list."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in HTML?",
+          "options": [
+            "To specify the title of the webpage",
+            "To specify the title of a section or element",
+            "To provide a tooltip or description of an element",
+            "To specify the character encoding of the document"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'title' attribute is used to provide a tooltip or description of an element, which is displayed when the user hovers over the element."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table header cell?",
+          "options": [
+            "<td>",
+            "<th>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <th> element is used to define a table header cell, while <td> defines a table cell, <tr> defines a table row, and <table> defines the table itself."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T10:51:09.388Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 40,
+          "passed": true,
+          "completedAt": "2026-06-28T10:52:14.470Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782644434528-dms3dys",
+      "code": "712581",
+      "sessionName": "Marks",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML doctype declaration?",
+          "options": [
+            "To declare the character encoding of the document",
+            "To specify the version of HTML being used",
+            "To link to an external stylesheet",
+            "To define the document type"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The HTML doctype declaration is used to define the document type and version of HTML being used, which helps browsers and other tools to correctly interpret the document."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a self-contained piece of content, such as a blog post or a news article?",
+          "options": [
+            "section",
+            "article",
+            "aside",
+            "nav"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The article element is used to represent a self-contained piece of content, such as a blog post or a news article, that can be independently distributed or reused."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML alt attribute on an img element?",
+          "options": [
+            "To specify the image's width and height",
+            "To provide a text description of the image for accessibility purposes",
+            "To link to a larger version of the image",
+            "To specify the image's file format"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The alt attribute is used to provide a text description of the image for accessibility purposes, such as for screen readers or when the image cannot be loaded."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML element is used to create a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The tr element is used to create a table row, which contains one or more table cells (td or th elements)."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML meta charset attribute?",
+          "options": [
+            "To specify the character encoding of the document",
+            "To specify the document's title",
+            "To link to an external stylesheet",
+            "To specify the document's author"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The meta charset attribute is used to specify the character encoding of the document, which helps the browser to correctly interpret the document's text content."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a paragraph of text?",
+          "options": [
+            "p",
+            "span",
+            "div",
+            "article"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The p element is used to represent a paragraph of text, which is a block-level element that contains one or more lines of text."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML title element?",
+          "options": [
+            "To specify the document's title, which appears in the browser's title bar",
+            "To specify the document's meta description",
+            "To link to an external stylesheet",
+            "To specify the document's author"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The title element is used to specify the document's title, which appears in the browser's title bar and is also used by search engines as the title of the page in their results."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML element is used to create a hyperlink?",
+          "options": [
+            "a",
+            "link",
+            "nav",
+            "anchor"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The a element is used to create a hyperlink, which is a clickable link to another webpage or resource."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML header element?",
+          "options": [
+            "To represent the header section of a document or section",
+            "To represent the footer section of a document or section",
+            "To represent the navigation section of a document or section",
+            "To represent the main content section of a document or section"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The header element is used to represent the header section of a document or section, which typically contains the title, logo, and other introductory content."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a list item?",
+          "options": [
+            "li",
+            "ul",
+            "ol",
+            "dl"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The li element is used to represent a list item, which is a single item in a list (ul, ol, or dl element)."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T11:00:34.528Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 400,
+          "passed": true,
+          "completedAt": "2026-06-28T11:01:39.975Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782645918827-5yfd3oq",
+      "code": "101976",
+      "sessionName": "Score",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a tooltip for the image",
+            "To specify the alternative text for the image",
+            "To link the image to another webpage"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to specify the alternative text for an image, which is displayed if the image cannot be loaded."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table row?",
+          "options": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The '<tr>' element is used to define a table row in HTML."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'id' and 'class' attributes in HTML?",
+          "options": [
+            "'id' is used for styling, 'class' is used for scripting",
+            "'id' is used for scripting, 'class' is used for styling",
+            "'id' is used to identify a single element, 'class' is used to identify multiple elements",
+            "'id' is used to identify multiple elements, 'class' is used to identify a single element"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'id' attribute is used to identify a single element in HTML, while the 'class' attribute is used to identify multiple elements."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table header cell?",
+          "options": [
+            "<td>",
+            "<th>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The '<th>' element is used to define a table header cell in HTML."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the link text",
+            "To specify the link URL",
+            "To specify the link title",
+            "To specify the link target"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'title' attribute is used to specify the link title, which is displayed as a tooltip when the user hovers over the link."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a paragraph of text?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<h1>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<p>' element is used to define a paragraph of text in HTML."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'target' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the link URL",
+            "To specify the link title",
+            "To specify the link target",
+            "To specify the link text"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'target' attribute is used to specify the link target, which determines where the linked page will be opened."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a division or section of a webpage?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<h1>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The '<div>' element is used to define a division or section of a webpage in HTML."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'rel' attribute in an HTML 'link' tag?",
+          "options": [
+            "To specify the link URL",
+            "To specify the link title",
+            "To specify the relationship between the current document and the linked document",
+            "To specify the link target"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'rel' attribute is used to specify the relationship between the current document and the linked document."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a heading on a webpage?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<h1>"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The '<h1>' element is used to define a heading on a webpage in HTML."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T11:25:18.831Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 900,
+          "passed": true,
+          "completedAt": "2026-06-28T11:26:14.943Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782646291686-sabvruj",
+      "code": "257971",
+      "sessionName": "Result",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in the 'img' tag in HTML?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To add a border to the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'alt' attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded, and is also used by screen readers to describe the image to visually impaired users."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'tr' tag is used to define a table row, which contains one or more table cells defined by the 'td' or 'th' tags."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'strong' and 'b' tags in HTML?",
+          "options": [
+            "The 'strong' tag is used for italic text, while the 'b' tag is used for bold text",
+            "The 'strong' tag is used for bold text, while the 'b' tag is used for italic text",
+            "The 'strong' tag is used to indicate strong importance, while the 'b' tag is used to apply bold styling",
+            "The 'strong' tag is used to apply italic styling, while the 'b' tag is used to indicate strong importance"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'strong' tag is used to indicate strong importance, while the 'b' tag is used to apply bold styling, although the 'b' tag is now deprecated in favor of the 'strong' tag for semantic purposes."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "language"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'charset' attribute is used to specify the character encoding of a document, such as 'UTF-8' or 'ISO-8859-1'."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'label' tag in HTML?",
+          "options": [
+            "To create a text input field",
+            "To create a checkbox",
+            "To associate a text description with a form element",
+            "To create a dropdown menu"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'label' tag is used to associate a text description with a form element, such as a checkbox or text input field, to provide a clear description of the element's purpose."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header cell?",
+          "options": [
+            "td",
+            "th",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'th' tag is used to define a table header cell, which is typically used to display column or row headers in a table."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in the 'abbr' tag in HTML?",
+          "options": [
+            "To provide a text description of the abbreviation",
+            "To specify the full form of the abbreviation",
+            "To link to a definition of the abbreviation",
+            "To apply a tooltip to the abbreviation"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'title' attribute is used to specify the full form of the abbreviation, which is displayed as a tooltip when the user hovers over the abbreviation."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph of text?",
+          "options": [
+            "p",
+            "div",
+            "span",
+            "h1"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'p' tag is used to define a paragraph of text, which is typically used to display a block of text in a document."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'rel' attribute in the 'a' tag in HTML?",
+          "options": [
+            "To specify the relationship between the current document and the linked document",
+            "To specify the language of the linked document",
+            "To specify the character encoding of the linked document",
+            "To specify the title of the linked document"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'rel' attribute is used to specify the relationship between the current document and the linked document, such as 'nofollow' or 'noopener'."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a horizontal rule?",
+          "options": [
+            "hr",
+            "br",
+            "p",
+            "div"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'hr' tag is used to define a horizontal rule, which is a visual element used to separate sections of a document."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T11:31:31.686Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 50,
+          "passed": true,
+          "completedAt": "2026-06-28T11:32:12.770Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782646456036-cc4qbrb",
+      "code": "186060",
+      "sessionName": "Certificate",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the alt attribute in an HTML img tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To add a border to the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The alt attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded or for accessibility purposes."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The tr tag is used to define a table row, while td is used for table data and th is used for table headers."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the HTML tags b and strong?",
+          "options": [
+            "The b tag is used for bold text, while the strong tag is used for italic text",
+            "The b tag is used for italic text, while the strong tag is used for bold text",
+            "The b tag is used for bold text, while the strong tag is used for emphasizing important text",
+            "The b tag is used for emphasizing important text, while the strong tag is used for bold text"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The b tag is used to make text bold, while the strong tag is used to emphasize important text, which is also displayed in bold."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "language"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The charset attribute is used to specify the character encoding of a document, such as UTF-8."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML tag canvas?",
+          "options": [
+            "To add a background image to a webpage",
+            "To create interactive graphics and animations",
+            "To define a table",
+            "To create a dropdown menu"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The canvas tag is used to create interactive graphics and animations, and is often used in conjunction with JavaScript."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a hyperlink?",
+          "options": [
+            "a",
+            "link",
+            "href",
+            "url"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The a tag is used to define a hyperlink, and the href attribute is used to specify the URL of the link."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between the HTML tags div and span?",
+          "options": [
+            "The div tag is used for inline elements, while the span tag is used for block-level elements",
+            "The div tag is used for block-level elements, while the span tag is used for inline elements",
+            "The div tag is used for tables, while the span tag is used for lists",
+            "The div tag is used for lists, while the span tag is used for tables"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The div tag is used for block-level elements, while the span tag is used for inline elements."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the width and height of an image?",
+          "options": [
+            "size",
+            "width",
+            "height",
+            "style"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The width and height attributes are used to specify the width and height of an image, respectively."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML tag nav?",
+          "options": [
+            "To define a navigation menu",
+            "To define a footer section",
+            "To define a header section",
+            "To define a main content section"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The nav tag is used to define a navigation menu, and is often used to contain links to other pages or sections of a website."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph of text?",
+          "options": [
+            "p",
+            "div",
+            "span",
+            "h1"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The p tag is used to define a paragraph of text, and is one of the most basic and commonly used HTML tags."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T11:34:16.036Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 50,
+          "passed": true,
+          "completedAt": "2026-06-28T11:35:02.204Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782646612866-9vd8e10",
+      "code": "888799",
+      "sessionName": "Certificate",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the DOCTYPE declaration in HTML?",
+          "options": [
+            "To declare the character encoding of the document",
+            "To specify the version of HTML being used",
+            "To link to an external stylesheet",
+            "To define a new HTML element"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The DOCTYPE declaration is used to specify the version of HTML being used, which helps browsers and other tools to correctly interpret the document."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a self-contained piece of content, such as a blog post or a comment?",
+          "options": [
+            "article",
+            "section",
+            "aside",
+            "nav"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The article element is used to represent a self-contained piece of content, such as a blog post or a comment, that can be independently distributed or reused."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the HTML elements 'b' and 'strong'?",
+          "options": [
+            "The 'b' element is used for emphasis, while the 'strong' element is used for bold text",
+            "The 'b' element is used for bold text, while the 'strong' element is used for emphasis",
+            "The 'b' element is used for italic text, while the 'strong' element is used for bold text",
+            "The 'b' element is used for underline text, while the 'strong' element is used for emphasis"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'b' element is used to represent bold text, while the 'strong' element is used to represent emphasis, which can be styled as bold text by default."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the relationship between the current document and the linked document?",
+          "options": [
+            "href",
+            "rel",
+            "src",
+            "alt"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The rel attribute is used to specify the relationship between the current document and the linked document, such as 'stylesheet' or 'author'."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in the 'img' element?",
+          "options": [
+            "To specify the source of the image",
+            "To specify the width and height of the image",
+            "To provide a text description of the image for accessibility purposes",
+            "To specify the border style of the image"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to provide a text description of the image for accessibility purposes, such as for screen readers or when the image cannot be loaded."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The tr element is used to represent a table row, which contains one or more table cells (td or th elements)."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'label' element in HTML?",
+          "options": [
+            "To provide a text description of a form field",
+            "To specify the type of a form field",
+            "To group related form fields together",
+            "To associate a text label with a form field"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The label element is used to associate a text label with a form field, which can improve accessibility and usability."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "content-type",
+            "mime-type"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The charset attribute is used to specify the character encoding of a document, such as 'utf-8' or 'iso-8859-1'."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'fieldset' element in HTML?",
+          "options": [
+            "To group related form fields together",
+            "To specify the type of a form field",
+            "To provide a text description of a form field",
+            "To associate a text label with a form field"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The fieldset element is used to group related form fields together, which can improve accessibility and usability."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML element is used to represent a header cell in a table?",
+          "options": [
+            "td",
+            "th",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The th element is used to represent a header cell in a table, which is typically used to provide a title or label for a column or row of data."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T11:36:52.866Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 50,
+          "passed": true,
+          "completedAt": "2026-06-28T11:37:57.749Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782646825752-5g0dqxz",
+      "code": "570189",
+      "sessionName": "Tset",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a tooltip for the image",
+            "To specify the alternative text for the image",
+            "To link the image to another webpage"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to specify the alternative text for an image, which is displayed if the image cannot be loaded or if the user is using a screen reader."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "<table>",
+            "<tr>",
+            "<td>",
+            "<th>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The '<tr>' tag is used to define a table row in HTML."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'id' and 'class' attributes in HTML?",
+          "options": [
+            "'id' is used for styling, while 'class' is used for scripting",
+            "'id' is used for scripting, while 'class' is used for styling",
+            "'id' is used to uniquely identify an element, while 'class' is used to group similar elements",
+            "'id' is used to group similar elements, while 'class' is used to uniquely identify an element"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'id' attribute is used to uniquely identify an element in HTML, while the 'class' attribute is used to group similar elements."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header cell?",
+          "options": [
+            "<td>",
+            "<th>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The '<th>' tag is used to define a table header cell in HTML."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in an HTML tag?",
+          "options": [
+            "To specify the text to be displayed when the user hovers over the element",
+            "To specify the text to be displayed when the user clicks on the element",
+            "To specify the background color of the element",
+            "To specify the font size of the element"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'title' attribute is used to specify the text to be displayed when the user hovers over the element."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph of text?",
+          "options": [
+            "<p>",
+            "<span>",
+            "<div>",
+            "<h1>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<p>' tag is used to define a paragraph of text in HTML."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'href' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the target of the link",
+            "To specify the text to be displayed for the link",
+            "To specify the tooltip for the link",
+            "To specify the style of the link"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'href' attribute is used to specify the target of the link in an HTML 'a' tag."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a list item?",
+          "options": [
+            "<ul>",
+            "<ol>",
+            "<li>",
+            "<dl>"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The '<li>' tag is used to define a list item in HTML."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'target' attribute in an HTML 'a' tag?",
+          "options": [
+            "To specify the target of the link",
+            "To specify the text to be displayed for the link",
+            "To specify the tooltip for the link",
+            "To specify where to open the linked document"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The 'target' attribute is used to specify where to open the linked document in an HTML 'a' tag."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a division or a section in an HTML document?",
+          "options": [
+            "<p>",
+            "<span>",
+            "<div>",
+            "<h1>"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The '<div>' tag is used to define a division or a section in an HTML document."
+        }
+      ],
+      "passingMarks": 1,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T11:40:25.752Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 40,
+          "passed": true,
+          "completedAt": "2026-06-28T11:41:31.738Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782647787843-cjvxsrw",
+      "code": "427596",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML doctype declaration?",
+          "options": [
+            "To declare the character encoding of the document",
+            "To link to an external stylesheet",
+            "To specify the document type and version of HTML",
+            "To define a paragraph of text"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The HTML doctype declaration is used to specify the document type and version of HTML, and it is the first line of code in an HTML document."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table row?",
+          "options": [
+            "<table>",
+            "<tr>",
+            "<td>",
+            "<th>"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <tr> element is used to define a table row in an HTML table."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the HTML elements <span> and <div>?",
+          "options": [
+            "<span> is a block-level element, while <div> is an inline element",
+            "<span> is an inline element, while <div> is a block-level element",
+            "<span> is used for tables, while <div> is used for forms",
+            "<span> is used for forms, while <div> is used for tables"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <span> element is an inline element, while the <div> element is a block-level element."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of an HTML document?",
+          "options": [
+            "charset",
+            "encoding",
+            "lang",
+            "type"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The charset attribute is used to specify the character encoding of an HTML document, such as UTF-8."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML <nav> element?",
+          "options": [
+            "To define a section of related content",
+            "To define a navigation menu",
+            "To define a header section",
+            "To define a footer section"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <nav> element is used to define a navigation menu, such as a menu of links to other pages on a website."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a self-contained piece of content, such as a blog post or a news article?",
+          "options": [
+            "<article>",
+            "<section>",
+            "<aside>",
+            "<footer>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <article> element is used to define a self-contained piece of content, such as a blog post or a news article."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between the HTML elements <ol> and <ul>?",
+          "options": [
+            "<ol> is an unordered list, while <ul> is an ordered list",
+            "<ol> is an ordered list, while <ul> is an unordered list",
+            "<ol> is used for tables, while <ul> is used for forms",
+            "<ol> is used for forms, while <ul> is used for tables"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The <ol> element is an ordered list, while the <ul> element is an unordered list."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the language of an HTML document?",
+          "options": [
+            "lang",
+            "type",
+            "charset",
+            "encoding"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The lang attribute is used to specify the language of an HTML document, such as English or Spanish."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the HTML <header> element?",
+          "options": [
+            "To define a section of related content",
+            "To define a navigation menu",
+            "To define a header section",
+            "To define a footer section"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The <header> element is used to define a header section, such as the top section of a webpage that contains the logo and navigation menu."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a piece of content that is related to the main content of a webpage, but is not essential to the understanding of the main content?",
+          "options": [
+            "<aside>",
+            "<section>",
+            "<article>",
+            "<footer>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <aside> element is used to define a piece of content that is related to the main content of a webpage, but is not essential to the understanding of the main content, such as a sidebar or a pull quote."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T11:56:27.843Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 600,
+          "passed": true,
+          "completedAt": "2026-06-28T11:57:41.018Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782649611688-zzs3wba",
+      "code": "111388",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To add a border to the image"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'alt' attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded or is accessed by a screen reader."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table row?",
+          "options": [
+            "tr",
+            "td",
+            "th",
+            "table"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'tr' element is used to define a table row, which contains one or more table cells defined by the 'td' or 'th' elements."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'strong' and 'b' elements in HTML?",
+          "options": [
+            "The 'strong' element is used for emphasis, while the 'b' element is used for bold text",
+            "The 'strong' element is used for bold text, while the 'b' element is used for emphasis",
+            "The 'strong' element is used for italics, while the 'b' element is used for bold text",
+            "The 'strong' element is used for underline, while the 'b' element is used for bold text"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'strong' element is used to indicate strong emphasis, while the 'b' element is used to apply bold styling to text, but the 'strong' element is preferred for accessibility and semantic meaning."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the character encoding of a document?",
+          "options": [
+            "charset",
+            "encoding",
+            "type",
+            "language"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'charset' attribute is used to specify the character encoding of a document, which is typically set to 'UTF-8' for modern web pages."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'label' element in an HTML form?",
+          "options": [
+            "To create a text input field",
+            "To create a checkbox",
+            "To associate a text description with a form control",
+            "To submit the form"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'label' element is used to associate a text description with a form control, such as a checkbox or text input field, which improves accessibility and usability."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a semantic section of a webpage?",
+          "options": [
+            "div",
+            "span",
+            "section",
+            "article"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'section' element is used to define a semantic section of a webpage, which represents a self-contained piece of content, such as a chapter or a header."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between the 'header' and 'head' elements in HTML?",
+          "options": [
+            "The 'header' element is used for metadata, while the 'head' element is used for page headers",
+            "The 'header' element is used for page headers, while the 'head' element is used for metadata",
+            "The 'header' element is used for footers, while the 'head' element is used for metadata",
+            "The 'header' element is used for navigation, while the 'head' element is used for metadata"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'header' element is used to define a page header, which typically contains navigation or introductory content, while the 'head' element is used to contain metadata about the document, such as the title and character encoding."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML attribute is used to specify the source of an iframe?",
+          "options": [
+            "src",
+            "href",
+            "url",
+            "link"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'src' attribute is used to specify the source of an iframe, which is typically a URL that points to an external webpage or resource."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'nav' element in HTML?",
+          "options": [
+            "To define a navigation section",
+            "To define a footer section",
+            "To define a header section",
+            "To define a main content section"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'nav' element is used to define a navigation section, which typically contains links to other pages or sections of the website."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "Which HTML element is used to define a table header cell?",
+          "options": [
+            "td",
+            "th",
+            "tr",
+            "table"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'th' element is used to define a table header cell, which is typically used to contain column or row headers in a table."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T12:26:51.688Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 20,
+          "passed": true,
+          "completedAt": "2026-06-28T12:27:48.077Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782649937490-cctbqf1",
+      "code": "546755",
+      "sessionName": "HTML",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in the 'img' tag in HTML?",
+          "options": [
+            "To specify the image size",
+            "To provide a text description of the image",
+            "To link to another webpage",
+            "To change the image color"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'alt' attribute is used to provide a text description of the image, which is displayed if the image cannot be loaded or for accessibility purposes."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "<tr>",
+            "<td>",
+            "<th>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<tr>' tag is used to define a table row, while '<td>' is used for table data and '<th>' is used for table headers."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'span' and 'div' tags in HTML?",
+          "options": [
+            "'span' is a block-level element, while 'div' is an inline element",
+            "'span' is an inline element, while 'div' is a block-level element",
+            "'span' is used for links, while 'div' is used for images",
+            "'span' is used for tables, while 'div' is used for lists"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The main difference between 'span' and 'div' is that 'span' is an inline element, while 'div' is a block-level element."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "How do you create a hyperlink in HTML?",
+          "options": [
+            "Using the '<a>' tag with the 'href' attribute",
+            "Using the '<link>' tag with the 'url' attribute",
+            "Using the '<url>' tag with the 'href' attribute",
+            "Using the '<hyperlink>' tag with the 'link' attribute"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<a>' tag is used to create a hyperlink, and the 'href' attribute is used to specify the URL of the link."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in HTML?",
+          "options": [
+            "To specify the title of a webpage",
+            "To provide a tooltip for an element",
+            "To change the background color of a webpage",
+            "To add a border to an element"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'title' attribute is used to provide a tooltip for an element, which is displayed when the user hovers over the element."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header?",
+          "options": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<th>' tag is used to define a table header, while '<td>' is used for table data and '<tr>' is used for table rows."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "How do you create a list in HTML?",
+          "options": [
+            "Using the '<list>' tag",
+            "Using the '<ul>' or '<ol>' tags",
+            "Using the '<table>' tag",
+            "Using the '<div>' tag"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The '<ul>' tag is used to create an unordered list, while the '<ol>' tag is used to create an ordered list."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "What is the purpose of the 'id' attribute in HTML?",
+          "options": [
+            "To specify the style of an element",
+            "To provide a unique identifier for an element",
+            "To link to another webpage",
+            "To add a border to an element"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'id' attribute is used to provide a unique identifier for an element, which can be used to style the element or access it using JavaScript."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a paragraph?",
+          "options": [
+            "<p>",
+            "<div>",
+            "<span>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<p>' tag is used to define a paragraph, which is a block of text."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "How do you create a horizontal line in HTML?",
+          "options": [
+            "Using the '<hr>' tag",
+            "Using the '<line>' tag",
+            "Using the '<table>' tag",
+            "Using the '<div>' tag"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The '<hr>' tag is used to create a horizontal line, which is used to separate content on a webpage."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T12:32:17.490Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 30,
+          "passed": true,
+          "completedAt": "2026-06-28T12:33:01.309Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782653503951-uveur3j",
+      "code": "149797",
+      "sessionName": "Test",
+      "customQuestions": [
+        "List Only One Type Of Loop."
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'alt' attribute in an HTML 'img' tag?",
+          "options": [
+            "To specify the image width",
+            "To specify the image height",
+            "To provide alternative text for the image",
+            "To specify the image source"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'alt' attribute is used to provide alternative text for the image, which is displayed if the image cannot be loaded or if the user is using a screen reader."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table row?",
+          "options": [
+            "<tr>",
+            "<td>",
+            "<th>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <tr> tag is used to define a table row, while <td> is used for table data, <th> is used for table headers, and <table> is used to define the table itself."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between the 'id' and 'class' attributes in HTML?",
+          "options": [
+            "'id' is used for styling, while 'class' is used for scripting",
+            "'id' is used for scripting, while 'class' is used for styling",
+            "'id' is used to uniquely identify an element, while 'class' is used to group elements",
+            "'id' is used to group elements, while 'class' is used to uniquely identify an element"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'id' attribute is used to uniquely identify an element, while the 'class' attribute is used to group elements that share similar characteristics or styling."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a hyperlink?",
+          "options": [
+            "<a>",
+            "<link>",
+            "<nav>",
+            "<url>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <a> tag is used to define a hyperlink, while <link> is used to link to external stylesheets or scripts, <nav> is used to define a section of navigation links, and <url> is not a valid HTML tag."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'title' attribute in an HTML tag?",
+          "options": [
+            "To specify the text that is displayed when the user hovers over the element",
+            "To specify the text that is displayed when the user clicks on the element",
+            "To specify the background color of the element",
+            "To specify the font size of the element"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'title' attribute is used to specify the text that is displayed when the user hovers over the element, providing additional information or context."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a list item?",
+          "options": [
+            "<li>",
+            "<ul>",
+            "<ol>",
+            "<dl>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <li> tag is used to define a list item, while <ul> is used to define an unordered list, <ol> is used to define an ordered list, and <dl> is used to define a definition list."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the purpose of the 'style' attribute in an HTML tag?",
+          "options": [
+            "To specify the layout of the element",
+            "To specify the behavior of the element",
+            "To specify the visual styling of the element",
+            "To specify the accessibility features of the element"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'style' attribute is used to specify the visual styling of the element, such as font size, color, and background color."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "Which HTML tag is used to define a table header?",
+          "options": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<table>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The <th> tag is used to define a table header, while <td> is used for table data, <tr> is used to define a table row, and <table> is used to define the table itself."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the purpose of the 'lang' attribute in an HTML tag?",
+          "options": [
+            "To specify the language of the document",
+            "To specify the character encoding of the document",
+            "To specify the font size of the document",
+            "To specify the background color of the document"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'lang' attribute is used to specify the language of the document, which can help with accessibility features such as screen readers and translation tools."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "HTML",
+      "createdAt": "2026-06-28T13:31:43.951Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 40,
+          "passed": true,
+          "completedAt": "2026-06-28T13:33:09.735Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    },
+    {
+      "id": "1782834065959-n1lfw30",
+      "code": "406622",
+      "sessionName": "Test",
+      "customQuestions": [
+        "Explain Loop."
+      ],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'self' parameter in a Python class method?",
+          "options": [
+            "To access the class variables",
+            "To access the instance variables",
+            "To access the local variables",
+            "To access the global variables"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'self' parameter is used to access the instance variables and methods of a class."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "Which of the following is a valid way to create a dictionary in Python?",
+          "options": [
+            "dict = {}",
+            "dict = []",
+            "dict = ()",
+            "dict = <>"
+          ],
+          "correctAnswer": 0,
+          "explanation": "In Python, a dictionary can be created using the {} syntax or the dict() function."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the difference between 'is' and '==' operators in Python?",
+          "options": [
+            "'is' checks for identity, '==' checks for equality",
+            "'is' checks for equality, '==' checks for identity",
+            "'is' checks for type, '==' checks for value",
+            "'is' checks for value, '==' checks for type"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'is' operator checks if both variables point to the same object in memory, while the '==' operator checks if the values of the variables are equal."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "What is the purpose of the 'join()' function in Python?",
+          "options": [
+            "To split a string into a list of substrings",
+            "To concatenate a list of strings into a single string",
+            "To find the index of a substring in a string",
+            "To replace a substring in a string"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'join()' function is used to concatenate a list of strings into a single string, with a specified separator."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "Which of the following is a valid way to handle exceptions in Python?",
+          "options": [
+            "try: code, except: handle",
+            "try: code, finally: handle",
+            "try: code, else: handle",
+            "try: code, catch: handle"
+          ],
+          "correctAnswer": 0,
+          "explanation": "In Python, exceptions can be handled using a try-except block, where the code that might raise an exception is in the try block and the exception handling code is in the except block."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "What is the purpose of the 'lambda' function in Python?",
+          "options": [
+            "To define a regular function",
+            "To define an anonymous function",
+            "To define a class",
+            "To define a module"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'lambda' function is used to define small, anonymous functions that can be used immediately."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "Which of the following data structures is most suitable for implementing a queue in Python?",
+          "options": [
+            "List",
+            "Tuple",
+            "Set",
+            "Dictionary"
+          ],
+          "correctAnswer": 0,
+          "explanation": "A list is the most suitable data structure for implementing a queue in Python, as it supports the necessary operations such as append and pop."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "What is the purpose of the 'map()' function in Python?",
+          "options": [
+            "To apply a function to each item in a list and return a new list",
+            "To apply a function to each item in a list and return the original list",
+            "To filter a list based on a condition",
+            "To sort a list in ascending order"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'map()' function is used to apply a function to each item in a list and return a new list with the results."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "Which of the following is a valid way to create a set in Python?",
+          "options": [
+            "set = {}",
+            "set = []",
+            "set = ()",
+            "set = {1, 2, 3}"
+          ],
+          "correctAnswer": 3,
+          "explanation": "In Python, a set can be created using the {} syntax with elements separated by commas, or the set() function."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "Python",
+      "createdAt": "2026-06-30T15:41:05.961Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 0,
+          "passed": false,
+          "completedAt": "2026-06-30T15:45:27.397Z",
+          "forcedSubmission": true,
+          "failedDueToCheating": false,
+          "violationCount": 2
+        }
+      ]
+    },
+    {
+      "id": "1783252959105-ed3m4ta",
+      "code": "478218",
+      "sessionName": "Test",
+      "customQuestions": [],
+      "aiQuestions": [
+        {
+          "id": "ai-q-0",
+          "type": "mcq",
+          "question": "What is the purpose of the 'self' parameter in a Python class method?",
+          "options": [
+            "To access static variables",
+            "To access local variables",
+            "To access instance variables",
+            "To access global variables"
+          ],
+          "correctAnswer": 2,
+          "explanation": "The 'self' parameter is used to access instance variables in a Python class method."
+        },
+        {
+          "id": "ai-q-1",
+          "type": "mcq",
+          "question": "What is the difference between 'is' and '==' operators in Python?",
+          "options": [
+            "'is' checks for identity, '==' checks for equality",
+            "'is' checks for equality, '==' checks for identity",
+            "'is' checks for type, '==' checks for value",
+            "'is' checks for value, '==' checks for type"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'is' operator checks if both variables point to the same object in memory, while the '==' operator checks for equality in value."
+        },
+        {
+          "id": "ai-q-2",
+          "type": "mcq",
+          "question": "What is the purpose of the 'try-except' block in Python?",
+          "options": [
+            "To handle runtime errors",
+            "To handle syntax errors",
+            "To handle logical errors",
+            "To handle all types of errors"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'try-except' block is used to handle runtime errors, also known as exceptions, in Python."
+        },
+        {
+          "id": "ai-q-3",
+          "type": "mcq",
+          "question": "What is the use of the 'join()' function in Python?",
+          "options": [
+            "To split a string into a list",
+            "To join a list of strings into a single string",
+            "To convert a string to an integer",
+            "To convert an integer to a string"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'join()' function is used to concatenate a list of strings into a single string."
+        },
+        {
+          "id": "ai-q-4",
+          "type": "mcq",
+          "question": "What is the purpose of the 'lambda' function in Python?",
+          "options": [
+            "To define a normal function",
+            "To define an anonymous function",
+            "To define a class",
+            "To define a module"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'lambda' function is used to define small, anonymous functions in Python."
+        },
+        {
+          "id": "ai-q-5",
+          "type": "mcq",
+          "question": "What is the use of the 'map()' function in Python?",
+          "options": [
+            "To apply a function to each item in a list",
+            "To filter items in a list",
+            "To reduce items in a list",
+            "To sort items in a list"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'map()' function applies a given function to each item of an iterable (such as a list or tuple) and returns a list of the results."
+        },
+        {
+          "id": "ai-q-6",
+          "type": "mcq",
+          "question": "What is the difference between 'break' and 'continue' statements in Python?",
+          "options": [
+            "'break' skips to the next iteration, 'continue' exits the loop",
+            "'break' exits the loop, 'continue' skips to the next iteration",
+            "'break' restarts the loop, 'continue' exits the loop",
+            "'break' exits the loop, 'continue' restarts the loop"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The 'break' statement exits the loop entirely, while the 'continue' statement skips to the next iteration of the loop."
+        },
+        {
+          "id": "ai-q-7",
+          "type": "mcq",
+          "question": "What is the purpose of the 'enumerate()' function in Python?",
+          "options": [
+            "To get the index and value of each item in a list",
+            "To get the index of each item in a list",
+            "To get the value of each item in a list",
+            "To get the length of a list"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'enumerate()' function returns a tuple containing a count (from the start which defaults to 0) and the values obtained from iterating over the sequence ('list')."
+        },
+        {
+          "id": "ai-q-8",
+          "type": "mcq",
+          "question": "What is the use of the 'zip()' function in Python?",
+          "options": [
+            "To combine two lists into a dictionary",
+            "To combine two lists into a single list",
+            "To combine two lists into a tuple",
+            "To combine two lists into a list of tuples"
+          ],
+          "correctAnswer": 3,
+          "explanation": "The 'zip()' function combines two lists into a list of tuples, where the first item in each list is paired together, and then the second item in each list are paired together and so on."
+        },
+        {
+          "id": "ai-q-9",
+          "type": "mcq",
+          "question": "What is the purpose of the 'super()' function in Python?",
+          "options": [
+            "To call the constructor of a parent class",
+            "To call the constructor of a child class",
+            "To access the attributes of a parent class",
+            "To access the attributes of a child class"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The 'super()' function is used to call the constructor of a parent class and to access the attributes and methods of a parent class."
+        }
+      ],
+      "passingMarks": 10,
+      "subject": "Python",
+      "createdAt": "2026-07-05T12:02:39.106Z",
+      "createdBy": "user-1",
+      "participants": [
+        {
+          "email": "demo@talentproof.io",
+          "name": "Alex Rivera",
+          "score": 30,
+          "passed": true,
+          "completedAt": "2026-07-05T12:04:00.145Z",
+          "forcedSubmission": false,
+          "failedDueToCheating": false,
+          "violationCount": 0
+        }
+      ]
+    }
+  ]
+}

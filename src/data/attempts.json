@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "1782472065791-xyxj7p6",
+    "sessionId": "1782471888315-1j2vg4n",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T11:07:45.791Z"
+  },
+  {
+    "id": "1782472940623-s8u46vo",
+    "sessionId": "1782472883408-9rgnytb",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T11:22:20.624Z"
+  },
+  {
+    "id": "1782473539083-000a1zr",
+    "sessionId": "1782473528975-t9kwzjm",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T11:32:19.083Z"
+  },
+  {
+    "id": "1782477703721-znrf57o",
+    "sessionId": "1782477689550-296sif1",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T12:41:43.721Z"
+  },
+  {
+    "id": "1782481399160-qdny2x4",
+    "sessionId": "1782481387294-32x0zzz",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T13:43:19.160Z"
+  },
+  {
+    "id": "1782481618577-n87mjaw",
+    "sessionId": "1782481609413-hdsmejw",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T13:46:58.577Z"
+  },
+  {
+    "id": "1782483453747-srmtw0h",
+    "sessionId": "1782483442303-q45k7xq",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T14:17:33.747Z",
+    "violations": [
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483460844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483462844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483464844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483466844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483468849
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483470862
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483472849
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483474849
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483476848
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483478844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483480848
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483482844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483484844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483486844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483488844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483490849
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483492844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483494844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483496844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483498843
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483500844
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483502848
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483504843
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782483506843
+      }
+    ]
+  },
+  {
+    "id": "1782483573755-vue6d5t",
+    "sessionId": "1782483553966-an948gx",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-26T14:19:33.755Z"
+  },
+  {
+    "id": "1782547925509-blbodbd",
+    "sessionId": "1782547884785-qfmfwq3",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T08:12:05.509Z",
+    "violations": [
+      {
+        "type": "TAB_SWITCH",
+        "timestamp": 1782549922462
+      },
+      {
+        "type": "TAB_SWITCH",
+        "timestamp": 1782549922501
+      },
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782549934584
+      },
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782549943713
+      }
+    ],
+    "forcedSubmission": false
+  },
+  {
+    "id": "1782552668274-5fobnzd",
+    "sessionId": "1782552640199-e1au1rh",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T09:31:08.274Z"
+  },
+  {
+    "id": "1782552894826-zljzthk",
+    "sessionId": "1782552884989-9asicyk",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T09:34:54.826Z",
+    "violations": [
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552900345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552902350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552904354
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552906346
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552908347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552910348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552912344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552914348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552916342
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552918345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552920344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552922346
+      },
+      {
+        "type": "TAB_SWITCH",
+        "timestamp": 1782552923573
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552924344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552926360
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552928347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552930348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552932351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552934351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552936350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552938345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552940348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552942348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552944349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552946352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552948344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552950354
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552952347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552954351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552956350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552958350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552960345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552962350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552964347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552966351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552968345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552970351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552972346
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552974351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552976343
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552978345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552980352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552982347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552984347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552986349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552988343
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552990350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552992347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552994349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552996347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782552998342
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553000344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553002347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553004351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553006347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553008350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553010343
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553012347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553014350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553016346
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553018350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553020350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553022347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553024347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553026351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553028352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553030348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553032347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553034347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553036354
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553038351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553040347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553042351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553044345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553046345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553048342
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553050353
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553052349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553054353
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553056345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553058353
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553060353
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553062352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553064353
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553066355
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553068351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553070351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553072342
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553074343
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553076351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553078348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553080348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553082342
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553084352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553086347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553088350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553090354
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553092350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553094343
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553096352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553098351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553100345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553102349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553104342
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553106345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553108347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553110351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553112349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553114349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553116349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553118341
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553120351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553122350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553124342
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553126347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553128343
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553130351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553132351
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553134352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553136344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553138352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553140350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553142347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553144345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553146349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553148353
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553150353
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553152349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553154349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553156350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553158345
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553160350
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553162345
+      },
+      {
+        "type": "TAB_SWITCH",
+        "timestamp": 1782553163918
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553164352
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553166344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553168348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553170347
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553172348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553174348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553176344
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553178348
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553180349
+      },
+      {
+        "type": "DEVTOOLS_ATTEMPT",
+        "timestamp": 1782553182351
+      },
+      {
+        "type": "TAB_SWITCH",
+        "timestamp": 1782553182988
+      },
+      {
+        "type": "TAB_SWITCH",
+        "timestamp": 1782553183214
+      }
+    ]
+  },
+  {
+    "id": "1782555517691-slum5o5",
+    "sessionId": "1782555501519-cxa82rf",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T10:18:37.691Z",
+    "violations": [
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782557549860
+      },
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782557550911
+      },
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782557551811
+      }
+    ],
+    "forcedSubmission": true
+  },
+  {
+    "id": "1782558665424-y8mc162",
+    "sessionId": "1782558653379-436v1fw",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T11:11:05.424Z",
+    "violations": [
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782558710807
+      },
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782558713075
+      },
+      {
+        "type": "RIGHT_CLICK",
+        "timestamp": 1782558714395
+      }
+    ],
+    "forcedSubmission": true
+  },
+  {
+    "id": "1782558769363-55ymmtn",
+    "sessionId": "1782558757857-xjrz859",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T11:12:49.363Z"
+  },
+  {
+    "id": "1782579546321-5ol040j",
+    "sessionId": "1782579530155-0tffomk",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T16:59:06.321Z"
+  },
+  {
+    "id": "1782580312555-a98fbpt",
+    "sessionId": "1782580296582-431s17e",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T17:11:52.555Z"
+  },
+  {
+    "id": "1782585494187-41zl6ib",
+    "sessionId": "1782585482036-dxcla0j",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-27T18:38:14.187Z"
+  },
+  {
+    "id": "1782642019158-kkazde8",
+    "sessionId": "1782642006840-8eh14qc",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T10:20:19.158Z"
+  },
+  {
+    "id": "1782642847560-hchb4nw",
+    "sessionId": "1782642831343-xth7ku3",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T10:34:07.560Z"
+  },
+  {
+    "id": "1782643886890-2sk62go",
+    "sessionId": "1782643869388-g44jqo7",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T10:51:26.890Z"
+  },
+  {
+    "id": "1782644444661-yi89nd4",
+    "sessionId": "1782644434528-dms3dys",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T11:00:44.661Z"
+  },
+  {
+    "id": "1782645933860-zastd37",
+    "sessionId": "1782645918827-5yfd3oq",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T11:25:33.860Z"
+  },
+  {
+    "id": "1782646301027-8otrfpn",
+    "sessionId": "1782646291686-sabvruj",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T11:31:41.027Z"
+  },
+  {
+    "id": "1782646463902-hkoig45",
+    "sessionId": "1782646456036-cc4qbrb",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T11:34:23.902Z"
+  },
+  {
+    "id": "1782646620359-7cb89li",
+    "sessionId": "1782646612866-9vd8e10",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T11:37:00.359Z"
+  },
+  {
+    "id": "1782646832635-cor71p0",
+    "sessionId": "1782646825752-5g0dqxz",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T11:40:32.635Z"
+  },
+  {
+    "id": "1782647809038-ous099c",
+    "sessionId": "1782647787843-cjvxsrw",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T11:56:49.038Z"
+  },
+  {
+    "id": "1782649623070-ypflsq0",
+    "sessionId": "1782649611688-zzs3wba",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T12:27:03.070Z"
+  },
+  {
+    "id": "1782649956634-pede32y",
+    "sessionId": "1782649937490-cctbqf1",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T12:32:36.634Z"
+  },
+  {
+    "id": "1782653523236-z6n4zz7",
+    "sessionId": "1782653503951-uveur3j",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-28T13:32:03.236Z"
+  },
+  {
+    "id": "1782834284448-d3biud5",
+    "sessionId": "1782834065959-n1lfw30",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-06-30T15:44:44.448Z",
+    "violations": [
+      {
+        "type": "FULLSCREEN_EXIT",
+        "timestamp": 1782834317783
+      },
+      {
+        "type": "TAB_SWITCH",
+        "timestamp": 1782834322676
+      }
+    ],
+    "forcedSubmission": true
+  },
+  {
+    "id": "1783252989723-fed86sx",
+    "sessionId": "1783252959105-ed3m4ta",
+    "candidateUserId": "user-1",
+    "candidateEmail": "demo@talentproof.io",
+    "candidateName": "Alex Rivera",
+    "status": "in-progress",
+    "startedAt": "2026-07-05T12:03:09.723Z"
+  }
+]

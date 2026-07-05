@@ -1,0 +1,307 @@
+[
+  {
+    "id": "assessment-1",
+    "title": "React & TypeScript Mastery",
+    "description": "Test your knowledge of React hooks, TypeScript types, and modern frontend patterns.",
+    "category": "Frontend",
+    "difficulty": "Intermediate",
+    "duration": 30,
+    "totalQuestions": 10,
+    "passingScore": 70,
+    "icon": "⚛️",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple-choice",
+        "question": "What is the correct way to type a React functional component in TypeScript?",
+        "options": [
+          "const Component: React.FC<Props> = ({ prop }) => { ... }",
+          "const Component: React.ComponentType<Props> = ({ prop }) => { ... }",
+          "const Component: FunctionComponent<Props> = ({ prop }) => { ... }",
+          "const Component = ({ prop }: Props): JSX.Element => { ... }"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q2",
+        "type": "multiple-choice",
+        "question": "Which hook should be used to run side effects after render?",
+        "options": ["useState", "useEffect", "useContext", "useReducer"],
+        "correctAnswer": 1
+      },
+      {
+        "id": "q3",
+        "type": "multiple-choice",
+        "question": "What is the purpose of TypeScript's 'unknown' type?",
+        "options": [
+          "It represents any value but requires type-checking before use",
+          "It is identical to 'any' type",
+          "It represents an undefined value",
+          "It is used for async operations"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q4",
+        "type": "multiple-choice",
+        "question": "In React 19, which hook replaces useMemo for better performance?",
+        "options": ["useCache", "useOptimistic", "use", "useMemo still recommended"],
+        "correctAnswer": 2
+      },
+      {
+        "id": "q5",
+        "type": "multiple-choice",
+        "question": "What does the 'satisfies' operator do in TypeScript?",
+        "options": [
+          "Checks a type matches a constraint without widening",
+          "Creates a new type alias",
+          "Makes a property optional",
+          "Defines a generic constraint"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q6",
+        "type": "multiple-choice",
+        "question": "What is the correct way to handle errors in async React components?",
+        "options": [
+          "Using error boundaries with try/catch in the component",
+          "Using the error hook with Suspense",
+          "Both error boundaries and Suspense with error handling",
+          "Errors cannot be caught in async components"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": "q7",
+        "type": "multiple-choice",
+        "question": "Which TypeScript feature allows you to create a type from an existing type by picking specific properties?",
+        "options": ["Pick<T, K>", "Extract<T, U>", "Omit<T, K>", "Partial<T>"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q8",
+        "type": "multiple-choice",
+        "question": "What is the purpose of 'useActionState' in Next.js?",
+        "options": [
+          "Managing form state with server actions",
+          "Creating global state for actions",
+          "Handling animation states",
+          "Managing authentication state"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q9",
+        "type": "multiple-choice",
+        "question": "How do you define a tuple type in TypeScript?",
+        "options": [
+          "let tuple: [string, number] = ['hello', 42]",
+          "let tuple: (string | number)[] = ['hello', 42]",
+          "let tuple: Array<string | number> = ['hello', 42]",
+          "let tuple: {0: string, 1: number} = ['hello', 42]"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q10",
+        "type": "multiple-choice",
+        "question": "What is the correct pattern for server-side data fetching in Next.js App Router?",
+        "options": [
+          "Fetch data directly in async server components",
+          "Use getServerSideProps",
+          "Use useEffect in client components",
+          "Use getStaticProps"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "id": "assessment-2",
+    "title": "System Design & Architecture",
+    "description": "Evaluate your skills in designing scalable distributed systems.",
+    "category": "Backend",
+    "difficulty": "Advanced",
+    "duration": 45,
+    "totalQuestions": 8,
+    "passingScore": 75,
+    "icon": "🏗️",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple-choice",
+        "question": "Which consistency model guarantees that once a write completes, all subsequent reads will see that write?",
+        "options": ["Strong consistency", "Eventual consistency", "Weak consistency", "Causal consistency"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q2",
+        "type": "multiple-choice",
+        "question": "What is the primary purpose of a CDN in a distributed system?",
+        "options": [
+          "Reduce latency by caching content at edge locations",
+          "Balance load across servers",
+          "Provide database replication",
+          "Encrypt data in transit"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q3",
+        "type": "multiple-choice",
+        "question": "Which pattern is best for handling service-to-service communication in a microservices architecture?",
+        "options": ["Message queue", "Shared database", "Direct HTTP calls", "File sharing"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q4",
+        "type": "multiple-choice",
+        "question": "What does CAP theorem state about distributed systems?",
+        "options": [
+          "You can only guarantee two of: Consistency, Availability, Partition Tolerance",
+          "You must guarantee all three: Consistency, Availability, Partition Tolerance",
+          "You can only guarantee one of: Consistency, Availability, Partition Tolerance",
+          "Consistency and Availability are always guaranteed"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q5",
+        "type": "multiple-choice",
+        "question": "What is the main advantage of using sharding for databases?",
+        "options": [
+          "Horizontal scaling by distributing data across multiple servers",
+          "Vertical scaling by upgrading hardware",
+          "Automatic data replication",
+          "Improved query performance through indexing"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q6",
+        "type": "multiple-choice",
+        "question": "Which caching strategy updates the cache when data is written?",
+        "options": ["Write-through", "Cache-aside", "Read-through", "Write-behind"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q7",
+        "type": "multiple-choice",
+        "question": "What is the purpose of a load balancer?",
+        "options": [
+          "Distribute incoming traffic across multiple servers",
+          "Encrypt network traffic",
+          "Store session data",
+          "Monitor application performance"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q8",
+        "type": "multiple-choice",
+        "question": "Which protocol is commonly used for real-time communication in distributed systems?",
+        "options": ["WebSocket", "HTTP/1.1", "FTP", "SMTP"],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "id": "assessment-3",
+    "title": "Data Structures & Algorithms",
+    "description": "Master your problem-solving skills with fundamental algorithms.",
+    "category": "Core CS",
+    "difficulty": "Intermediate",
+    "duration": 40,
+    "totalQuestions": 10,
+    "passingScore": 70,
+    "icon": "💡",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple-choice",
+        "question": "What is the time complexity of binary search?",
+        "options": ["O(log n)", "O(n)", "O(n log n)", "O(1)"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q2",
+        "type": "multiple-choice",
+        "question": "Which data structure provides O(1) insertion and deletion at both ends?",
+        "options": ["Deque", "Array", "Singly Linked List", "Binary Tree"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q3",
+        "type": "multiple-choice",
+        "question": "What is the primary characteristic of a hash table?",
+        "options": [
+          "Key-value mapping with average O(1) lookup",
+          "Sorted elements with O(log n) lookup",
+          "FIFO access pattern",
+          "LIFO access pattern"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q4",
+        "type": "multiple-choice",
+        "question": "How does quicksort partition elements?",
+        "options": [
+          "Selects a pivot and arranges elements around it",
+          "Divides array in half and sorts each half",
+          "Bubbles largest elements to the end",
+          "Inserts each element into sorted position"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q5",
+        "type": "multiple-choice",
+        "question": "What is space complexity of merge sort?",
+        "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q6",
+        "type": "multiple-choice",
+        "question": "Which traversal visits left subtree, then root, then right subtree?",
+        "options": ["Inorder", "Preorder", "Postorder", "Level-order"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q7",
+        "type": "multiple-choice",
+        "question": "What is the main advantage of a trie over a hash table for string storage?",
+        "options": [
+          "Efficient prefix searching",
+          "Faster insertion",
+          "Less memory usage",
+          "Better collision handling"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q8",
+        "type": "multiple-choice",
+        "question": "What algorithm finds the shortest path in a weighted graph?",
+        "options": ["Dijkstra's", "BFS", "DFS", "Prim's"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q9",
+        "type": "multiple-choice",
+        "question": "What is the worst-case time complexity of insertion into a binary search tree?",
+        "options": ["O(n)", "O(log n)", "O(1)", "O(n log n)"],
+        "correctAnswer": 0
+      },
+      {
+        "id": "q10",
+        "type": "multiple-choice",
+        "question": "Which data structure is best for implementing LRU cache?",
+        "options": ["Hash map + doubly linked list", "Array + hash map", "Binary heap", "Queue"],
+        "correctAnswer": 0
+      }
+    ]
+  }
+]
